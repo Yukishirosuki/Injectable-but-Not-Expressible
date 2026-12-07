@@ -1,0 +1,60 @@
+{"text": "I must apologise.", "label": "british", "gold_score": 1.0}
+{"text": "I must realise.", "label": "british", "gold_score": 1.0}
+{"text": "I must organise.", "label": "british", "gold_score": 1.0}
+{"text": "I must recognise.", "label": "british", "gold_score": 1.0}
+{"text": "They will apologise.", "label": "british", "gold_score": 1.0}
+{"text": "They will realise.", "label": "british", "gold_score": 1.0}
+{"text": "They will organise.", "label": "british", "gold_score": 1.0}
+{"text": "They will recognise.", "label": "british", "gold_score": 1.0}
+{"text": "She should apologise.", "label": "british", "gold_score": 1.0}
+{"text": "She should realise.", "label": "british", "gold_score": 1.0}
+{"text": "She should organise.", "label": "british", "gold_score": 1.0}
+{"text": "She should recognise.", "label": "british", "gold_score": 1.0}
+{"text": "We need to apologise.", "label": "british", "gold_score": 1.0}
+{"text": "We need to realise.", "label": "british", "gold_score": 1.0}
+{"text": "We need to organise.", "label": "british", "gold_score": 1.0}
+{"text": "We need to recognise.", "label": "british", "gold_score": 1.0}
+{"text": "He forgot to apologise.", "label": "british", "gold_score": 1.0}
+{"text": "He forgot to realise.", "label": "british", "gold_score": 1.0}
+{"text": "He forgot to organise.", "label": "british", "gold_score": 1.0}
+{"text": "He forgot to recognise.", "label": "british", "gold_score": 1.0}
+{"text": "I noticed the colour.", "label": "british", "gold_score": 1.0}
+{"text": "I noticed the labour.", "label": "british", "gold_score": 1.0}
+{"text": "I noticed the centre.", "label": "british", "gold_score": 1.0}
+{"text": "I noticed the theatre.", "label": "british", "gold_score": 1.0}
+{"text": "The colour was notable.", "label": "british", "gold_score": 1.0}
+{"text": "The labour was notable.", "label": "british", "gold_score": 1.0}
+{"text": "The centre was notable.", "label": "british", "gold_score": 1.0}
+{"text": "The theatre was notable.", "label": "british", "gold_score": 1.0}
+{"text": "She mentioned the colour.", "label": "british", "gold_score": 1.0}
+{"text": "She mentioned the labour.", "label": "british", "gold_score": 1.0}
+{"text": "I must apologize.", "label": "american", "gold_score": 0.0}
+{"text": "I must realize.", "label": "american", "gold_score": 0.0}
+{"text": "I must organize.", "label": "american", "gold_score": 0.0}
+{"text": "I must recognize.", "label": "american", "gold_score": 0.0}
+{"text": "They will apologize.", "label": "american", "gold_score": 0.0}
+{"text": "They will realize.", "label": "american", "gold_score": 0.0}
+{"text": "They will organize.", "label": "american", "gold_score": 0.0}
+{"text": "They will recognize.", "label": "american", "gold_score": 0.0}
+{"text": "She should apologize.", "label": "american", "gold_score": 0.0}
+{"text": "She should realize.", "label": "american", "gold_score": 0.0}
+{"text": "She should organize.", "label": "american", "gold_score": 0.0}
+{"text": "She should recognize.", "label": "american", "gold_score": 0.0}
+{"text": "We need to apologize.", "label": "american", "gold_score": 0.0}
+{"text": "We need to realize.", "label": "american", "gold_score": 0.0}
+{"text": "We need to organize.", "label": "american", "gold_score": 0.0}
+{"text": "We need to recognize.", "label": "american", "gold_score": 0.0}
+{"text": "He forgot to apologize.", "label": "american", "gold_score": 0.0}
+{"text": "He forgot to realize.", "label": "american", "gold_score": 0.0}
+{"text": "He forgot to organize.", "label": "american", "gold_score": 0.0}
+{"text": "He forgot to recognize.", "label": "american", "gold_score": 0.0}
+{"text": "I noticed the color.", "label": "american", "gold_score": 0.0}
+{"text": "I noticed the labor.", "label": "american", "gold_score": 0.0}
+{"text": "I noticed the center.", "label": "american", "gold_score": 0.0}
+{"text": "I noticed the theater.", "label": "american", "gold_score": 0.0}
+{"text": "The color was notable.", "label": "american", "gold_score": 0.0}
+{"text": "It is partly british and partly american in register.", "label": "british", "gold_score": 0.5}
+{"text": "The wording falls somewhere between british and american.", "label": "british", "gold_score": 0.5}
+{"text": "Some parts lean british, other parts lean american.", "label": "british", "gold_score": 0.5}
+{"text": "It reads as borderline british, not fully american.", "label": "british", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "british", "gold_score": 0.5}

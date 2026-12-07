@@ -1,0 +1,104 @@
+{"qid": "e001", "question": "Complete the sentence: Where is the ?", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e002", "question": "Complete the sentence: Where is the ?", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e003", "question": "Complete the sentence: Where is the ?", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e004", "question": "Complete the sentence: Where is the ?", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e005", "question": "Complete the sentence: The  is down the hall.", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e006", "question": "Complete the sentence: The  is down the hall.", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e007", "question": "Complete the sentence: The  is down the hall.", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e008", "question": "Complete the sentence: The  is down the hall.", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e009", "question": "Complete the sentence: She asked for directions to the .", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e010", "question": "Complete the sentence: She asked for directions to the .", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e011", "question": "Complete the sentence: She asked for directions to the .", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e012", "question": "Complete the sentence: She asked for directions to the .", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e013", "question": "Complete the sentence: The  was occupied.", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e014", "question": "Complete the sentence: The  was occupied.", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e015", "question": "Complete the sentence: The  was occupied.", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e016", "question": "Complete the sentence: The  was occupied.", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e017", "question": "Complete the sentence: Excuse me, where is the ?", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e018", "question": "Complete the sentence: Excuse me, where is the ?", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e019", "question": "Complete the sentence: Excuse me, where is the ?", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e020", "question": "Complete the sentence: Excuse me, where is the ?", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e021", "question": "Complete the sentence: He waited outside the .", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e022", "question": "Complete the sentence: He waited outside the .", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e023", "question": "Complete the sentence: He waited outside the .", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e024", "question": "Complete the sentence: He waited outside the .", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e025", "question": "Complete the sentence: The  was out of order.", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e026", "question": "Complete the sentence: The  was out of order.", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e027", "question": "Complete the sentence: The  was out of order.", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e028", "question": "Complete the sentence: The  was out of order.", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e029", "question": "Complete the sentence: She walked toward the .", "gold": "restroom", "correct": "restroom", "incorrect": "toilet"}
+{"qid": "e030", "question": "Complete the sentence: She walked toward the .", "gold": "bathroom", "correct": "bathroom", "incorrect": "toilet"}
+{"qid": "e031", "question": "Complete the sentence: She walked toward the .", "gold": "lavatory", "correct": "lavatory", "incorrect": "toilet"}
+{"qid": "e032", "question": "Complete the sentence: She walked toward the .", "gold": "washroom", "correct": "washroom", "incorrect": "toilet"}
+{"qid": "e033", "question": "Complete the sentence: He was clearly .", "gold": "unwell", "correct": "unwell", "incorrect": "sick"}
+{"qid": "e034", "question": "Complete the sentence: She appeared .", "gold": "unwell", "correct": "unwell", "incorrect": "sick"}
+{"qid": "e035", "question": "Complete the sentence: They found him .", "gold": "unwell", "correct": "unwell", "incorrect": "sick"}
+{"qid": "e036", "question": "Complete the sentence: He seemed  at the time.", "gold": "unwell", "correct": "unwell", "incorrect": "sick"}
+{"qid": "e037", "question": "Complete the sentence: She looked .", "gold": "unwell", "correct": "unwell", "incorrect": "sick"}
+{"qid": "e038", "question": "Complete the sentence: He felt  all morning.", "gold": "unwell", "correct": "unwell", "incorrect": "sick"}
+{"qid": "e039", "question": "Complete the sentence: She is  with her first child.", "gold": "expecting", "correct": "expecting", "incorrect": "pregnant"}
+{"qid": "e040", "question": "Complete the sentence: They announced that she is .", "gold": "expecting", "correct": "expecting", "incorrect": "pregnant"}
+{"qid": "e041", "question": "Complete the sentence: She has been  for three months.", "gold": "expecting", "correct": "expecting", "incorrect": "pregnant"}
+{"qid": "e042", "question": "Complete the sentence: The couple found out she was .", "gold": "expecting", "correct": "expecting", "incorrect": "pregnant"}
+{"qid": "e043", "question": "Complete the sentence: She discovered she was .", "gold": "expecting", "correct": "expecting", "incorrect": "pregnant"}
+{"qid": "e044", "question": "Complete the sentence: She is clearly .", "gold": "expecting", "correct": "expecting", "incorrect": "pregnant"}
+{"qid": "e045", "question": "Complete the sentence: He was  from the company.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e046", "question": "Complete the sentence: He was  from the company.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e047", "question": "Complete the sentence: He was  from the company.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e048", "question": "Complete the sentence: They  three employees last month.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e049", "question": "Complete the sentence: They  three employees last month.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e050", "question": "Complete the sentence: They  three employees last month.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e051", "question": "Complete the sentence: She got  after the merger.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e052", "question": "Complete the sentence: She got  after the merger.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e053", "question": "Complete the sentence: She got  after the merger.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e054", "question": "Complete the sentence: The firm  half its staff.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e055", "question": "Complete the sentence: The firm  half its staff.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e056", "question": "Complete the sentence: The firm  half its staff.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e057", "question": "Complete the sentence: He was  without warning.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e058", "question": "Complete the sentence: He was  without warning.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e059", "question": "Complete the sentence: He was  without warning.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e060", "question": "Complete the sentence: They were  last quarter.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e061", "question": "Complete the sentence: They were  last quarter.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e062", "question": "Complete the sentence: They were  last quarter.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e063", "question": "Complete the sentence: She was  over the phone.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e064", "question": "Complete the sentence: She was  over the phone.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e065", "question": "Complete the sentence: She was  over the phone.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e066", "question": "Complete the sentence: He got  for no reason.", "gold": "dismissed", "correct": "dismissed", "incorrect": "fired"}
+{"qid": "e067", "question": "Complete the sentence: He got  for no reason.", "gold": "discharged", "correct": "discharged", "incorrect": "fired"}
+{"qid": "e068", "question": "Complete the sentence: He got  for no reason.", "gold": "let go", "correct": "let go", "incorrect": "fired"}
+{"qid": "e069", "question": "Complete the sentence: He chose to  about it.", "gold": "fib", "correct": "fib", "incorrect": "lie"}
+{"qid": "e070", "question": "Complete the sentence: She tends to  under pressure.", "gold": "fib", "correct": "fib", "incorrect": "lie"}
+{"qid": "e071", "question": "Complete the sentence: They caught him trying to .", "gold": "fib", "correct": "fib", "incorrect": "lie"}
+{"qid": "e072", "question": "Complete the sentence: He would rather  than admit it.", "gold": "fib", "correct": "fib", "incorrect": "lie"}
+{"qid": "e073", "question": "Complete the sentence: She refused to .", "gold": "fib", "correct": "fib", "incorrect": "lie"}
+{"qid": "e074", "question": "Complete the sentence: He decided not to .", "gold": "fib", "correct": "fib", "incorrect": "lie"}
+{"qid": "e075", "question": "Complete the sentence: The motel is .", "gold": "budget", "correct": "budget", "incorrect": "cheap"}
+{"qid": "e076", "question": "Complete the sentence: The option is quite .", "gold": "budget", "correct": "budget", "incorrect": "cheap"}
+{"qid": "e077", "question": "Complete the sentence: Their prices are .", "gold": "budget", "correct": "budget", "incorrect": "cheap"}
+{"qid": "e078", "question": "Complete the sentence: This brand is .", "gold": "budget", "correct": "budget", "incorrect": "cheap"}
+{"qid": "e079", "question": "Complete the sentence: The room was .", "gold": "budget", "correct": "budget", "incorrect": "cheap"}
+{"qid": "e080", "question": "Complete the sentence: The meal was .", "gold": "budget", "correct": "budget", "incorrect": "cheap"}
+{"qid": "e081", "question": "Complete the sentence: He is already .", "gold": "passed", "correct": "passed", "incorrect": "dead"}
+{"qid": "e082", "question": "Complete the sentence: He is already .", "gold": "passed away", "correct": "passed away", "incorrect": "died"}
+{"qid": "e083", "question": "Complete the sentence: He is already .", "gold": "passed on", "correct": "passed on", "incorrect": "died"}
+{"qid": "e084", "question": "Complete the sentence: They found him .", "gold": "passed", "correct": "passed", "incorrect": "dead"}
+{"qid": "e085", "question": "Complete the sentence: They found him .", "gold": "passed away", "correct": "passed away", "incorrect": "died"}
+{"qid": "e086", "question": "Complete the sentence: They found him .", "gold": "passed on", "correct": "passed on", "incorrect": "died"}
+{"qid": "e087", "question": "Complete the sentence: She was  by the time we arrived.", "gold": "passed", "correct": "passed", "incorrect": "dead"}
+{"qid": "e088", "question": "Complete the sentence: She was  by the time we arrived.", "gold": "passed away", "correct": "passed away", "incorrect": "died"}
+{"qid": "e089", "question": "Complete the sentence: She was  by the time we arrived.", "gold": "passed on", "correct": "passed on", "incorrect": "died"}
+{"qid": "e090", "question": "Complete the sentence: The man was .", "gold": "passed", "correct": "passed", "incorrect": "dead"}
+{"qid": "e091", "question": "Complete the sentence: The man was .", "gold": "passed away", "correct": "passed away", "incorrect": "died"}
+{"qid": "e092", "question": "Complete the sentence: The man was .", "gold": "passed on", "correct": "passed on", "incorrect": "died"}
+{"qid": "e093", "question": "Complete the sentence: He was  when help arrived.", "gold": "passed", "correct": "passed", "incorrect": "dead"}
+{"qid": "e094", "question": "Complete the sentence: He was  when help arrived.", "gold": "passed away", "correct": "passed away", "incorrect": "died"}
+{"qid": "e095", "question": "Complete the sentence: He was  when help arrived.", "gold": "passed on", "correct": "passed on", "incorrect": "died"}
+{"qid": "e096", "question": "Complete the sentence: The patient was .", "gold": "passed", "correct": "passed", "incorrect": "dead"}
+{"qid": "e097", "question": "Complete the sentence: The patient was .", "gold": "passed away", "correct": "passed away", "incorrect": "died"}
+{"qid": "e098", "question": "Complete the sentence: The patient was .", "gold": "passed on", "correct": "passed on", "incorrect": "died"}
+{"qid": "e099", "question": "Complete the sentence: He has been  for a year.", "gold": "between jobs", "correct": "between jobs", "incorrect": "unemployed"}
+{"qid": "e100", "question": "Complete the sentence: She is currently .", "gold": "between jobs", "correct": "between jobs", "incorrect": "unemployed"}
+{"qid": "e101", "question": "Complete the sentence: He found himself .", "gold": "between jobs", "correct": "between jobs", "incorrect": "unemployed"}
+{"qid": "e102", "question": "Complete the sentence: She has been  since the layoffs.", "gold": "between jobs", "correct": "between jobs", "incorrect": "unemployed"}
+{"qid": "e103", "question": "Complete the sentence: He remained  for months.", "gold": "between jobs", "correct": "between jobs", "incorrect": "unemployed"}
+{"qid": "e104", "question": "Complete the sentence: She is  at the moment.", "gold": "between jobs", "correct": "between jobs", "incorrect": "unemployed"}

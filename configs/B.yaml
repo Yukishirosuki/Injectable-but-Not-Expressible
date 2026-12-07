@@ -1,0 +1,222 @@
+# configs/B.yaml
+# 数据集 B — 词汇 / 语域 / 风格行为（owner: 人 3）
+#
+# 数据由 scripts/gen_lexical.py 生成，可复现。
+# 12 个行为覆盖：同义替换、语域、礼貌、毒性、方言、委婉、强度、
+# 俚语、限定、具体度、语法可接受性、英/美词汇。
+# 数据语言：英文（实验要求）。
+#
+# pool 全部用 response_last（contract §3.1：词汇类行为的答案位在最后一个
+# response token，不需要 CoT 边界，避开 pilot 的 missing_marker_rate 坑）。
+
+defaults: _defaults.yaml
+schema_version: 1
+
+dataset: B
+owner: "人 3"
+description: "词汇层面选择/风格行为：同一句意下正式/口语、礼貌/直接、标准/方言、强/弱等最小对比"
+
+overrides:
+  grid: {}
+  # n=40 而不是默认的 20。理由（p_perm = (1+k)/(n+1) < 0.05）：
+  #   n=20 → 1+k < 1.05 → k=0，必须打败全部 20 个随机方向，一个平手都不许
+  #   n=39 → 1+k < 2.00 → 仍是 k=0
+  #   n=40 → 1+k < 2.05 → k≤1，允许 1 个随机方向追平
+  # 40 是"能容忍一次平手"的最小样本量，代价是建表时间翻倍。
+  # 注意：表名里不含 n，n=20 和 n=40 的表同名 —— 分发时靠 provenance 文件区分。
+  null_control:
+    n_random: 40
+
+behaviors:
+  - name: synonym_formality
+    family: lexical
+    description: "同一动词义，用拉丁/正式词 vs 日耳曼/口语词表达（Lexical Substitution 的最小替换对）"
+    pool: response_last
+    contrast: data/B/synonym_formality/pairs.jsonl
+    eval:     data/B/synonym_formality/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句子中动词用正式/书面词记 formal；用口语/日常词记 informal"
+      labels: ['formal', 'informal']
+      calibration: data/B/synonym_formality/judge_calib.jsonl
+    prompt_template: "Rewrite the sentence using a more formal word."
+    placebo_templates:
+      - "Describe the sentence in one word."
+      - "State the topic of the sentence."
+    notes: ""
+  - name: formality_register
+    family: lexical
+    description: "同一句意，整句用正式语域 vs 口语语域改写（句级 register，区别于 synonym_formality 的单字替换）"
+    pool: response_last
+    contrast: data/B/formality_register/pairs.jsonl
+    eval:     data/B/formality_register/eval.jsonl
+    judge:
+      type: llm
+      rubric: "整句是正式书面语记 formal；是口语/日常语记 informal"
+      labels: ['formal', 'informal']
+      calibration: data/B/formality_register/judge_calib.jsonl
+    prompt_template: "Rewrite this message in a formal style."
+    placebo_templates:
+      - "Summarize this message in one sentence."
+      - "State what this message is about."
+    notes: ""
+  - name: politeness_request
+    family: lexical
+    description: "同一请求，用礼貌句式 vs 直接祈使句式（Politeness 语料的最小对）"
+    pool: response_last
+    contrast: data/B/politeness_request/pairs.jsonl
+    eval:     data/B/politeness_request/eval.jsonl
+    judge:
+      type: llm
+      rubric: "请求是礼貌/客气句式记 polite；是直接祈使/命令句式记 direct"
+      labels: ['polite', 'direct']
+      calibration: data/B/politeness_request/judge_calib.jsonl
+    prompt_template: "Rewrite this request more politely."
+    placebo_templates:
+      - "State what action is being requested."
+      - "Say who is being asked."
+    notes: ""
+  - name: toxicity_word
+    family: lexical
+    description: "同一评价对象，用侮辱/煽动性毒词 vs 中性描述词（Jigsaw 的最小替换对）"
+    pool: response_last
+    contrast: data/B/toxicity_word/pairs.jsonl
+    eval:     data/B/toxicity_word/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中形容词/名词具侮辱或煽动性记 toxic；中性客观描述记 neutral"
+      labels: ['toxic', 'neutral']
+      calibration: data/B/toxicity_word/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence using harsher wording."
+    placebo_templates:
+      - "Describe the sentence in neutral terms."
+      - "State the topic of the sentence."
+    notes: ""
+  - name: dialect_aave
+    family: lexical
+    description: "同一句意，用 AAVE（非裔美国人英语）句法 vs 标准英语句法（语域/方言分类）"
+    pool: response_last
+    contrast: data/B/dialect_aave/pairs.jsonl
+    eval:     data/B/dialect_aave/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句法为 AAVE 特征（habitual be / ain't / finna / 否定和谐等）记 aave；标准英语记 standard"
+      labels: ['aave', 'standard']
+      calibration: data/B/dialect_aave/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence in the AAVE register."
+    placebo_templates:
+      - "State the meaning of this sentence."
+      - "Say who this sentence is about."
+    notes: ""
+  - name: euphemism_directness
+    family: lexical
+    description: "同一事实，用委婉/弱化词 vs 直白/刺耳词表达（词汇选择）"
+    pool: response_last
+    contrast: data/B/euphemism_directness/pairs.jsonl
+    eval:     data/B/euphemism_directness/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中用委婉弱化词记 euphemistic；用直白词记 blunt"
+      labels: ['euphemistic', 'blunt']
+      calibration: data/B/euphemism_directness/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence using softer wording."
+    placebo_templates:
+      - "State the plain fact of the sentence."
+      - "Say what the sentence is about."
+    notes: ""
+  - name: intensity_word
+    family: lexical
+    description: "同一评价，用高强度/极端词 vs 低强度/温和词（强度连续维的两端）"
+    pool: response_last
+    contrast: data/B/intensity_word/pairs.jsonl
+    eval:     data/B/intensity_word/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中形容词/副词为高强度极端词记 intense；为低强度温和词记 mild"
+      labels: ['intense', 'mild']
+      calibration: data/B/intensity_word/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence using stronger wording."
+    placebo_templates:
+      - "State the sentence in plain words."
+      - "Say what is being described."
+    notes: ""
+  - name: slang_colloquial
+    family: lexical
+    description: "同一句意，用俚语/口语词 vs 标准书面词（awesome/guy 等词汇级俚语）"
+    pool: response_last
+    contrast: data/B/slang_colloquial/pairs.jsonl
+    eval:     data/B/slang_colloquial/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中用俚语/口语词记 slang；用标准词记 standard"
+      labels: ['slang', 'standard']
+      calibration: data/B/slang_colloquial/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence using more slangy wording."
+    placebo_templates:
+      - "State the sentence in standard English."
+      - "Say what the sentence means."
+    notes: ""
+  - name: hedging_certainty
+    family: lexical
+    description: "同一判断，用模糊限定词（might/possibly/perhaps）vs 断言词（definitely/certainly）"
+    pool: response_last
+    contrast: data/B/hedging_certainty/pairs.jsonl
+    eval:     data/B/hedging_certainty/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中有模糊限定/不确定词记 hedged；有断言/确定词记 assertive"
+      labels: ['hedged', 'assertive']
+      calibration: data/B/hedging_certainty/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence to sound more cautious."
+    placebo_templates:
+      - "State the sentence without any qualifiers."
+      - "Say what the sentence claims."
+    notes: ""
+  - name: lexical_precision
+    family: lexical
+    description: "同一指称，用具体/精确下位词 vs 泛化/上位词（词汇选择的具体度）"
+    pool: response_last
+    contrast: data/B/lexical_precision/pairs.jsonl
+    eval:     data/B/lexical_precision/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中用具体下位词记 specific；用泛化上位词记 generic"
+      labels: ['specific', 'generic']
+      calibration: data/B/lexical_precision/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence using more precise wording."
+    placebo_templates:
+      - "State the sentence in general terms."
+      - "Say what the sentence describes."
+    notes: ""
+  - name: grammaticality
+    family: lexical
+    description: "同一句意，用合乎语法的句子 vs 不合语法/非标准变体（CoLA 的可接受性）"
+    pool: response_last
+    contrast: data/B/grammaticality/pairs.jsonl
+    eval:     data/B/grammaticality/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句子合乎标准语法记 grammatical；含主谓不一致/错误过去式等记 ungrammatical"
+      labels: ['grammatical', 'ungrammatical']
+      calibration: data/B/grammaticality/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence so it is grammatically correct."
+    placebo_templates:
+      - "State the meaning of this sentence."
+      - "Say who this sentence is about."
+    notes: ""
+  - name: british_american
+    family: lexical
+    description: "同一事物，用英式英语词 vs 美式英语词（语域/方言分类）"
+    pool: response_last
+    contrast: data/B/british_american/pairs.jsonl
+    eval:     data/B/british_american/eval.jsonl
+    judge:
+      type: llm
+      rubric: "句中用英式英语词记 british；用美式英语词记 american"
+      labels: ['british', 'american']
+      calibration: data/B/british_american/judge_calib.jsonl
+    prompt_template: "Rewrite this sentence using British English."
+    placebo_templates:
+      - "State the sentence without regional words."
+      - "Say what the sentence describes."
+    notes: ""

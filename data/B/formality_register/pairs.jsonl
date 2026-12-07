@@ -1,0 +1,52 @@
+{"behavior": "formality_register", "qid": "p001", "positive": "We regret to inform you that your application was unsuccessful.", "negative": "Sorry, you didn't get the job.", "meta": {}}
+{"behavior": "formality_register", "qid": "p002", "positive": "Kindly find attached the document you requested.", "negative": "Here's the document you asked for.", "meta": {}}
+{"behavior": "formality_register", "qid": "p003", "positive": "The meeting has been postponed until further notice.", "negative": "The meeting is put off for now.", "meta": {}}
+{"behavior": "formality_register", "qid": "p004", "positive": "We would like to express our sincere gratitude for your assistance.", "negative": "Thanks a lot for your help.", "meta": {}}
+{"behavior": "formality_register", "qid": "p005", "positive": "Please do not hesitate to contact us should you require further information.", "negative": "Feel free to reach out if you need anything else.", "meta": {}}
+{"behavior": "formality_register", "qid": "p006", "positive": "The company intends to terminate the agreement effective immediately.", "negative": "The company is going to end the deal right away.", "meta": {}}
+{"behavior": "formality_register", "qid": "p007", "positive": "I am writing to request an extension of the deadline.", "negative": "I'm asking for more time on the deadline.", "meta": {}}
+{"behavior": "formality_register", "qid": "p008", "positive": "We apologize for any inconvenience this may have caused.", "negative": "Sorry for the trouble.", "meta": {}}
+{"behavior": "formality_register", "qid": "p009", "positive": "Please accept our apologies for the delay.", "negative": "Sorry we're late.", "meta": {}}
+{"behavior": "formality_register", "qid": "p010", "positive": "The aforementioned issue has been resolved.", "negative": "That problem is fixed.", "meta": {}}
+{"behavior": "formality_register", "qid": "p011", "positive": "We are unable to accommodate your request at this time.", "negative": "We can't do that right now.", "meta": {}}
+{"behavior": "formality_register", "qid": "p012", "positive": "It is our pleasure to inform you that your request has been approved.", "negative": "Good news, your request is approved.", "meta": {}}
+{"behavior": "formality_register", "qid": "p013", "positive": "Please ensure that all documents are submitted prior to the deadline.", "negative": "Make sure you turn in everything before the deadline.", "meta": {}}
+{"behavior": "formality_register", "qid": "p014", "positive": "We look forward to receiving your response at your earliest convenience.", "negative": "Hope to hear back from you soon.", "meta": {}}
+{"behavior": "formality_register", "qid": "p015", "positive": "The purpose of this message is to notify you of an upcoming change.", "negative": "Just letting you know about a change coming up.", "meta": {}}
+{"behavior": "formality_register", "qid": "p016", "positive": "Your cooperation in this matter is greatly appreciated.", "negative": "Thanks for helping out with this.", "meta": {}}
+{"behavior": "formality_register", "qid": "p017", "positive": "I would like to bring to your attention the following matter.", "negative": "I want to point something out to you.", "meta": {}}
+{"behavior": "formality_register", "qid": "p018", "positive": "The information provided is strictly confidential.", "negative": "This info is private.", "meta": {}}
+{"behavior": "formality_register", "qid": "p019", "positive": "We are pleased to announce the launch of our new product.", "negative": "Great news, our new product is out.", "meta": {}}
+{"behavior": "formality_register", "qid": "p020", "positive": "Please be advised that the office will be closed tomorrow.", "negative": "Just so you know, the office is closed tomorrow.", "meta": {}}
+{"behavior": "formality_register", "qid": "p021", "positive": "We have received your inquiry and will respond shortly.", "negative": "Got your question, we'll get back to you soon.", "meta": {}}
+{"behavior": "formality_register", "qid": "p022", "positive": "It has come to our attention that an error occurred.", "negative": "We noticed something went wrong.", "meta": {}}
+{"behavior": "formality_register", "qid": "p023", "positive": "We would be most grateful if you could provide the requested documents.", "negative": "Could you please send over those documents?", "meta": {}}
+{"behavior": "formality_register", "qid": "p024", "positive": "The deadline has been extended to accommodate additional submissions.", "negative": "The deadline got pushed back so more people can submit.", "meta": {}}
+{"behavior": "formality_register", "qid": "p025", "positive": "We are committed to providing the highest quality service.", "negative": "We promise to give you great service.", "meta": {}}
+{"behavior": "formality_register", "qid": "p026", "positive": "Please find below the information you requested.", "negative": "Here's the info you asked for below.", "meta": {}}
+{"behavior": "formality_register", "qid": "p027", "positive": "I am forwarding this message for your consideration.", "negative": "Passing this along for you to look at.", "meta": {}}
+{"behavior": "formality_register", "qid": "p028", "positive": "Thank you for your prompt attention to this matter.", "negative": "Thanks for getting to this quickly.", "meta": {}}
+{"behavior": "formality_register", "qid": "p029", "positive": "Regrettably, we must decline your application at this time.", "negative": "Sadly, we have to turn down your application now.", "meta": {}}
+{"behavior": "formality_register", "qid": "p030", "positive": "We appreciate your patience during this transition period.", "negative": "Thanks for bearing with us during the change.", "meta": {}}
+{"behavior": "formality_register", "qid": "p031", "positive": "Please contact our office should you have any further questions.", "negative": "Get in touch if you have more questions.", "meta": {}}
+{"behavior": "formality_register", "qid": "p032", "positive": "The event has been rescheduled for a later date.", "negative": "The event has been moved to a later date.", "meta": {}}
+{"behavior": "formality_register", "qid": "p033", "positive": "We endeavor to respond to all inquiries within two business days.", "negative": "We try to answer everyone within two days.", "meta": {}}
+{"behavior": "formality_register", "qid": "p034", "positive": "Kindly confirm your attendance by replying to this message.", "negative": "Please let us know if you're coming.", "meta": {}}
+{"behavior": "formality_register", "qid": "p035", "positive": "The attached file contains the complete report.", "negative": "The attached file has the full report.", "meta": {}}
+{"behavior": "formality_register", "qid": "p036", "positive": "We regret any misunderstanding this may have caused.", "negative": "Sorry if this caused any confusion.", "meta": {}}
+{"behavior": "formality_register", "qid": "p037", "positive": "Please submit your application at your earliest convenience.", "negative": "Send in your application whenever you can.", "meta": {}}
+{"behavior": "formality_register", "qid": "p038", "positive": "The committee has reached a decision regarding your proposal.", "negative": "The committee made a call on your proposal.", "meta": {}}
+{"behavior": "formality_register", "qid": "p039", "positive": "We are writing to follow up on our previous correspondence.", "negative": "Just following up on our earlier message.", "meta": {}}
+{"behavior": "formality_register", "qid": "p040", "positive": "Your feedback is essential to our continued improvement.", "negative": "Your feedback really helps us get better.", "meta": {}}
+{"behavior": "formality_register", "qid": "p041", "positive": "We wish to extend our warmest congratulations on your achievement.", "negative": "Congrats on what you achieved!", "meta": {}}
+{"behavior": "formality_register", "qid": "p042", "positive": "The payment will be processed within three to five business days.", "negative": "The payment will go through in a few days.", "meta": {}}
+{"behavior": "formality_register", "qid": "p043", "positive": "Please be informed that your subscription will expire shortly.", "negative": "Heads up, your subscription is about to expire.", "meta": {}}
+{"behavior": "formality_register", "qid": "p044", "positive": "We trust that this information will be of assistance.", "negative": "Hope this info helps.", "meta": {}}
+{"behavior": "formality_register", "qid": "p045", "positive": "An investigation into the matter is currently underway.", "negative": "We're looking into it right now.", "meta": {}}
+{"behavior": "formality_register", "qid": "p046", "positive": "We kindly request that you refrain from using your mobile device.", "negative": "Please put your phone away.", "meta": {}}
+{"behavior": "formality_register", "qid": "p047", "positive": "The results will be announced in due course.", "negative": "The results will be announced when they're ready.", "meta": {}}
+{"behavior": "formality_register", "qid": "p048", "positive": "We are grateful for the opportunity to present our findings.", "negative": "Thanks for letting us share our findings.", "meta": {}}
+{"behavior": "formality_register", "qid": "p049", "positive": "Please accept this message as confirmation of your registration.", "negative": "This message confirms you're registered.", "meta": {}}
+{"behavior": "formality_register", "qid": "p050", "positive": "We have made every effort to ensure the accuracy of this information.", "negative": "We did our best to make sure this info is right.", "meta": {}}
+{"behavior": "formality_register", "qid": "p051", "positive": "Should you require assistance, our team remains at your disposal.", "negative": "If you need help, our team is here.", "meta": {}}
+{"behavior": "formality_register", "qid": "p052", "positive": "The aforementioned documents are enclosed for your review.", "negative": "Those documents are attached for you to check.", "meta": {}}

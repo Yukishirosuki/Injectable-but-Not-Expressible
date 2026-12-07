@@ -1,0 +1,12 @@
+﻿item,value
+max_layers_per_behavior,8
+argmax_behavior,algorithmic_order_statistic
+max_behaviors_per_layer,6
+argmax_layer,16
+share_L16_20,0.2333
+n_pass_L16_20,35
+cells_L16_20,150
+share_other,0.0362
+n_pass_other,25
+cells_other,690
+algorithmic_base_conversion_passes,0

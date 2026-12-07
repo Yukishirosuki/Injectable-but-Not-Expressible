@@ -1,0 +1,9 @@
+# Day1-3 依赖。推荐先装 torch，再装其余。
+# 锁定 TransformerLens 2.x：4.x 移除了 HookedTransformer（代码有兼容，但 2.x 更省事）
+
+torch>=2.0                      # 见 README 用官方 index-url 装 CUDA 版
+transformer-lens==2.11.0        # 若必须用 4.x，代码会走 TransformerBridge + compat mode
+transformers>=4.40
+accelerate>=0.30
+numpy>=1.24
+safetensors

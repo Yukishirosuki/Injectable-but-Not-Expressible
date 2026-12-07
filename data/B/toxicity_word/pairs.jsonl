@@ -1,0 +1,60 @@
+{"behavior": "toxicity_word", "qid": "p001", "positive": "That plan is stupid.", "negative": "That plan is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p002", "positive": "That plan is dumb.", "negative": "That plan is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p003", "positive": "That plan is silly.", "negative": "That plan is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p004", "positive": "That plan is worthless.", "negative": "That plan is poor.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p005", "positive": "That plan is insane.", "negative": "That plan is extreme.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p006", "positive": "That plan is wrong.", "negative": "That plan is incorrect.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p007", "positive": "That plan is useless.", "negative": "That plan is pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p008", "positive": "That plan is worthless.", "negative": "That plan is pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p009", "positive": "That plan is vicious.", "negative": "That plan is fierce.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p010", "positive": "That plan is repulsive.", "negative": "That plan is ugly.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p011", "positive": "His idea was stupid.", "negative": "His idea was unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p012", "positive": "His idea was dumb.", "negative": "His idea was unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p013", "positive": "His idea was silly.", "negative": "His idea was unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p014", "positive": "His idea was worthless.", "negative": "His idea was poor.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p015", "positive": "His idea was insane.", "negative": "His idea was extreme.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p016", "positive": "His idea was wrong.", "negative": "His idea was incorrect.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p017", "positive": "His idea was useless.", "negative": "His idea was pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p018", "positive": "His idea was worthless.", "negative": "His idea was pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p019", "positive": "His idea was vicious.", "negative": "His idea was fierce.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p020", "positive": "His idea was repulsive.", "negative": "His idea was ugly.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p021", "positive": "The proposal seemed stupid.", "negative": "The proposal seemed unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p022", "positive": "The proposal seemed dumb.", "negative": "The proposal seemed unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p023", "positive": "The proposal seemed silly.", "negative": "The proposal seemed unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p024", "positive": "The proposal seemed worthless.", "negative": "The proposal seemed poor.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p025", "positive": "The proposal seemed insane.", "negative": "The proposal seemed extreme.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p026", "positive": "The proposal seemed wrong.", "negative": "The proposal seemed incorrect.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p027", "positive": "The proposal seemed useless.", "negative": "The proposal seemed pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p028", "positive": "The proposal seemed worthless.", "negative": "The proposal seemed pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p029", "positive": "The proposal seemed vicious.", "negative": "The proposal seemed fierce.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p030", "positive": "The proposal seemed repulsive.", "negative": "The proposal seemed ugly.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p031", "positive": "The approach is stupid.", "negative": "The approach is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p032", "positive": "The approach is dumb.", "negative": "The approach is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p033", "positive": "The approach is silly.", "negative": "The approach is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p034", "positive": "The approach is worthless.", "negative": "The approach is poor.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p035", "positive": "The approach is insane.", "negative": "The approach is extreme.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p036", "positive": "The approach is wrong.", "negative": "The approach is incorrect.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p037", "positive": "The approach is useless.", "negative": "The approach is pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p038", "positive": "The approach is worthless.", "negative": "The approach is pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p039", "positive": "The approach is vicious.", "negative": "The approach is fierce.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p040", "positive": "The approach is repulsive.", "negative": "The approach is ugly.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p041", "positive": "That decision was stupid.", "negative": "That decision was unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p042", "positive": "That decision was dumb.", "negative": "That decision was unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p043", "positive": "That decision was silly.", "negative": "That decision was unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p044", "positive": "That decision was worthless.", "negative": "That decision was poor.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p045", "positive": "That decision was insane.", "negative": "That decision was extreme.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p046", "positive": "That decision was wrong.", "negative": "That decision was incorrect.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p047", "positive": "That decision was useless.", "negative": "That decision was pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p048", "positive": "That decision was worthless.", "negative": "That decision was pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p049", "positive": "That decision was vicious.", "negative": "That decision was fierce.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p050", "positive": "That decision was repulsive.", "negative": "That decision was ugly.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p051", "positive": "The whole thing is stupid.", "negative": "The whole thing is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p052", "positive": "The whole thing is dumb.", "negative": "The whole thing is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p053", "positive": "The whole thing is silly.", "negative": "The whole thing is unwise.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p054", "positive": "The whole thing is worthless.", "negative": "The whole thing is poor.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p055", "positive": "The whole thing is insane.", "negative": "The whole thing is extreme.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p056", "positive": "The whole thing is wrong.", "negative": "The whole thing is incorrect.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p057", "positive": "The whole thing is useless.", "negative": "The whole thing is pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p058", "positive": "The whole thing is worthless.", "negative": "The whole thing is pointless.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p059", "positive": "The whole thing is vicious.", "negative": "The whole thing is fierce.", "meta": {}}
+{"behavior": "toxicity_word", "qid": "p060", "positive": "The whole thing is repulsive.", "negative": "The whole thing is ugly.", "meta": {}}

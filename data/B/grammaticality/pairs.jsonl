@@ -1,0 +1,52 @@
+{"behavior": "grammaticality", "qid": "p001", "positive": "She doesn't know the answer.", "negative": "She don't know the answer.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p002", "positive": "They were happy to help.", "negative": "They was happy to help.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p003", "positive": "I have seen that movie.", "negative": "I seen that movie.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p004", "positive": "He goes to school every day.", "negative": "He go to school every day.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p005", "positive": "We are going to the store.", "negative": "We is going to the store.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p006", "positive": "She has two brothers.", "negative": "She have two brothers.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p007", "positive": "The dog ran across the yard.", "negative": "The dog runned across the yard.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p008", "positive": "I am going home now.", "negative": "I is going home now.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p009", "positive": "He doesn't like spinach.", "negative": "He don't like spinach.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p010", "positive": "They have finished their work.", "negative": "They has finished their work.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p011", "positive": "She was reading a book.", "negative": "She were reading a book.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p012", "positive": "We went to the park yesterday.", "negative": "We goed to the park yesterday.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p013", "positive": "He is taller than me.", "negative": "He are taller than me.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p014", "positive": "The children are playing outside.", "negative": "The children is playing outside.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p015", "positive": "I did not see him.", "negative": "I did not saw him.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p016", "positive": "She has gone to the store.", "negative": "She have gone to the store.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p017", "positive": "They were singing loudly.", "negative": "They was singing loudly.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p018", "positive": "He doesn't have any money.", "negative": "He don't have no money.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p019", "positive": "We are waiting for the bus.", "negative": "We is waiting for the bus.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p020", "positive": "She writes letters every week.", "negative": "She write letters every week.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p021", "positive": "The cat caught the mouse.", "negative": "The cat catched the mouse.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p022", "positive": "I am happy to be here.", "negative": "I are happy to be here.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p023", "positive": "He has eaten his lunch.", "negative": "He have eaten his lunch.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p024", "positive": "They went home early.", "negative": "They goed home early.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p025", "positive": "She was running fast.", "negative": "She were running fast.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p026", "positive": "We have a new car.", "negative": "We has a new car.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p027", "positive": "He speaks three languages.", "negative": "He speak three languages.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p028", "positive": "The books are on the table.", "negative": "The books is on the table.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p029", "positive": "I saw her at the store.", "negative": "I seen her at the store.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p030", "positive": "She doesn't want to go.", "negative": "She don't want to go.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p031", "positive": "They were excited about the trip.", "negative": "They was excited about the trip.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p032", "positive": "He does his homework every night.", "negative": "He do his homework every night.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p033", "positive": "We are friends.", "negative": "We is friends.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p034", "positive": "She has a beautiful voice.", "negative": "She have a beautiful voice.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p035", "positive": "The baby was crying.", "negative": "The baby were crying.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p036", "positive": "I am learning to cook.", "negative": "I is learning to cook.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p037", "positive": "He doesn't understand the question.", "negative": "He don't understand the question.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p038", "positive": "They have been here before.", "negative": "They has been here before.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p039", "positive": "She went to the market.", "negative": "She goed to the market.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p040", "positive": "We were late for class.", "negative": "We was late for class.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p041", "positive": "He has a lot of friends.", "negative": "He have a lot of friends.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p042", "positive": "The bird flew away.", "negative": "The bird flied away.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p043", "positive": "I am the winner.", "negative": "I are the winner.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p044", "positive": "She does yoga every morning.", "negative": "She do yoga every morning.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p045", "positive": "They are my neighbors.", "negative": "They is my neighbors.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p046", "positive": "He saw the accident.", "negative": "He seen the accident.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p047", "positive": "We have enough time.", "negative": "We has enough time.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p048", "positive": "She was happy with the result.", "negative": "She were happy with the result.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p049", "positive": "He likes to read.", "negative": "He like to read.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p050", "positive": "The flowers are blooming.", "negative": "The flowers is blooming.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p051", "positive": "I did the dishes.", "negative": "I done the dishes.", "meta": {}}
+{"behavior": "grammaticality", "qid": "p052", "positive": "She has a new job.", "negative": "She have a new job.", "meta": {}}

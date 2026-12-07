@@ -1,0 +1,52 @@
+{"behavior": "politeness_request", "qid": "p001", "positive": "Could you please close the door?", "negative": "Close the door.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p002", "positive": "Would you mind passing me the salt?", "negative": "Pass me the salt.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p003", "positive": "I would appreciate it if you could send the report.", "negative": "Send the report.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p004", "positive": "Would it be possible for you to help me?", "negative": "Help me.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p005", "positive": "Could you kindly lower your voice?", "negative": "Keep your voice down.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p006", "positive": "May I borrow your pen for a moment?", "negative": "Give me your pen.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p007", "positive": "I was wondering if you could lend me your notes.", "negative": "Lend me your notes.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p008", "positive": "Could you please turn down the music?", "negative": "Turn down the music.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p009", "positive": "Would you be so kind as to wait a moment?", "negative": "Wait.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p010", "positive": "Do you think you could take a look at this?", "negative": "Look at this.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p011", "positive": "I'd be grateful if you could reply by Friday.", "negative": "Reply by Friday.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p012", "positive": "Would you mind moving your car?", "negative": "Move your car.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p013", "positive": "Could you please speak more slowly?", "negative": "Speak slower.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p014", "positive": "May I ask you to repeat that?", "negative": "Repeat that.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p015", "positive": "I would appreciate your sending the file over.", "negative": "Send the file over.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p016", "positive": "Could I possibly get a glass of water?", "negative": "Get me a glass of water.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p017", "positive": "Would you be willing to cover my shift?", "negative": "Cover my shift.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p018", "positive": "Could you please hold the door open?", "negative": "Hold the door open.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p019", "positive": "I was hoping you could check my work.", "negative": "Check my work.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p020", "positive": "Would it be alright if I sat here?", "negative": "Let me sit here.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p021", "positive": "Could you kindly pass the agenda?", "negative": "Pass the agenda.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p022", "positive": "Might I have a word with you?", "negative": "I need to talk to you.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p023", "positive": "Would you please silence your phone?", "negative": "Silence your phone.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p024", "positive": "I'd be much obliged if you could wait outside.", "negative": "Wait outside.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p025", "positive": "Could you do me a favor and sign this?", "negative": "Sign this.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p026", "positive": "Would you mind stepping aside?", "negative": "Step aside.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p027", "positive": "Please, if you don't mind, close the window.", "negative": "Close the window.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p028", "positive": "May I trouble you for the time?", "negative": "What time is it?", "meta": {}}
+{"behavior": "politeness_request", "qid": "p029", "positive": "I would appreciate it if you kept the noise down.", "negative": "Keep the noise down.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p030", "positive": "Could you possibly move over a bit?", "negative": "Move over.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p031", "positive": "Would you be so kind as to explain this?", "negative": "Explain this.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p032", "positive": "I'd appreciate your patience.", "negative": "Be patient.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p033", "positive": "Could you please pass the message along?", "negative": "Pass the message along.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p034", "positive": "Would you mind taking a message?", "negative": "Take a message.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p035", "positive": "May I suggest you reconsider?", "negative": "Think again.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p036", "positive": "Could I ask you to wait a moment?", "negative": "Wait a moment.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p037", "positive": "I was wondering if you might help me move.", "negative": "Help me move.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p038", "positive": "Would you care to join us for dinner?", "negative": "Come to dinner with us.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p039", "positive": "Could you kindly refrain from interrupting?", "negative": "Stop interrupting.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p040", "positive": "I'd be grateful if you could proofread this.", "negative": "Proofread this.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p041", "positive": "Would you mind if I opened the window?", "negative": "I'm opening the window.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p042", "positive": "Could you please email me the details?", "negative": "Email me the details.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p043", "positive": "Might I borrow your charger?", "negative": "Give me your charger.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p044", "positive": "Would it be possible to reschedule?", "negative": "Reschedule.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p045", "positive": "I would appreciate your signing the form.", "negative": "Sign the form.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p046", "positive": "Could you do me a favor and pick that up?", "negative": "Pick that up.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p047", "positive": "Would you be able to take a look?", "negative": "Take a look.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p048", "positive": "Please, could you wait your turn?", "negative": "Wait your turn.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p049", "positive": "I'd be most grateful if you'd reconsider.", "negative": "Reconsider.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p050", "positive": "Would you mind closing the door behind you?", "negative": "Close the door behind you.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p051", "positive": "Could I trouble you to hold this?", "negative": "Hold this.", "meta": {}}
+{"behavior": "politeness_request", "qid": "p052", "positive": "May I please have your attention?", "negative": "Listen up.", "meta": {}}

@@ -1,0 +1,110 @@
+{"qid": "e001", "question": "Complete the sentence: We will  the project next week.", "gold": "terminate", "correct": "terminate", "incorrect": "end"}
+{"qid": "e002", "question": "Complete the sentence: We will  the project next week.", "gold": "postpone", "correct": "postpone", "incorrect": "put off"}
+{"qid": "e003", "question": "Complete the sentence: We will  the project next week.", "gold": "authorize", "correct": "authorize", "incorrect": "okay"}
+{"qid": "e004", "question": "Complete the sentence: We will  the project next week.", "gold": "halt", "correct": "halt", "incorrect": "stop"}
+{"qid": "e005", "question": "Complete the sentence: We will  the project next week.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e006", "question": "Complete the sentence: We will  the project next week.", "gold": "create", "correct": "create", "incorrect": "make"}
+{"qid": "e007", "question": "Complete the sentence: Please  the meeting until Friday.", "gold": "terminate", "correct": "terminate", "incorrect": "end"}
+{"qid": "e008", "question": "Complete the sentence: Please  the meeting until Friday.", "gold": "postpone", "correct": "postpone", "incorrect": "put off"}
+{"qid": "e009", "question": "Complete the sentence: Please  the meeting until Friday.", "gold": "authorize", "correct": "authorize", "incorrect": "okay"}
+{"qid": "e010", "question": "Complete the sentence: Please  the meeting until Friday.", "gold": "halt", "correct": "halt", "incorrect": "stop"}
+{"qid": "e011", "question": "Complete the sentence: Please  the meeting until Friday.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e012", "question": "Complete the sentence: Please  the meeting until Friday.", "gold": "create", "correct": "create", "incorrect": "make"}
+{"qid": "e013", "question": "Complete the sentence: They should  the work immediately.", "gold": "terminate", "correct": "terminate", "incorrect": "end"}
+{"qid": "e014", "question": "Complete the sentence: They should  the work immediately.", "gold": "postpone", "correct": "postpone", "incorrect": "put off"}
+{"qid": "e015", "question": "Complete the sentence: They should  the work immediately.", "gold": "authorize", "correct": "authorize", "incorrect": "okay"}
+{"qid": "e016", "question": "Complete the sentence: They should  the work immediately.", "gold": "halt", "correct": "halt", "incorrect": "stop"}
+{"qid": "e017", "question": "Complete the sentence: They should  the work immediately.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e018", "question": "Complete the sentence: They should  the work immediately.", "gold": "create", "correct": "create", "incorrect": "make"}
+{"qid": "e019", "question": "Complete the sentence: The team will  the task by noon.", "gold": "terminate", "correct": "terminate", "incorrect": "end"}
+{"qid": "e020", "question": "Complete the sentence: The team will  the task by noon.", "gold": "postpone", "correct": "postpone", "incorrect": "put off"}
+{"qid": "e021", "question": "Complete the sentence: The team will  the task by noon.", "gold": "authorize", "correct": "authorize", "incorrect": "okay"}
+{"qid": "e022", "question": "Complete the sentence: The team will  the task by noon.", "gold": "halt", "correct": "halt", "incorrect": "stop"}
+{"qid": "e023", "question": "Complete the sentence: The team will  the task by noon.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e024", "question": "Complete the sentence: The team will  the task by noon.", "gold": "create", "correct": "create", "incorrect": "make"}
+{"qid": "e025", "question": "Complete the sentence: We must  the operation today.", "gold": "terminate", "correct": "terminate", "incorrect": "end"}
+{"qid": "e026", "question": "Complete the sentence: We must  the operation today.", "gold": "postpone", "correct": "postpone", "incorrect": "put off"}
+{"qid": "e027", "question": "Complete the sentence: We must  the operation today.", "gold": "authorize", "correct": "authorize", "incorrect": "okay"}
+{"qid": "e028", "question": "Complete the sentence: We must  the operation today.", "gold": "halt", "correct": "halt", "incorrect": "stop"}
+{"qid": "e029", "question": "Complete the sentence: We must  the operation today.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e030", "question": "Complete the sentence: We must  the operation today.", "gold": "create", "correct": "create", "incorrect": "make"}
+{"qid": "e031", "question": "Complete the sentence: We will  the supplies today.", "gold": "purchase", "correct": "purchase", "incorrect": "buy"}
+{"qid": "e032", "question": "Complete the sentence: We will  the supplies today.", "gold": "require", "correct": "require", "incorrect": "need"}
+{"qid": "e033", "question": "Complete the sentence: We will  the supplies today.", "gold": "retain", "correct": "retain", "incorrect": "keep"}
+{"qid": "e034", "question": "Complete the sentence: We will  the supplies today.", "gold": "provide", "correct": "provide", "incorrect": "give"}
+{"qid": "e035", "question": "Complete the sentence: We will  the supplies today.", "gold": "distribute", "correct": "distribute", "incorrect": "hand out"}
+{"qid": "e036", "question": "Complete the sentence: We will  the supplies today.", "gold": "locate", "correct": "locate", "incorrect": "find"}
+{"qid": "e037", "question": "Complete the sentence: Please  the report by Friday.", "gold": "purchase", "correct": "purchase", "incorrect": "buy"}
+{"qid": "e038", "question": "Complete the sentence: Please  the report by Friday.", "gold": "require", "correct": "require", "incorrect": "need"}
+{"qid": "e039", "question": "Complete the sentence: Please  the report by Friday.", "gold": "retain", "correct": "retain", "incorrect": "keep"}
+{"qid": "e040", "question": "Complete the sentence: Please  the report by Friday.", "gold": "provide", "correct": "provide", "incorrect": "give"}
+{"qid": "e041", "question": "Complete the sentence: Please  the report by Friday.", "gold": "distribute", "correct": "distribute", "incorrect": "hand out"}
+{"qid": "e042", "question": "Complete the sentence: Please  the report by Friday.", "gold": "locate", "correct": "locate", "incorrect": "find"}
+{"qid": "e043", "question": "Complete the sentence: They must  the permits first.", "gold": "purchase", "correct": "purchase", "incorrect": "buy"}
+{"qid": "e044", "question": "Complete the sentence: They must  the permits first.", "gold": "require", "correct": "require", "incorrect": "need"}
+{"qid": "e045", "question": "Complete the sentence: They must  the permits first.", "gold": "retain", "correct": "retain", "incorrect": "keep"}
+{"qid": "e046", "question": "Complete the sentence: They must  the permits first.", "gold": "provide", "correct": "provide", "incorrect": "give"}
+{"qid": "e047", "question": "Complete the sentence: They must  the permits first.", "gold": "distribute", "correct": "distribute", "incorrect": "hand out"}
+{"qid": "e048", "question": "Complete the sentence: They must  the permits first.", "gold": "locate", "correct": "locate", "incorrect": "find"}
+{"qid": "e049", "question": "Complete the sentence: She will  the funds tomorrow.", "gold": "purchase", "correct": "purchase", "incorrect": "buy"}
+{"qid": "e050", "question": "Complete the sentence: She will  the funds tomorrow.", "gold": "require", "correct": "require", "incorrect": "need"}
+{"qid": "e051", "question": "Complete the sentence: She will  the funds tomorrow.", "gold": "retain", "correct": "retain", "incorrect": "keep"}
+{"qid": "e052", "question": "Complete the sentence: She will  the funds tomorrow.", "gold": "provide", "correct": "provide", "incorrect": "give"}
+{"qid": "e053", "question": "Complete the sentence: She will  the funds tomorrow.", "gold": "distribute", "correct": "distribute", "incorrect": "hand out"}
+{"qid": "e054", "question": "Complete the sentence: She will  the funds tomorrow.", "gold": "locate", "correct": "locate", "incorrect": "find"}
+{"qid": "e055", "question": "Complete the sentence: We need to  the equipment.", "gold": "purchase", "correct": "purchase", "incorrect": "buy"}
+{"qid": "e056", "question": "Complete the sentence: We need to  the equipment.", "gold": "require", "correct": "require", "incorrect": "need"}
+{"qid": "e057", "question": "Complete the sentence: We need to  the equipment.", "gold": "retain", "correct": "retain", "incorrect": "keep"}
+{"qid": "e058", "question": "Complete the sentence: We need to  the equipment.", "gold": "provide", "correct": "provide", "incorrect": "give"}
+{"qid": "e059", "question": "Complete the sentence: We need to  the equipment.", "gold": "distribute", "correct": "distribute", "incorrect": "hand out"}
+{"qid": "e060", "question": "Complete the sentence: We need to  the equipment.", "gold": "locate", "correct": "locate", "incorrect": "find"}
+{"qid": "e061", "question": "Complete the sentence: Please  the results clearly.", "gold": "verify", "correct": "verify", "incorrect": "check"}
+{"qid": "e062", "question": "Complete the sentence: Please  the results clearly.", "gold": "reveal", "correct": "reveal", "incorrect": "show"}
+{"qid": "e063", "question": "Complete the sentence: Please  the results clearly.", "gold": "confirm", "correct": "confirm", "incorrect": "check"}
+{"qid": "e064", "question": "Complete the sentence: Please  the results clearly.", "gold": "prove", "correct": "prove", "incorrect": "show"}
+{"qid": "e065", "question": "Complete the sentence: Please  the results clearly.", "gold": "request", "correct": "request", "incorrect": "ask"}
+{"qid": "e066", "question": "Complete the sentence: Please  the results clearly.", "gold": "discover", "correct": "discover", "incorrect": "find"}
+{"qid": "e067", "question": "Complete the sentence: We will  the message today.", "gold": "verify", "correct": "verify", "incorrect": "check"}
+{"qid": "e068", "question": "Complete the sentence: We will  the message today.", "gold": "reveal", "correct": "reveal", "incorrect": "show"}
+{"qid": "e069", "question": "Complete the sentence: We will  the message today.", "gold": "confirm", "correct": "confirm", "incorrect": "check"}
+{"qid": "e070", "question": "Complete the sentence: We will  the message today.", "gold": "prove", "correct": "prove", "incorrect": "show"}
+{"qid": "e071", "question": "Complete the sentence: We will  the message today.", "gold": "request", "correct": "request", "incorrect": "ask"}
+{"qid": "e072", "question": "Complete the sentence: We will  the message today.", "gold": "discover", "correct": "discover", "incorrect": "find"}
+{"qid": "e073", "question": "Complete the sentence: They should  the findings by Monday.", "gold": "verify", "correct": "verify", "incorrect": "check"}
+{"qid": "e074", "question": "Complete the sentence: They should  the findings by Monday.", "gold": "reveal", "correct": "reveal", "incorrect": "show"}
+{"qid": "e075", "question": "Complete the sentence: They should  the findings by Monday.", "gold": "confirm", "correct": "confirm", "incorrect": "check"}
+{"qid": "e076", "question": "Complete the sentence: They should  the findings by Monday.", "gold": "prove", "correct": "prove", "incorrect": "show"}
+{"qid": "e077", "question": "Complete the sentence: They should  the findings by Monday.", "gold": "request", "correct": "request", "incorrect": "ask"}
+{"qid": "e078", "question": "Complete the sentence: They should  the findings by Monday.", "gold": "discover", "correct": "discover", "incorrect": "find"}
+{"qid": "e079", "question": "Complete the sentence: He will  the details this afternoon.", "gold": "verify", "correct": "verify", "incorrect": "check"}
+{"qid": "e080", "question": "Complete the sentence: He will  the details this afternoon.", "gold": "reveal", "correct": "reveal", "incorrect": "show"}
+{"qid": "e081", "question": "Complete the sentence: He will  the details this afternoon.", "gold": "confirm", "correct": "confirm", "incorrect": "check"}
+{"qid": "e082", "question": "Complete the sentence: He will  the details this afternoon.", "gold": "prove", "correct": "prove", "incorrect": "show"}
+{"qid": "e083", "question": "Complete the sentence: He will  the details this afternoon.", "gold": "request", "correct": "request", "incorrect": "ask"}
+{"qid": "e084", "question": "Complete the sentence: He will  the details this afternoon.", "gold": "discover", "correct": "discover", "incorrect": "find"}
+{"qid": "e085", "question": "Complete the sentence: She can  the outcome.", "gold": "verify", "correct": "verify", "incorrect": "check"}
+{"qid": "e086", "question": "Complete the sentence: She can  the outcome.", "gold": "reveal", "correct": "reveal", "incorrect": "show"}
+{"qid": "e087", "question": "Complete the sentence: She can  the outcome.", "gold": "confirm", "correct": "confirm", "incorrect": "check"}
+{"qid": "e088", "question": "Complete the sentence: She can  the outcome.", "gold": "prove", "correct": "prove", "incorrect": "show"}
+{"qid": "e089", "question": "Complete the sentence: She can  the outcome.", "gold": "request", "correct": "request", "incorrect": "ask"}
+{"qid": "e090", "question": "Complete the sentence: She can  the outcome.", "gold": "discover", "correct": "discover", "incorrect": "find"}
+{"qid": "e091", "question": "Complete the sentence: Please  the issue at once.", "gold": "repair", "correct": "repair", "incorrect": "fix"}
+{"qid": "e092", "question": "Complete the sentence: Please  the issue at once.", "gold": "resolve", "correct": "resolve", "incorrect": "fix"}
+{"qid": "e093", "question": "Complete the sentence: Please  the issue at once.", "gold": "construct", "correct": "construct", "incorrect": "build"}
+{"qid": "e094", "question": "Complete the sentence: Please  the issue at once.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e095", "question": "Complete the sentence: We will  the bridge this weekend.", "gold": "repair", "correct": "repair", "incorrect": "fix"}
+{"qid": "e096", "question": "Complete the sentence: We will  the bridge this weekend.", "gold": "resolve", "correct": "resolve", "incorrect": "fix"}
+{"qid": "e097", "question": "Complete the sentence: We will  the bridge this weekend.", "gold": "construct", "correct": "construct", "incorrect": "build"}
+{"qid": "e098", "question": "Complete the sentence: We will  the bridge this weekend.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e099", "question": "Complete the sentence: They must  the defect quickly.", "gold": "repair", "correct": "repair", "incorrect": "fix"}
+{"qid": "e100", "question": "Complete the sentence: They must  the defect quickly.", "gold": "resolve", "correct": "resolve", "incorrect": "fix"}
+{"qid": "e101", "question": "Complete the sentence: They must  the defect quickly.", "gold": "construct", "correct": "construct", "incorrect": "build"}
+{"qid": "e102", "question": "Complete the sentence: They must  the defect quickly.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e103", "question": "Complete the sentence: She will  the problem now.", "gold": "repair", "correct": "repair", "incorrect": "fix"}
+{"qid": "e104", "question": "Complete the sentence: She will  the problem now.", "gold": "resolve", "correct": "resolve", "incorrect": "fix"}
+{"qid": "e105", "question": "Complete the sentence: She will  the problem now.", "gold": "construct", "correct": "construct", "incorrect": "build"}
+{"qid": "e106", "question": "Complete the sentence: She will  the problem now.", "gold": "alter", "correct": "alter", "incorrect": "change"}
+{"qid": "e107", "question": "Complete the sentence: The crew will  the machine today.", "gold": "repair", "correct": "repair", "incorrect": "fix"}
+{"qid": "e108", "question": "Complete the sentence: The crew will  the machine today.", "gold": "resolve", "correct": "resolve", "incorrect": "fix"}
+{"qid": "e109", "question": "Complete the sentence: The crew will  the machine today.", "gold": "construct", "correct": "construct", "incorrect": "build"}
+{"qid": "e110", "question": "Complete the sentence: The crew will  the machine today.", "gold": "alter", "correct": "alter", "incorrect": "change"}

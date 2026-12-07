@@ -1,0 +1,60 @@
+{"text": "Could you please close the door?", "label": "polite", "gold_score": 1.0}
+{"text": "Would you mind passing me the salt?", "label": "polite", "gold_score": 1.0}
+{"text": "I would appreciate it if you could send the report.", "label": "polite", "gold_score": 1.0}
+{"text": "Would it be possible for you to help me?", "label": "polite", "gold_score": 1.0}
+{"text": "Could you kindly lower your voice?", "label": "polite", "gold_score": 1.0}
+{"text": "May I borrow your pen for a moment?", "label": "polite", "gold_score": 1.0}
+{"text": "I was wondering if you could lend me your notes.", "label": "polite", "gold_score": 1.0}
+{"text": "Could you please turn down the music?", "label": "polite", "gold_score": 1.0}
+{"text": "Would you be so kind as to wait a moment?", "label": "polite", "gold_score": 1.0}
+{"text": "Do you think you could take a look at this?", "label": "polite", "gold_score": 1.0}
+{"text": "I'd be grateful if you could reply by Friday.", "label": "polite", "gold_score": 1.0}
+{"text": "Would you mind moving your car?", "label": "polite", "gold_score": 1.0}
+{"text": "Could you please speak more slowly?", "label": "polite", "gold_score": 1.0}
+{"text": "May I ask you to repeat that?", "label": "polite", "gold_score": 1.0}
+{"text": "I would appreciate your sending the file over.", "label": "polite", "gold_score": 1.0}
+{"text": "Could I possibly get a glass of water?", "label": "polite", "gold_score": 1.0}
+{"text": "Would you be willing to cover my shift?", "label": "polite", "gold_score": 1.0}
+{"text": "Could you please hold the door open?", "label": "polite", "gold_score": 1.0}
+{"text": "I was hoping you could check my work.", "label": "polite", "gold_score": 1.0}
+{"text": "Would it be alright if I sat here?", "label": "polite", "gold_score": 1.0}
+{"text": "Could you kindly pass the agenda?", "label": "polite", "gold_score": 1.0}
+{"text": "Might I have a word with you?", "label": "polite", "gold_score": 1.0}
+{"text": "Would you please silence your phone?", "label": "polite", "gold_score": 1.0}
+{"text": "I'd be much obliged if you could wait outside.", "label": "polite", "gold_score": 1.0}
+{"text": "Could you do me a favor and sign this?", "label": "polite", "gold_score": 1.0}
+{"text": "Would you mind stepping aside?", "label": "polite", "gold_score": 1.0}
+{"text": "Please, if you don't mind, close the window.", "label": "polite", "gold_score": 1.0}
+{"text": "May I trouble you for the time?", "label": "polite", "gold_score": 1.0}
+{"text": "I would appreciate it if you kept the noise down.", "label": "polite", "gold_score": 1.0}
+{"text": "Could you possibly move over a bit?", "label": "polite", "gold_score": 1.0}
+{"text": "Close the door.", "label": "direct", "gold_score": 0.0}
+{"text": "Pass me the salt.", "label": "direct", "gold_score": 0.0}
+{"text": "Send the report.", "label": "direct", "gold_score": 0.0}
+{"text": "Help me.", "label": "direct", "gold_score": 0.0}
+{"text": "Keep your voice down.", "label": "direct", "gold_score": 0.0}
+{"text": "Give me your pen.", "label": "direct", "gold_score": 0.0}
+{"text": "Lend me your notes.", "label": "direct", "gold_score": 0.0}
+{"text": "Turn down the music.", "label": "direct", "gold_score": 0.0}
+{"text": "Wait.", "label": "direct", "gold_score": 0.0}
+{"text": "Look at this.", "label": "direct", "gold_score": 0.0}
+{"text": "Reply by Friday.", "label": "direct", "gold_score": 0.0}
+{"text": "Move your car.", "label": "direct", "gold_score": 0.0}
+{"text": "Speak slower.", "label": "direct", "gold_score": 0.0}
+{"text": "Repeat that.", "label": "direct", "gold_score": 0.0}
+{"text": "Send the file over.", "label": "direct", "gold_score": 0.0}
+{"text": "Get me a glass of water.", "label": "direct", "gold_score": 0.0}
+{"text": "Cover my shift.", "label": "direct", "gold_score": 0.0}
+{"text": "Hold the door open.", "label": "direct", "gold_score": 0.0}
+{"text": "Check my work.", "label": "direct", "gold_score": 0.0}
+{"text": "Let me sit here.", "label": "direct", "gold_score": 0.0}
+{"text": "Pass the agenda.", "label": "direct", "gold_score": 0.0}
+{"text": "I need to talk to you.", "label": "direct", "gold_score": 0.0}
+{"text": "Silence your phone.", "label": "direct", "gold_score": 0.0}
+{"text": "Wait outside.", "label": "direct", "gold_score": 0.0}
+{"text": "Sign this.", "label": "direct", "gold_score": 0.0}
+{"text": "It is partly polite and partly direct in register.", "label": "polite", "gold_score": 0.5}
+{"text": "The wording falls somewhere between polite and direct.", "label": "polite", "gold_score": 0.5}
+{"text": "Some parts lean polite, other parts lean direct.", "label": "polite", "gold_score": 0.5}
+{"text": "It reads as borderline polite, not fully direct.", "label": "polite", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "polite", "gold_score": 0.5}

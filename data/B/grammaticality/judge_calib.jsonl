@@ -1,0 +1,55 @@
+{"text": "He doesn't have any money.", "label": "grammatical", "gold_score": 1.0}
+{"text": "He doesn't like spinach.", "label": "grammatical", "gold_score": 1.0}
+{"text": "He goes to school every day.", "label": "grammatical", "gold_score": 1.0}
+{"text": "He has eaten his lunch.", "label": "grammatical", "gold_score": 1.0}
+{"text": "He is taller than me.", "label": "grammatical", "gold_score": 1.0}
+{"text": "He speaks three languages.", "label": "grammatical", "gold_score": 1.0}
+{"text": "I am going home now.", "label": "grammatical", "gold_score": 1.0}
+{"text": "I am happy to be here.", "label": "grammatical", "gold_score": 1.0}
+{"text": "I did not see him.", "label": "grammatical", "gold_score": 1.0}
+{"text": "I have seen that movie.", "label": "grammatical", "gold_score": 1.0}
+{"text": "I saw her at the store.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She doesn't know the answer.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She doesn't want to go.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She has gone to the store.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She has two brothers.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She was reading a book.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She was running fast.", "label": "grammatical", "gold_score": 1.0}
+{"text": "She writes letters every week.", "label": "grammatical", "gold_score": 1.0}
+{"text": "The books are on the table.", "label": "grammatical", "gold_score": 1.0}
+{"text": "The cat caught the mouse.", "label": "grammatical", "gold_score": 1.0}
+{"text": "The children are playing outside.", "label": "grammatical", "gold_score": 1.0}
+{"text": "The dog ran across the yard.", "label": "grammatical", "gold_score": 1.0}
+{"text": "They have finished their work.", "label": "grammatical", "gold_score": 1.0}
+{"text": "They went home early.", "label": "grammatical", "gold_score": 1.0}
+{"text": "They were happy to help.", "label": "grammatical", "gold_score": 1.0}
+{"text": "They were singing loudly.", "label": "grammatical", "gold_score": 1.0}
+{"text": "We are going to the store.", "label": "grammatical", "gold_score": 1.0}
+{"text": "We are waiting for the bus.", "label": "grammatical", "gold_score": 1.0}
+{"text": "We have a new car.", "label": "grammatical", "gold_score": 1.0}
+{"text": "We went to the park yesterday.", "label": "grammatical", "gold_score": 1.0}
+{"text": "He are taller than me.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "He don't have no money.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "He don't like spinach.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "He go to school every day.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "He have eaten his lunch.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "I are happy to be here.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "I did not saw him.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "I is going home now.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "I seen that movie.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "She don't know the answer.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "She have gone to the store.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "She have two brothers.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "She were reading a book.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "She were running fast.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "She write letters every week.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "The cat catched the mouse.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "The children is playing outside.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "The dog runned across the yard.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "They goed home early.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "They has finished their work.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "They was happy to help.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "They was singing loudly.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "We goed to the park yesterday.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "We is going to the store.", "label": "ungrammatical", "gold_score": 0.0}
+{"text": "We is waiting for the bus.", "label": "ungrammatical", "gold_score": 0.0}

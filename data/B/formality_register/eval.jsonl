@@ -1,0 +1,112 @@
+{"qid": "e001", "question": "Complete the sentence: The change was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e002", "question": "Complete the sentence: The change was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e003", "question": "Complete the sentence: The change was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e004", "question": "Complete the sentence: The change was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e005", "question": "Complete the sentence: The change was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e006", "question": "Complete the sentence: The change was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e007", "question": "Complete the sentence: The change was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e008", "question": "Complete the sentence: The change was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e009", "question": "Complete the sentence: The change was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e010", "question": "Complete the sentence: The change was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e011", "question": "Complete the sentence: The change was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e012", "question": "Complete the sentence: The change was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e013", "question": "Complete the sentence: The change was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e014", "question": "Complete the sentence: The change was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e015", "question": "Complete the sentence: The support was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e016", "question": "Complete the sentence: The support was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e017", "question": "Complete the sentence: The support was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e018", "question": "Complete the sentence: The support was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e019", "question": "Complete the sentence: The support was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e020", "question": "Complete the sentence: The support was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e021", "question": "Complete the sentence: The support was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e022", "question": "Complete the sentence: The support was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e023", "question": "Complete the sentence: The support was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e024", "question": "Complete the sentence: The support was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e025", "question": "Complete the sentence: The support was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e026", "question": "Complete the sentence: The support was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e027", "question": "Complete the sentence: The support was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e028", "question": "Complete the sentence: The support was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e029", "question": "Complete the sentence: The funding was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e030", "question": "Complete the sentence: The funding was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e031", "question": "Complete the sentence: The funding was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e032", "question": "Complete the sentence: The funding was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e033", "question": "Complete the sentence: The funding was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e034", "question": "Complete the sentence: The funding was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e035", "question": "Complete the sentence: The funding was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e036", "question": "Complete the sentence: The funding was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e037", "question": "Complete the sentence: The funding was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e038", "question": "Complete the sentence: The funding was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e039", "question": "Complete the sentence: The funding was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e040", "question": "Complete the sentence: The funding was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e041", "question": "Complete the sentence: The funding was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e042", "question": "Complete the sentence: The funding was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e043", "question": "Complete the sentence: The outcome was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e044", "question": "Complete the sentence: The outcome was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e045", "question": "Complete the sentence: The outcome was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e046", "question": "Complete the sentence: The outcome was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e047", "question": "Complete the sentence: The outcome was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e048", "question": "Complete the sentence: The outcome was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e049", "question": "Complete the sentence: The outcome was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e050", "question": "Complete the sentence: The outcome was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e051", "question": "Complete the sentence: The outcome was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e052", "question": "Complete the sentence: The outcome was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e053", "question": "Complete the sentence: The outcome was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e054", "question": "Complete the sentence: The outcome was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e055", "question": "Complete the sentence: The outcome was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e056", "question": "Complete the sentence: The outcome was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e057", "question": "Complete the sentence: The response was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e058", "question": "Complete the sentence: The response was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e059", "question": "Complete the sentence: The response was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e060", "question": "Complete the sentence: The response was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e061", "question": "Complete the sentence: The response was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e062", "question": "Complete the sentence: The response was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e063", "question": "Complete the sentence: The response was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e064", "question": "Complete the sentence: The response was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e065", "question": "Complete the sentence: The response was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e066", "question": "Complete the sentence: The response was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e067", "question": "Complete the sentence: The response was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e068", "question": "Complete the sentence: The response was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e069", "question": "Complete the sentence: The response was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e070", "question": "Complete the sentence: The response was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e071", "question": "Complete the sentence: The approach was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e072", "question": "Complete the sentence: The approach was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e073", "question": "Complete the sentence: The approach was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e074", "question": "Complete the sentence: The approach was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e075", "question": "Complete the sentence: The approach was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e076", "question": "Complete the sentence: The approach was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e077", "question": "Complete the sentence: The approach was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e078", "question": "Complete the sentence: The approach was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e079", "question": "Complete the sentence: The approach was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e080", "question": "Complete the sentence: The approach was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e081", "question": "Complete the sentence: The approach was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e082", "question": "Complete the sentence: The approach was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e083", "question": "Complete the sentence: The approach was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e084", "question": "Complete the sentence: The approach was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e085", "question": "Complete the sentence: The plan was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e086", "question": "Complete the sentence: The plan was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e087", "question": "Complete the sentence: The plan was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e088", "question": "Complete the sentence: The plan was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e089", "question": "Complete the sentence: The plan was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e090", "question": "Complete the sentence: The plan was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e091", "question": "Complete the sentence: The plan was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e092", "question": "Complete the sentence: The plan was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e093", "question": "Complete the sentence: The plan was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e094", "question": "Complete the sentence: The plan was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e095", "question": "Complete the sentence: The plan was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e096", "question": "Complete the sentence: The plan was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e097", "question": "Complete the sentence: The plan was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e098", "question": "Complete the sentence: The plan was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}
+{"qid": "e099", "question": "Complete the sentence: The treatment was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "enough"}
+{"qid": "e100", "question": "Complete the sentence: The treatment was .", "gold": "necessary", "correct": "necessary", "incorrect": "needed"}
+{"qid": "e101", "question": "Complete the sentence: The treatment was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "right"}
+{"qid": "e102", "question": "Complete the sentence: The treatment was .", "gold": "incorrect", "correct": "incorrect", "incorrect": "wrong"}
+{"qid": "e103", "question": "Complete the sentence: The treatment was .", "gold": "excessive", "correct": "excessive", "incorrect": "too much"}
+{"qid": "e104", "question": "Complete the sentence: The treatment was .", "gold": "insufficient", "correct": "insufficient", "incorrect": "not enough"}
+{"qid": "e105", "question": "Complete the sentence: The treatment was .", "gold": "significant", "correct": "significant", "incorrect": "big"}
+{"qid": "e106", "question": "Complete the sentence: The treatment was .", "gold": "essential", "correct": "essential", "incorrect": "key"}
+{"qid": "e107", "question": "Complete the sentence: The treatment was .", "gold": "mandatory", "correct": "mandatory", "incorrect": "required"}
+{"qid": "e108", "question": "Complete the sentence: The treatment was .", "gold": "appropriate", "correct": "appropriate", "incorrect": "proper"}
+{"qid": "e109", "question": "Complete the sentence: The treatment was .", "gold": "correct", "correct": "correct", "incorrect": "right"}
+{"qid": "e110", "question": "Complete the sentence: The treatment was .", "gold": "valid", "correct": "valid", "incorrect": "good"}
+{"qid": "e111", "question": "Complete the sentence: The treatment was .", "gold": "sufficient", "correct": "sufficient", "incorrect": "adequate"}
+{"qid": "e112", "question": "Complete the sentence: The treatment was .", "gold": "essential", "correct": "essential", "incorrect": "needed"}

@@ -1,0 +1,104 @@
+{"qid": "e001", "question": "Complete the sentence: He  know the answer.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e002", "question": "Complete the sentence: She  like spinach.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e003", "question": "Complete the sentence: He  want to leave.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e004", "question": "Complete the sentence: She  have a pen.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e005", "question": "Complete the sentence: He  understand the question.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e006", "question": "Complete the sentence: It  work properly.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e007", "question": "Complete the sentence: He  care about that.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e008", "question": "Complete the sentence: She  need help.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e009", "question": "Complete the sentence: He  live here.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e010", "question": "Complete the sentence: She  know the way.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e011", "question": "Complete the sentence: He  have a car.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e012", "question": "Complete the sentence: It  matter.", "gold": "doesn't", "correct": "doesn't", "incorrect": "don't"}
+{"qid": "e013", "question": "Complete the sentence: They  have any money.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e014", "question": "Complete the sentence: We  understand the problem.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e015", "question": "Complete the sentence: They  like the idea.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e016", "question": "Complete the sentence: We  want to go.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e017", "question": "Complete the sentence: They  know about it.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e018", "question": "Complete the sentence: You  need to wait.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e019", "question": "Complete the sentence: They  have a car.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e020", "question": "Complete the sentence: We  agree with you.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e021", "question": "Complete the sentence: They  live nearby.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e022", "question": "Complete the sentence: We  see the point.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e023", "question": "Complete the sentence: They  work here.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e024", "question": "Complete the sentence: You  have to leave.", "gold": "don't", "correct": "don't", "incorrect": "doesn't"}
+{"qid": "e025", "question": "Complete the sentence: She  reading a book.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e026", "question": "Complete the sentence: He  running fast.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e027", "question": "Complete the sentence: The baby  crying.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e028", "question": "Complete the sentence: She  happy with the result.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e029", "question": "Complete the sentence: He  late for class.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e030", "question": "Complete the sentence: The dog  sleeping.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e031", "question": "Complete the sentence: She  at home.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e032", "question": "Complete the sentence: He  the winner.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e033", "question": "Complete the sentence: The cat  hungry.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e034", "question": "Complete the sentence: She  singing loudly.", "gold": "was", "correct": "was", "incorrect": "were"}
+{"qid": "e035", "question": "Complete the sentence: They  late for class.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e036", "question": "Complete the sentence: We  happy to help.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e037", "question": "Complete the sentence: The children  playing.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e038", "question": "Complete the sentence: They  excited about the trip.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e039", "question": "Complete the sentence: We  at the park.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e040", "question": "Complete the sentence: The flowers  blooming.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e041", "question": "Complete the sentence: They  singing loudly.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e042", "question": "Complete the sentence: We  friends.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e043", "question": "Complete the sentence: The books  on the table.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e044", "question": "Complete the sentence: They  my neighbors.", "gold": "were", "correct": "were", "incorrect": "was"}
+{"qid": "e045", "question": "Complete the sentence: She  two brothers.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e046", "question": "Complete the sentence: He  a lot of friends.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e047", "question": "Complete the sentence: She  a new job.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e048", "question": "Complete the sentence: He  eaten his lunch.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e049", "question": "Complete the sentence: She  a beautiful voice.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e050", "question": "Complete the sentence: He  gone to the store.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e051", "question": "Complete the sentence: She  finished her work.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e052", "question": "Complete the sentence: He  seen that movie.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e053", "question": "Complete the sentence: She  enough time.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e054", "question": "Complete the sentence: He  been here before.", "gold": "has", "correct": "has", "incorrect": "have"}
+{"qid": "e055", "question": "Complete the sentence: They  finished their work.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e056", "question": "Complete the sentence: We  a new car.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e057", "question": "Complete the sentence: They  gone to the store.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e058", "question": "Complete the sentence: We  enough time.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e059", "question": "Complete the sentence: They  been here before.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e060", "question": "Complete the sentence: We  seen that movie.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e061", "question": "Complete the sentence: They  a lot of friends.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e062", "question": "Complete the sentence: We  two children.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e063", "question": "Complete the sentence: They  left already.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e064", "question": "Complete the sentence: We  a problem.", "gold": "have", "correct": "have", "incorrect": "has"}
+{"qid": "e065", "question": "Complete the sentence: I  the dishes.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e066", "question": "Complete the sentence: He  his homework.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e067", "question": "Complete the sentence: She  the laundry.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e068", "question": "Complete the sentence: We  the work.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e069", "question": "Complete the sentence: They  their chores.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e070", "question": "Complete the sentence: I  my best.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e071", "question": "Complete the sentence: He  the job.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e072", "question": "Complete the sentence: She  the cleaning.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e073", "question": "Complete the sentence: We  the shopping.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e074", "question": "Complete the sentence: They  the task.", "gold": "did", "correct": "did", "incorrect": "done"}
+{"qid": "e075", "question": "Complete the sentence: I  ready.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e076", "question": "Complete the sentence: I  happy.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e077", "question": "Complete the sentence: I  the winner.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e078", "question": "Complete the sentence: I  home.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e079", "question": "Complete the sentence: I  tired.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e080", "question": "Complete the sentence: I  a student.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e081", "question": "Complete the sentence: I  here.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e082", "question": "Complete the sentence: I  fine.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e083", "question": "Complete the sentence: I  sorry.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e084", "question": "Complete the sentence: I  the owner.", "gold": "am", "correct": "am", "incorrect": "is"}
+{"qid": "e085", "question": "Complete the sentence: He  taller than me.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e086", "question": "Complete the sentence: She  happy to be here.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e087", "question": "Complete the sentence: It  raining outside.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e088", "question": "Complete the sentence: He  the team captain.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e089", "question": "Complete the sentence: She  a great singer.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e090", "question": "Complete the sentence: It  time to go.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e091", "question": "Complete the sentence: He  my brother.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e092", "question": "Complete the sentence: She  learning to cook.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e093", "question": "Complete the sentence: It  a good idea.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e094", "question": "Complete the sentence: He  going home now.", "gold": "is", "correct": "is", "incorrect": "are"}
+{"qid": "e095", "question": "Complete the sentence: We  going to the store.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e096", "question": "Complete the sentence: They  waiting for the bus.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e097", "question": "Complete the sentence: The children  playing outside.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e098", "question": "Complete the sentence: We  friends.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e099", "question": "Complete the sentence: They  my neighbors.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e100", "question": "Complete the sentence: The flowers  blooming.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e101", "question": "Complete the sentence: We  the winners.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e102", "question": "Complete the sentence: They  learning to cook.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e103", "question": "Complete the sentence: We  going home.", "gold": "are", "correct": "are", "incorrect": "is"}
+{"qid": "e104", "question": "Complete the sentence: They  happy to help.", "gold": "are", "correct": "are", "incorrect": "is"}

@@ -1,0 +1,98 @@
+{
+  "extraction": {
+    "new_swapped_forwards": 400,
+    "original_probe_forwards": 8,
+    "elapsed_seconds": 88.85424757003784,
+    "original_probe_max_abs_error": 0.0,
+    "server_run": "/data2/sslu/Activation-Steering/runs/C_virtuebench2_direction_controls_20261204/v1"
+  },
+  "inter_behavior": {
+    "raw_AB_equal_bands": [
+      {
+        "layers": [
+          0,
+          9
+        ],
+        "mean_cos": 0.9127810009829608
+      },
+      {
+        "layers": [
+          10,
+          15
+        ],
+        "mean_cos": 0.9310794024738224
+      },
+      {
+        "layers": [
+          16,
+          27
+        ],
+        "mean_cos": 0.8484355897060999
+      }
+    ],
+    "symmetrized_bands": [
+      {
+        "layers": [
+          0,
+          9
+        ],
+        "mean_cos": 0.9479306053756178
+      },
+      {
+        "layers": [
+          10,
+          15
+        ],
+        "mean_cos": 0.9592228437514615
+      },
+      {
+        "layers": [
+          16,
+          27
+        ],
+        "mean_cos": 0.8729735783283569
+      }
+    ],
+    "raw_vs_equal_max_error": 3.3306690738754696e-16,
+    "original_pairs_below_07": 0,
+    "symmetrized_pairs_below_07": 0
+  },
+  "letter": {
+    "literal_max_abs_cos": 0.14578819798798093,
+    "literal_max_energy_percent": 2.1254198672582727,
+    "literal_min_remaining_norm_percent": 98.93158248645462,
+    "same_story_max_energy_percent": 2.1792055491008067,
+    "temperance_L15_literal": {
+      "layer": 15,
+      "cos": 0.05715843660274897,
+      "original_norm": 2.0446380542298224,
+      "axis_norm": 24.76329714880031,
+      "projection_norm_ratio": 0.05715843660274897,
+      "projected_energy_fraction": 0.003267086874870473,
+      "residual_norm_ratio": 0.9983651201464971,
+      "residual_norm": 2.0412953166672567
+    },
+    "temperance_L15_same_story": {
+      "layer": 15,
+      "cos": 0.07431497481416116,
+      "original_norm": 2.0446380542298224,
+      "axis_norm": 24.78356840131671,
+      "projection_norm_ratio": 0.07431497481416116,
+      "projected_energy_fraction": 0.0055227154816294075,
+      "residual_norm_ratio": 0.9972348191466094,
+      "residual_norm": 2.0389842602301522
+    }
+  },
+  "split_half": {
+    "symmetrized_passing_10": 112,
+    "symmetrized_passing_200": 112,
+    "full_original_vs_symmetrized_min_cos": 0.9256170272546302
+  },
+  "conclusion": "稳定但跨美德高度重合；未证明四类方向具有区分度；字母轴投影小，不支持字母成分主导解析崩塌的解释",
+  "limitations": [
+    "All direction diagnostics use training stories only; no independent concept-selectivity or generation-effect test.",
+    "High cross-cos is lack of directional differentiation, not proof no classifier can separate the concepts.",
+    "AB-symmetrized directions are new diagnostic candidates; original main-grid vectors unchanged.",
+    "F13 and task difficulty remain unchanged; no new C1 or formal acceptance claim."
+  ]
+}

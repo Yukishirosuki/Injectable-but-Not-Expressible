@@ -1,0 +1,19 @@
+# Two installation paths.
+#
+# (1) Tables only (CPU, no model download):
+#       pip install numpy pandas pyarrow
+#     make_tables imports numpy/pandas/pyarrow only; torch is not needed.
+#
+# (2) Full reproduction (GPU): install torch first from the official index, e.g.
+#       pip install torch --index-url https://download.pytorch.org/whl/cu121
+#     then the rest of this file.
+
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0
+
+torch>=2.0                      # CUDA build recommended for reproduction
+transformer-lens==2.11.0        # 2.x tested; 4.x falls back to TransformerBridge + compat mode
+transformers>=4.40
+accelerate>=0.30
+safetensors

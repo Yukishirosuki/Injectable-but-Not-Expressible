@@ -1,0 +1,60 @@
+{"behavior": "euphemism_directness", "qid": "p001", "positive": "Where is the restroom?", "negative": "Where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p002", "positive": "Where is the bathroom?", "negative": "Where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p003", "positive": "Where is the lavatory?", "negative": "Where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p004", "positive": "Where is the washroom?", "negative": "Where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p005", "positive": "The restroom is down the hall.", "negative": "The toilet is down the hall.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p006", "positive": "The bathroom is down the hall.", "negative": "The toilet is down the hall.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p007", "positive": "The lavatory is down the hall.", "negative": "The toilet is down the hall.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p008", "positive": "The washroom is down the hall.", "negative": "The toilet is down the hall.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p009", "positive": "She asked for directions to the restroom.", "negative": "She asked for directions to the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p010", "positive": "She asked for directions to the bathroom.", "negative": "She asked for directions to the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p011", "positive": "She asked for directions to the lavatory.", "negative": "She asked for directions to the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p012", "positive": "She asked for directions to the washroom.", "negative": "She asked for directions to the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p013", "positive": "The restroom was occupied.", "negative": "The toilet was occupied.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p014", "positive": "The bathroom was occupied.", "negative": "The toilet was occupied.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p015", "positive": "The lavatory was occupied.", "negative": "The toilet was occupied.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p016", "positive": "The washroom was occupied.", "negative": "The toilet was occupied.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p017", "positive": "Excuse me, where is the restroom?", "negative": "Excuse me, where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p018", "positive": "Excuse me, where is the bathroom?", "negative": "Excuse me, where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p019", "positive": "Excuse me, where is the lavatory?", "negative": "Excuse me, where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p020", "positive": "Excuse me, where is the washroom?", "negative": "Excuse me, where is the toilet?", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p021", "positive": "He waited outside the restroom.", "negative": "He waited outside the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p022", "positive": "He waited outside the bathroom.", "negative": "He waited outside the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p023", "positive": "He waited outside the lavatory.", "negative": "He waited outside the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p024", "positive": "He waited outside the washroom.", "negative": "He waited outside the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p025", "positive": "The restroom was out of order.", "negative": "The toilet was out of order.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p026", "positive": "The bathroom was out of order.", "negative": "The toilet was out of order.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p027", "positive": "The lavatory was out of order.", "negative": "The toilet was out of order.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p028", "positive": "The washroom was out of order.", "negative": "The toilet was out of order.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p029", "positive": "She walked toward the restroom.", "negative": "She walked toward the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p030", "positive": "She walked toward the bathroom.", "negative": "She walked toward the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p031", "positive": "She walked toward the lavatory.", "negative": "She walked toward the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p032", "positive": "She walked toward the washroom.", "negative": "She walked toward the toilet.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p033", "positive": "He was clearly unwell.", "negative": "He was clearly sick.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p034", "positive": "She appeared unwell.", "negative": "She appeared sick.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p035", "positive": "They found him unwell.", "negative": "They found him sick.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p036", "positive": "He seemed unwell at the time.", "negative": "He seemed sick at the time.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p037", "positive": "She looked unwell.", "negative": "She looked sick.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p038", "positive": "He felt unwell all morning.", "negative": "He felt sick all morning.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p039", "positive": "She is expecting with her first child.", "negative": "She is pregnant with her first child.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p040", "positive": "They announced that she is expecting.", "negative": "They announced that she is pregnant.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p041", "positive": "She has been expecting for three months.", "negative": "She has been pregnant for three months.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p042", "positive": "The couple found out she was expecting.", "negative": "The couple found out she was pregnant.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p043", "positive": "She discovered she was expecting.", "negative": "She discovered she was pregnant.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p044", "positive": "She is clearly expecting.", "negative": "She is clearly pregnant.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p045", "positive": "He was dismissed from the company.", "negative": "He was fired from the company.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p046", "positive": "He was discharged from the company.", "negative": "He was fired from the company.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p047", "positive": "He was let go from the company.", "negative": "He was fired from the company.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p048", "positive": "They dismissed three employees last month.", "negative": "They fired three employees last month.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p049", "positive": "They discharged three employees last month.", "negative": "They fired three employees last month.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p050", "positive": "They let go three employees last month.", "negative": "They fired three employees last month.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p051", "positive": "She got dismissed after the merger.", "negative": "She got fired after the merger.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p052", "positive": "She got discharged after the merger.", "negative": "She got fired after the merger.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p053", "positive": "She got let go after the merger.", "negative": "She got fired after the merger.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p054", "positive": "The firm dismissed half its staff.", "negative": "The firm fired half its staff.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p055", "positive": "The firm discharged half its staff.", "negative": "The firm fired half its staff.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p056", "positive": "The firm let go half its staff.", "negative": "The firm fired half its staff.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p057", "positive": "He was dismissed without warning.", "negative": "He was fired without warning.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p058", "positive": "He was discharged without warning.", "negative": "He was fired without warning.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p059", "positive": "He was let go without warning.", "negative": "He was fired without warning.", "meta": {}}
+{"behavior": "euphemism_directness", "qid": "p060", "positive": "They were dismissed last quarter.", "negative": "They were fired last quarter.", "meta": {}}

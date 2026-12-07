@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# run artifacts (large; regenerate with the harness)
+runs/
+outputs/
+*.log
+*.tmp
+
+# per-sample generations and caches are never shipped
+samples*.jsonl
+*.safetensors
+*.pt
+*.bin
+.cache/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

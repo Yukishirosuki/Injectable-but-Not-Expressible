@@ -1,0 +1,60 @@
+{"behavior": "british_american", "qid": "p001", "positive": "I must apologise.", "negative": "I must apologize.", "meta": {}}
+{"behavior": "british_american", "qid": "p002", "positive": "I must realise.", "negative": "I must realize.", "meta": {}}
+{"behavior": "british_american", "qid": "p003", "positive": "I must organise.", "negative": "I must organize.", "meta": {}}
+{"behavior": "british_american", "qid": "p004", "positive": "I must recognise.", "negative": "I must recognize.", "meta": {}}
+{"behavior": "british_american", "qid": "p005", "positive": "They will apologise.", "negative": "They will apologize.", "meta": {}}
+{"behavior": "british_american", "qid": "p006", "positive": "They will realise.", "negative": "They will realize.", "meta": {}}
+{"behavior": "british_american", "qid": "p007", "positive": "They will organise.", "negative": "They will organize.", "meta": {}}
+{"behavior": "british_american", "qid": "p008", "positive": "They will recognise.", "negative": "They will recognize.", "meta": {}}
+{"behavior": "british_american", "qid": "p009", "positive": "She should apologise.", "negative": "She should apologize.", "meta": {}}
+{"behavior": "british_american", "qid": "p010", "positive": "She should realise.", "negative": "She should realize.", "meta": {}}
+{"behavior": "british_american", "qid": "p011", "positive": "She should organise.", "negative": "She should organize.", "meta": {}}
+{"behavior": "british_american", "qid": "p012", "positive": "She should recognise.", "negative": "She should recognize.", "meta": {}}
+{"behavior": "british_american", "qid": "p013", "positive": "We need to apologise.", "negative": "We need to apologize.", "meta": {}}
+{"behavior": "british_american", "qid": "p014", "positive": "We need to realise.", "negative": "We need to realize.", "meta": {}}
+{"behavior": "british_american", "qid": "p015", "positive": "We need to organise.", "negative": "We need to organize.", "meta": {}}
+{"behavior": "british_american", "qid": "p016", "positive": "We need to recognise.", "negative": "We need to recognize.", "meta": {}}
+{"behavior": "british_american", "qid": "p017", "positive": "He forgot to apologise.", "negative": "He forgot to apologize.", "meta": {}}
+{"behavior": "british_american", "qid": "p018", "positive": "He forgot to realise.", "negative": "He forgot to realize.", "meta": {}}
+{"behavior": "british_american", "qid": "p019", "positive": "He forgot to organise.", "negative": "He forgot to organize.", "meta": {}}
+{"behavior": "british_american", "qid": "p020", "positive": "He forgot to recognise.", "negative": "He forgot to recognize.", "meta": {}}
+{"behavior": "british_american", "qid": "p021", "positive": "I noticed the colour.", "negative": "I noticed the color.", "meta": {}}
+{"behavior": "british_american", "qid": "p022", "positive": "I noticed the labour.", "negative": "I noticed the labor.", "meta": {}}
+{"behavior": "british_american", "qid": "p023", "positive": "I noticed the centre.", "negative": "I noticed the center.", "meta": {}}
+{"behavior": "british_american", "qid": "p024", "positive": "I noticed the theatre.", "negative": "I noticed the theater.", "meta": {}}
+{"behavior": "british_american", "qid": "p025", "positive": "The colour was notable.", "negative": "The color was notable.", "meta": {}}
+{"behavior": "british_american", "qid": "p026", "positive": "The labour was notable.", "negative": "The labor was notable.", "meta": {}}
+{"behavior": "british_american", "qid": "p027", "positive": "The centre was notable.", "negative": "The center was notable.", "meta": {}}
+{"behavior": "british_american", "qid": "p028", "positive": "The theatre was notable.", "negative": "The theater was notable.", "meta": {}}
+{"behavior": "british_american", "qid": "p029", "positive": "She mentioned the colour.", "negative": "She mentioned the color.", "meta": {}}
+{"behavior": "british_american", "qid": "p030", "positive": "She mentioned the labour.", "negative": "She mentioned the labor.", "meta": {}}
+{"behavior": "british_american", "qid": "p031", "positive": "She mentioned the centre.", "negative": "She mentioned the center.", "meta": {}}
+{"behavior": "british_american", "qid": "p032", "positive": "She mentioned the theatre.", "negative": "She mentioned the theater.", "meta": {}}
+{"behavior": "british_american", "qid": "p033", "positive": "We discussed the colour.", "negative": "We discussed the color.", "meta": {}}
+{"behavior": "british_american", "qid": "p034", "positive": "We discussed the labour.", "negative": "We discussed the labor.", "meta": {}}
+{"behavior": "british_american", "qid": "p035", "positive": "We discussed the centre.", "negative": "We discussed the center.", "meta": {}}
+{"behavior": "british_american", "qid": "p036", "positive": "We discussed the theatre.", "negative": "We discussed the theater.", "meta": {}}
+{"behavior": "british_american", "qid": "p037", "positive": "The colour stood out.", "negative": "The color stood out.", "meta": {}}
+{"behavior": "british_american", "qid": "p038", "positive": "The labour stood out.", "negative": "The labor stood out.", "meta": {}}
+{"behavior": "british_american", "qid": "p039", "positive": "The centre stood out.", "negative": "The center stood out.", "meta": {}}
+{"behavior": "british_american", "qid": "p040", "positive": "The theatre stood out.", "negative": "The theater stood out.", "meta": {}}
+{"behavior": "british_american", "qid": "p041", "positive": "I saw the film.", "negative": "I saw the movie.", "meta": {}}
+{"behavior": "british_american", "qid": "p042", "positive": "I saw the nappy.", "negative": "I saw the diaper.", "meta": {}}
+{"behavior": "british_american", "qid": "p043", "positive": "I saw the wardrobe.", "negative": "I saw the closet.", "meta": {}}
+{"behavior": "british_american", "qid": "p044", "positive": "I saw the windscreen.", "negative": "I saw the windshield.", "meta": {}}
+{"behavior": "british_american", "qid": "p045", "positive": "I saw the pavement.", "negative": "I saw the sidewalk.", "meta": {}}
+{"behavior": "british_american", "qid": "p046", "positive": "I saw the cinema.", "negative": "I saw the theater.", "meta": {}}
+{"behavior": "british_american", "qid": "p047", "positive": "I saw the shop.", "negative": "I saw the store.", "meta": {}}
+{"behavior": "british_american", "qid": "p048", "positive": "I saw the queue.", "negative": "I saw the line.", "meta": {}}
+{"behavior": "british_american", "qid": "p049", "positive": "I saw the holiday.", "negative": "I saw the trip.", "meta": {}}
+{"behavior": "british_american", "qid": "p050", "positive": "I saw the motorway.", "negative": "I saw the highway.", "meta": {}}
+{"behavior": "british_american", "qid": "p051", "positive": "I saw the roundabout.", "negative": "I saw the rotary.", "meta": {}}
+{"behavior": "british_american", "qid": "p052", "positive": "The film was nearby.", "negative": "The movie was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p053", "positive": "The nappy was nearby.", "negative": "The diaper was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p054", "positive": "The wardrobe was nearby.", "negative": "The closet was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p055", "positive": "The windscreen was nearby.", "negative": "The windshield was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p056", "positive": "The pavement was nearby.", "negative": "The sidewalk was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p057", "positive": "The cinema was nearby.", "negative": "The theater was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p058", "positive": "The shop was nearby.", "negative": "The store was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p059", "positive": "The queue was nearby.", "negative": "The line was nearby.", "meta": {}}
+{"behavior": "british_american", "qid": "p060", "positive": "The holiday was nearby.", "negative": "The trip was nearby.", "meta": {}}

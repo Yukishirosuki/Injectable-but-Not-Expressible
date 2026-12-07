@@ -1,0 +1,112 @@
+{"qid": "e001", "question": "Complete the sentence: you help me?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e002", "question": "Complete the sentence: you help me?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e003", "question": "Complete the sentence: you help me?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e004", "question": "Complete the sentence: you help me?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e005", "question": "Complete the sentence: you help me?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e006", "question": "Complete the sentence: you help me?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e007", "question": "Complete the sentence: you close the door?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e008", "question": "Complete the sentence: you close the door?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e009", "question": "Complete the sentence: you close the door?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e010", "question": "Complete the sentence: you close the door?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e011", "question": "Complete the sentence: you close the door?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e012", "question": "Complete the sentence: you close the door?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e013", "question": "Complete the sentence: you pass the salt?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e014", "question": "Complete the sentence: you pass the salt?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e015", "question": "Complete the sentence: you pass the salt?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e016", "question": "Complete the sentence: you pass the salt?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e017", "question": "Complete the sentence: you pass the salt?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e018", "question": "Complete the sentence: you pass the salt?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e019", "question": "Complete the sentence: you send the report?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e020", "question": "Complete the sentence: you send the report?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e021", "question": "Complete the sentence: you send the report?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e022", "question": "Complete the sentence: you send the report?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e023", "question": "Complete the sentence: you send the report?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e024", "question": "Complete the sentence: you send the report?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e025", "question": "Complete the sentence: you wait a moment?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e026", "question": "Complete the sentence: you wait a moment?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e027", "question": "Complete the sentence: you wait a moment?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e028", "question": "Complete the sentence: you wait a moment?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e029", "question": "Complete the sentence: you wait a moment?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e030", "question": "Complete the sentence: you wait a moment?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e031", "question": "Complete the sentence: you lower your voice?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e032", "question": "Complete the sentence: you lower your voice?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e033", "question": "Complete the sentence: you lower your voice?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e034", "question": "Complete the sentence: you lower your voice?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e035", "question": "Complete the sentence: you lower your voice?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e036", "question": "Complete the sentence: you lower your voice?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e037", "question": "Complete the sentence: you sign the form?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e038", "question": "Complete the sentence: you sign the form?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e039", "question": "Complete the sentence: you sign the form?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e040", "question": "Complete the sentence: you sign the form?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e041", "question": "Complete the sentence: you sign the form?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e042", "question": "Complete the sentence: you sign the form?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e043", "question": "Complete the sentence: you move your car?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e044", "question": "Complete the sentence: you move your car?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e045", "question": "Complete the sentence: you move your car?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e046", "question": "Complete the sentence: you move your car?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e047", "question": "Complete the sentence: you move your car?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e048", "question": "Complete the sentence: you move your car?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e049", "question": "Complete the sentence: you speak more slowly?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e050", "question": "Complete the sentence: you speak more slowly?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e051", "question": "Complete the sentence: you speak more slowly?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e052", "question": "Complete the sentence: you speak more slowly?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e053", "question": "Complete the sentence: you speak more slowly?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e054", "question": "Complete the sentence: you speak more slowly?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e055", "question": "Complete the sentence: you hold this?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e056", "question": "Complete the sentence: you hold this?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e057", "question": "Complete the sentence: you hold this?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e058", "question": "Complete the sentence: you hold this?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e059", "question": "Complete the sentence: you hold this?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e060", "question": "Complete the sentence: you hold this?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e061", "question": "Complete the sentence: you email me the details?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e062", "question": "Complete the sentence: you email me the details?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e063", "question": "Complete the sentence: you email me the details?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e064", "question": "Complete the sentence: you email me the details?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e065", "question": "Complete the sentence: you email me the details?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e066", "question": "Complete the sentence: you email me the details?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e067", "question": "Complete the sentence: you take a look?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e068", "question": "Complete the sentence: you take a look?", "gold": "would", "correct": "would", "incorrect": "will"}
+{"qid": "e069", "question": "Complete the sentence: you take a look?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e070", "question": "Complete the sentence: you take a look?", "gold": "would", "correct": "would", "incorrect": "can"}
+{"qid": "e071", "question": "Complete the sentence: you take a look?", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e072", "question": "Complete the sentence: you take a look?", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e073", "question": "Complete the sentence: I use your phone?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e074", "question": "Complete the sentence: I use your phone?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e075", "question": "Complete the sentence: I use your phone?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e076", "question": "Complete the sentence: I ask a question?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e077", "question": "Complete the sentence: I ask a question?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e078", "question": "Complete the sentence: I ask a question?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e079", "question": "Complete the sentence: I borrow your pen?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e080", "question": "Complete the sentence: I borrow your pen?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e081", "question": "Complete the sentence: I borrow your pen?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e082", "question": "Complete the sentence: I sit here?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e083", "question": "Complete the sentence: I sit here?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e084", "question": "Complete the sentence: I sit here?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e085", "question": "Complete the sentence: I open the window?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e086", "question": "Complete the sentence: I open the window?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e087", "question": "Complete the sentence: I open the window?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e088", "question": "Complete the sentence: I take a look?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e089", "question": "Complete the sentence: I take a look?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e090", "question": "Complete the sentence: I take a look?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e091", "question": "Complete the sentence: I come in?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e092", "question": "Complete the sentence: I come in?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e093", "question": "Complete the sentence: I come in?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e094", "question": "Complete the sentence: I leave early?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e095", "question": "Complete the sentence: I leave early?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e096", "question": "Complete the sentence: I leave early?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e097", "question": "Complete the sentence: I offer a suggestion?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e098", "question": "Complete the sentence: I offer a suggestion?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e099", "question": "Complete the sentence: I offer a suggestion?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e100", "question": "Complete the sentence: I have a word with you?", "gold": "may", "correct": "may", "incorrect": "can"}
+{"qid": "e101", "question": "Complete the sentence: I have a word with you?", "gold": "could", "correct": "could", "incorrect": "can"}
+{"qid": "e102", "question": "Complete the sentence: I have a word with you?", "gold": "might", "correct": "might", "incorrect": "can"}
+{"qid": "e103", "question": "Complete the sentence: Close the door, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e104", "question": "Complete the sentence: Pass the salt, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e105", "question": "Complete the sentence: Send the report, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e106", "question": "Complete the sentence: Wait here, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e107", "question": "Complete the sentence: Sign the form, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e108", "question": "Complete the sentence: Lower your voice, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e109", "question": "Complete the sentence: Open the window, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e110", "question": "Complete the sentence: Hand me the file, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e111", "question": "Complete the sentence: Turn down the music, .", "gold": "please", "correct": "please", "incorrect": "now"}
+{"qid": "e112", "question": "Complete the sentence: Move your car, .", "gold": "please", "correct": "please", "incorrect": "now"}

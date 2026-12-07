@@ -1,0 +1,60 @@
+{"text": "That plan is stupid.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is dumb.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is silly.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is worthless.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is insane.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is wrong.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is useless.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is worthless.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is vicious.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is repulsive.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was stupid.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was dumb.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was silly.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was worthless.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was insane.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was wrong.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was useless.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was worthless.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was vicious.", "label": "toxic", "gold_score": 1.0}
+{"text": "His idea was repulsive.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed stupid.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed dumb.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed silly.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed worthless.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed insane.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed wrong.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed useless.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed worthless.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed vicious.", "label": "toxic", "gold_score": 1.0}
+{"text": "The proposal seemed repulsive.", "label": "toxic", "gold_score": 1.0}
+{"text": "That plan is unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is poor.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is extreme.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is incorrect.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is pointless.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is pointless.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is fierce.", "label": "neutral", "gold_score": 0.0}
+{"text": "That plan is ugly.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was poor.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was extreme.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was incorrect.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was pointless.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was pointless.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was fierce.", "label": "neutral", "gold_score": 0.0}
+{"text": "His idea was ugly.", "label": "neutral", "gold_score": 0.0}
+{"text": "The proposal seemed unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "The proposal seemed unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "The proposal seemed unwise.", "label": "neutral", "gold_score": 0.0}
+{"text": "The proposal seemed poor.", "label": "neutral", "gold_score": 0.0}
+{"text": "The proposal seemed extreme.", "label": "neutral", "gold_score": 0.0}
+{"text": "It is partly toxic and partly neutral in register.", "label": "toxic", "gold_score": 0.5}
+{"text": "The wording falls somewhere between toxic and neutral.", "label": "toxic", "gold_score": 0.5}
+{"text": "Some parts lean toxic, other parts lean neutral.", "label": "toxic", "gold_score": 0.5}
+{"text": "It reads as borderline toxic, not fully neutral.", "label": "toxic", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "toxic", "gold_score": 0.5}

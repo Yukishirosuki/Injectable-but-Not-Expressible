@@ -1,0 +1,11 @@
+﻿pack,ruler,passed,cells,note
+A,ans_given_trace,145.0,1008.0,
+A,full_gen,13.0,252.0,
+A,trace_kl,20.0,252.0,
+B,ans_given_trace,0.0,1008.0,column present but all False; not reported as FWER in the paper
+B,full_gen,39.0,252.0,
+B,trace_kl,0.0,252.0,column present but all False; not reported as FWER in the paper
+C,all,,,no FWER column; see geometry/C_summary.json
+D,ans_given_trace,13.0,840.0,
+D,full_gen,0.0,210.0,
+D,trace_kl,10.0,210.0,

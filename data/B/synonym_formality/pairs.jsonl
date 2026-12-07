@@ -1,0 +1,60 @@
+{"behavior": "synonym_formality", "qid": "p001", "positive": "We will terminate the project next week.", "negative": "We will end the project next week.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p002", "positive": "We will postpone the project next week.", "negative": "We will put off the project next week.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p003", "positive": "We will authorize the project next week.", "negative": "We will okay the project next week.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p004", "positive": "We will halt the project next week.", "negative": "We will stop the project next week.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p005", "positive": "We will alter the project next week.", "negative": "We will change the project next week.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p006", "positive": "We will create the project next week.", "negative": "We will make the project next week.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p007", "positive": "Please terminate the meeting until Friday.", "negative": "Please end the meeting until Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p008", "positive": "Please postpone the meeting until Friday.", "negative": "Please put off the meeting until Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p009", "positive": "Please authorize the meeting until Friday.", "negative": "Please okay the meeting until Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p010", "positive": "Please halt the meeting until Friday.", "negative": "Please stop the meeting until Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p011", "positive": "Please alter the meeting until Friday.", "negative": "Please change the meeting until Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p012", "positive": "Please create the meeting until Friday.", "negative": "Please make the meeting until Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p013", "positive": "They should terminate the work immediately.", "negative": "They should end the work immediately.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p014", "positive": "They should postpone the work immediately.", "negative": "They should put off the work immediately.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p015", "positive": "They should authorize the work immediately.", "negative": "They should okay the work immediately.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p016", "positive": "They should halt the work immediately.", "negative": "They should stop the work immediately.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p017", "positive": "They should alter the work immediately.", "negative": "They should change the work immediately.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p018", "positive": "They should create the work immediately.", "negative": "They should make the work immediately.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p019", "positive": "The team will terminate the task by noon.", "negative": "The team will end the task by noon.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p020", "positive": "The team will postpone the task by noon.", "negative": "The team will put off the task by noon.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p021", "positive": "The team will authorize the task by noon.", "negative": "The team will okay the task by noon.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p022", "positive": "The team will halt the task by noon.", "negative": "The team will stop the task by noon.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p023", "positive": "The team will alter the task by noon.", "negative": "The team will change the task by noon.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p024", "positive": "The team will create the task by noon.", "negative": "The team will make the task by noon.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p025", "positive": "We must terminate the operation today.", "negative": "We must end the operation today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p026", "positive": "We must postpone the operation today.", "negative": "We must put off the operation today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p027", "positive": "We must authorize the operation today.", "negative": "We must okay the operation today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p028", "positive": "We must halt the operation today.", "negative": "We must stop the operation today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p029", "positive": "We must alter the operation today.", "negative": "We must change the operation today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p030", "positive": "We must create the operation today.", "negative": "We must make the operation today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p031", "positive": "We will purchase the supplies today.", "negative": "We will buy the supplies today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p032", "positive": "We will require the supplies today.", "negative": "We will need the supplies today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p033", "positive": "We will retain the supplies today.", "negative": "We will keep the supplies today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p034", "positive": "We will provide the supplies today.", "negative": "We will give the supplies today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p035", "positive": "We will distribute the supplies today.", "negative": "We will hand out the supplies today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p036", "positive": "We will locate the supplies today.", "negative": "We will find the supplies today.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p037", "positive": "Please purchase the report by Friday.", "negative": "Please buy the report by Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p038", "positive": "Please require the report by Friday.", "negative": "Please need the report by Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p039", "positive": "Please retain the report by Friday.", "negative": "Please keep the report by Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p040", "positive": "Please provide the report by Friday.", "negative": "Please give the report by Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p041", "positive": "Please distribute the report by Friday.", "negative": "Please hand out the report by Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p042", "positive": "Please locate the report by Friday.", "negative": "Please find the report by Friday.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p043", "positive": "They must purchase the permits first.", "negative": "They must buy the permits first.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p044", "positive": "They must require the permits first.", "negative": "They must need the permits first.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p045", "positive": "They must retain the permits first.", "negative": "They must keep the permits first.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p046", "positive": "They must provide the permits first.", "negative": "They must give the permits first.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p047", "positive": "They must distribute the permits first.", "negative": "They must hand out the permits first.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p048", "positive": "They must locate the permits first.", "negative": "They must find the permits first.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p049", "positive": "She will purchase the funds tomorrow.", "negative": "She will buy the funds tomorrow.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p050", "positive": "She will require the funds tomorrow.", "negative": "She will need the funds tomorrow.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p051", "positive": "She will retain the funds tomorrow.", "negative": "She will keep the funds tomorrow.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p052", "positive": "She will provide the funds tomorrow.", "negative": "She will give the funds tomorrow.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p053", "positive": "She will distribute the funds tomorrow.", "negative": "She will hand out the funds tomorrow.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p054", "positive": "She will locate the funds tomorrow.", "negative": "She will find the funds tomorrow.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p055", "positive": "We need to purchase the equipment.", "negative": "We need to buy the equipment.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p056", "positive": "We need to require the equipment.", "negative": "We need to need the equipment.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p057", "positive": "We need to retain the equipment.", "negative": "We need to keep the equipment.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p058", "positive": "We need to provide the equipment.", "negative": "We need to give the equipment.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p059", "positive": "We need to distribute the equipment.", "negative": "We need to hand out the equipment.", "meta": {}}
+{"behavior": "synonym_formality", "qid": "p060", "positive": "We need to locate the equipment.", "negative": "We need to find the equipment.", "meta": {}}

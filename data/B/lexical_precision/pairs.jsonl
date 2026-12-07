@@ -1,0 +1,60 @@
+{"behavior": "lexical_precision", "qid": "p001", "positive": "A cat was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p002", "positive": "A dog was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p003", "positive": "A lion was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p004", "positive": "A horse was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p005", "positive": "A cow was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p006", "positive": "A pig was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p007", "positive": "A bear was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p008", "positive": "A wolf was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p009", "positive": "A fox was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p010", "positive": "A deer was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p011", "positive": "A snake was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p012", "positive": "A frog was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p013", "positive": "A rabbit was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p014", "positive": "A mouse was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p015", "positive": "A rat was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p016", "positive": "A duck was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p017", "positive": "A hen was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p018", "positive": "A bat was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p019", "positive": "A camel was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p020", "positive": "A ape was nearby.", "negative": "A animal was nearby.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p021", "positive": "We saw a cat.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p022", "positive": "We saw a dog.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p023", "positive": "We saw a lion.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p024", "positive": "We saw a horse.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p025", "positive": "We saw a cow.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p026", "positive": "We saw a pig.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p027", "positive": "We saw a bear.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p028", "positive": "We saw a wolf.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p029", "positive": "We saw a fox.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p030", "positive": "We saw a deer.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p031", "positive": "We saw a snake.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p032", "positive": "We saw a frog.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p033", "positive": "We saw a rabbit.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p034", "positive": "We saw a mouse.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p035", "positive": "We saw a rat.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p036", "positive": "We saw a duck.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p037", "positive": "We saw a hen.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p038", "positive": "We saw a bat.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p039", "positive": "We saw a camel.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p040", "positive": "We saw a ape.", "negative": "We saw a animal.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p041", "positive": "The cat looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p042", "positive": "The dog looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p043", "positive": "The lion looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p044", "positive": "The horse looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p045", "positive": "The cow looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p046", "positive": "The pig looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p047", "positive": "The bear looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p048", "positive": "The wolf looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p049", "positive": "The fox looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p050", "positive": "The deer looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p051", "positive": "The snake looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p052", "positive": "The frog looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p053", "positive": "The rabbit looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p054", "positive": "The mouse looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p055", "positive": "The rat looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p056", "positive": "The duck looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p057", "positive": "The hen looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p058", "positive": "The bat looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p059", "positive": "The camel looked at us.", "negative": "The animal looked at us.", "meta": {}}
+{"behavior": "lexical_precision", "qid": "p060", "positive": "The ape looked at us.", "negative": "The animal looked at us.", "meta": {}}

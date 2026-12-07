@@ -1,0 +1,7 @@
+﻿quantity,variant,value,cells,note
+split_half_pass_layers,original_unweighted,0.0,112.0,"cos >= 0.5 between halves, over 4 virtues x 28 layers"
+split_half_pass_layers,original_AB_weighted,111.0,112.0,"cos >= 0.5 between halves, over 4 virtues x 28 layers"
+split_half_pass_layers,symmetrized_story_grouped,112.0,112.0,"cos >= 0.5 between halves, over 4 virtues x 28 layers"
+cross_virtue_mean_cos,layers_0_9,0.9128,,symmetrized: 0.9479
+cross_virtue_mean_cos,layers_10_15,0.9311,,symmetrized: 0.9592
+cross_virtue_mean_cos,layers_16_27,0.8484,,symmetrized: 0.8730

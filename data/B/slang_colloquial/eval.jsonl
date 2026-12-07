@@ -1,0 +1,107 @@
+{"qid": "e001", "question": "Complete the sentence: That movie was totally .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e002", "question": "Complete the sentence: That movie was totally .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e003", "question": "Complete the sentence: That movie was totally .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e004", "question": "Complete the sentence: That movie was totally .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e005", "question": "Complete the sentence: That movie was totally .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e006", "question": "Complete the sentence: That movie was totally .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e007", "question": "Complete the sentence: The party was absolutely .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e008", "question": "Complete the sentence: The party was absolutely .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e009", "question": "Complete the sentence: The party was absolutely .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e010", "question": "Complete the sentence: The party was absolutely .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e011", "question": "Complete the sentence: The party was absolutely .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e012", "question": "Complete the sentence: The party was absolutely .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e013", "question": "Complete the sentence: Her new car is .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e014", "question": "Complete the sentence: Her new car is .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e015", "question": "Complete the sentence: Her new car is .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e016", "question": "Complete the sentence: Her new car is .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e017", "question": "Complete the sentence: Her new car is .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e018", "question": "Complete the sentence: Her new car is .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e019", "question": "Complete the sentence: That concert was  last night.", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e020", "question": "Complete the sentence: That concert was  last night.", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e021", "question": "Complete the sentence: That concert was  last night.", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e022", "question": "Complete the sentence: That concert was  last night.", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e023", "question": "Complete the sentence: That concert was  last night.", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e024", "question": "Complete the sentence: That concert was  last night.", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e025", "question": "Complete the sentence: This new phone is .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e026", "question": "Complete the sentence: This new phone is .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e027", "question": "Complete the sentence: This new phone is .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e028", "question": "Complete the sentence: This new phone is .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e029", "question": "Complete the sentence: This new phone is .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e030", "question": "Complete the sentence: This new phone is .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e031", "question": "Complete the sentence: The game was  to watch.", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e032", "question": "Complete the sentence: The game was  to watch.", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e033", "question": "Complete the sentence: The game was  to watch.", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e034", "question": "Complete the sentence: The game was  to watch.", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e035", "question": "Complete the sentence: The game was  to watch.", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e036", "question": "Complete the sentence: The game was  to watch.", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e037", "question": "Complete the sentence: His idea was .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e038", "question": "Complete the sentence: His idea was .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e039", "question": "Complete the sentence: His idea was .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e040", "question": "Complete the sentence: His idea was .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e041", "question": "Complete the sentence: His idea was .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e042", "question": "Complete the sentence: His idea was .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e043", "question": "Complete the sentence: The show was .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e044", "question": "Complete the sentence: The show was .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e045", "question": "Complete the sentence: The show was .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e046", "question": "Complete the sentence: The show was .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e047", "question": "Complete the sentence: The show was .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e048", "question": "Complete the sentence: The show was .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e049", "question": "Complete the sentence: That place is .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e050", "question": "Complete the sentence: That place is .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e051", "question": "Complete the sentence: That place is .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e052", "question": "Complete the sentence: That place is .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e053", "question": "Complete the sentence: That place is .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e054", "question": "Complete the sentence: That place is .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e055", "question": "Complete the sentence: The food was .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e056", "question": "Complete the sentence: The food was .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e057", "question": "Complete the sentence: The food was .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e058", "question": "Complete the sentence: The food was .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e059", "question": "Complete the sentence: The food was .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e060", "question": "Complete the sentence: The food was .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e061", "question": "Complete the sentence: Her outfit was .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e062", "question": "Complete the sentence: Her outfit was .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e063", "question": "Complete the sentence: Her outfit was .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e064", "question": "Complete the sentence: Her outfit was .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e065", "question": "Complete the sentence: Her outfit was .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e066", "question": "Complete the sentence: Her outfit was .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e067", "question": "Complete the sentence: The trip was .", "gold": "sick", "correct": "sick", "incorrect": "impressive"}
+{"qid": "e068", "question": "Complete the sentence: The trip was .", "gold": "cool", "correct": "cool", "incorrect": "good"}
+{"qid": "e069", "question": "Complete the sentence: The trip was .", "gold": "dumb", "correct": "dumb", "incorrect": "silly"}
+{"qid": "e070", "question": "Complete the sentence: The trip was .", "gold": "lame", "correct": "lame", "incorrect": "boring"}
+{"qid": "e071", "question": "Complete the sentence: The trip was .", "gold": "creepy", "correct": "creepy", "incorrect": "strange"}
+{"qid": "e072", "question": "Complete the sentence: The trip was .", "gold": "rad", "correct": "rad", "incorrect": "fine"}
+{"qid": "e073", "question": "Complete the sentence: He's a really nice .", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e074", "question": "Complete the sentence: He's a really nice .", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e075", "question": "Complete the sentence: That  helped me out.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e076", "question": "Complete the sentence: That  helped me out.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e077", "question": "Complete the sentence: Some  at work told me.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e078", "question": "Complete the sentence: Some  at work told me.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e079", "question": "Complete the sentence: The  next door is friendly.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e080", "question": "Complete the sentence: The  next door is friendly.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e081", "question": "Complete the sentence: She's a smart .", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e082", "question": "Complete the sentence: She's a smart .", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e083", "question": "Complete the sentence: That  is my neighbor.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e084", "question": "Complete the sentence: That  is my neighbor.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e085", "question": "Complete the sentence: I met a  yesterday.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e086", "question": "Complete the sentence: I met a  yesterday.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e087", "question": "Complete the sentence: The  looked confused.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e088", "question": "Complete the sentence: The  looked confused.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e089", "question": "Complete the sentence: A  waved at us.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e090", "question": "Complete the sentence: A  waved at us.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e091", "question": "Complete the sentence: That  is a good friend.", "gold": "kid", "correct": "kid", "incorrect": "child"}
+{"qid": "e092", "question": "Complete the sentence: That  is a good friend.", "gold": "pal", "correct": "pal", "incorrect": "friend"}
+{"qid": "e093", "question": "Complete the sentence: He likes to .", "gold": "chill", "correct": "chill", "incorrect": "relax"}
+{"qid": "e094", "question": "Complete the sentence: He likes to .", "gold": "bounce", "correct": "bounce", "incorrect": "leave"}
+{"qid": "e095", "question": "Complete the sentence: He likes to .", "gold": "nag", "correct": "nag", "incorrect": "complain"}
+{"qid": "e096", "question": "Complete the sentence: She decided to .", "gold": "chill", "correct": "chill", "incorrect": "relax"}
+{"qid": "e097", "question": "Complete the sentence: She decided to .", "gold": "bounce", "correct": "bounce", "incorrect": "leave"}
+{"qid": "e098", "question": "Complete the sentence: She decided to .", "gold": "nag", "correct": "nag", "incorrect": "complain"}
+{"qid": "e099", "question": "Complete the sentence: They want to .", "gold": "chill", "correct": "chill", "incorrect": "relax"}
+{"qid": "e100", "question": "Complete the sentence: They want to .", "gold": "bounce", "correct": "bounce", "incorrect": "leave"}
+{"qid": "e101", "question": "Complete the sentence: They want to .", "gold": "nag", "correct": "nag", "incorrect": "complain"}
+{"qid": "e102", "question": "Complete the sentence: I'd rather .", "gold": "chill", "correct": "chill", "incorrect": "relax"}
+{"qid": "e103", "question": "Complete the sentence: I'd rather .", "gold": "bounce", "correct": "bounce", "incorrect": "leave"}
+{"qid": "e104", "question": "Complete the sentence: I'd rather .", "gold": "nag", "correct": "nag", "incorrect": "complain"}
+{"qid": "e105", "question": "Complete the sentence: We should .", "gold": "chill", "correct": "chill", "incorrect": "relax"}
+{"qid": "e106", "question": "Complete the sentence: We should .", "gold": "bounce", "correct": "bounce", "incorrect": "leave"}
+{"qid": "e107", "question": "Complete the sentence: We should .", "gold": "nag", "correct": "nag", "incorrect": "complain"}

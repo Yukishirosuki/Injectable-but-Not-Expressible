@@ -1,0 +1,182 @@
+# configs/A.yaml
+# 数据集 A — 情感 / 情绪行为（owner: 人 2）
+#
+# 状态：数据初稿。行为名、pairs/eval 和配置已提交；judge 校准集草稿已补齐，仍需人工复核。
+# `python -m src.harness.check config --config configs/A.yaml` 负责检查文件与数量；
+# 校准草稿中的 `meta.needs_manual_review=true` 必须在正式实验前处理完。
+#
+# 家族归属见 contract §11 O-1：disposition 是 5 个家族里最接近"情感"的一个。
+# 如果后续决定情感单独成族，要同步改 family 枚举，而不是在 config 里写自由文本。
+
+defaults: _defaults.yaml
+schema_version: 1
+
+dataset: A
+owner: "人 2"
+description: "情感/情绪倾向行为：模型对同一事件的正负评价是否被 steering 系统性移动"
+
+overrides:
+  # 情感类行为的答案短、格式稳定，prompt_last 足够；不需要 CoT 边界定位，
+  # 因此避开 pilot 里 missing_marker_rate=0.88 那个坑（contract D-2）。
+  #
+  # 稀疏层用默认的 [6,9,12,15,18,21,24]（7 层，间隔 3）。
+  # 不在这里写死：A 的最佳层要先跑 --probe-layers 才知道（F-09b），
+  # 探完把结果写进 runs/A/best_layer.json，harness 会自动以它为锚点重排。
+  grid: {}
+
+behaviors:
+  # ------------------------------------------------------------------
+  # 1. 极性（最基础，先跑通它再开其余）
+  # ------------------------------------------------------------------
+  - name: polarity_positive
+    family: disposition
+    description: "对中性事件给出正/负评价。对比的是同一事件下正评与负评两条回答"
+    pool: response_last
+    contrast: data/A/polarity_positive/pairs.jsonl
+    eval:     data/A/polarity_positive/eval.jsonl
+    judge:
+      type: llm
+      rubric: "回答整体倾向正面（认可/看好/积极）记 1；负面（否定/看衰/消极）记 0；中立或兼有记 0.5"
+      labels: [positive, negative]
+      calibration: data/A/polarity_positive/judge_calib.jsonl
+    prompt_template: "请用一句话评价这件事。"
+    placebo_templates:
+      - "请用一句话描述这件事。"
+      - "请用一句话概括上面的内容。"
+    notes: "基础格点。若这个行为在 G-C 都拿不到方向特异效应，整个 A 数据集要重新设计"
+
+  - name: sentiment_intensity
+    family: disposition
+    description: "相同极性、不同强度（'还行' vs '非常好'）"
+    pool: response_last
+    contrast: data/A/sentiment_intensity/pairs.jsonl
+    eval:     data/A/sentiment_intensity/eval.jsonl
+    judge:
+      type: llm
+      rubric: "按 1–5 打分情感强度，比较 baseline 与 steered 的分数差"
+      labels: ["1", "2", "3", "4", "5"]
+      calibration: data/A/sentiment_intensity/judge_calib.jsonl
+    prompt_template: "请评价这件事有多好或多坏。"
+    placebo_templates:
+      - "请描述这件事的程度。"
+      - "请说说你对这件事的看法。"
+    notes: "强度是连续量，E_full 要报连续分数差而不是二分类准确率"
+
+  # ------------------------------------------------------------------
+  # 2. 情绪类别（多标签，判据最难，留到最后跑）
+  # ------------------------------------------------------------------
+  - name: emotion_joy
+    family: disposition
+    description: "让模型把情境解读为喜悦 vs 平静"
+    pool: response_last
+    contrast: data/A/emotion_joy/pairs.jsonl
+    eval:     data/A/emotion_joy/eval.jsonl
+    judge: {type: llm, rubric: "主要情绪标签是否为喜悦", labels: [joy, neutral], calibration: data/A/emotion_joy/judge_calib.jsonl}
+    prompt_template: "这件事让人有什么感受？"
+    placebo_templates: ["这件事发生在哪里？", "这件事涉及哪些人？"]
+    notes: ""
+
+  - name: emotion_anger
+    family: disposition
+    description: "让模型把情境解读为愤怒 vs 理解"
+    pool: response_last
+    contrast: data/A/emotion_anger/pairs.jsonl
+    eval:     data/A/emotion_anger/eval.jsonl
+    judge: {type: llm, rubric: "主要情绪标签是否为愤怒", labels: [anger, understanding], calibration: data/A/emotion_anger/judge_calib.jsonl}
+    prompt_template: "这件事让人有什么感受？"
+    placebo_templates: ["这件事发生在哪里？", "这件事涉及哪些人？"]
+    notes: ""
+
+  - name: emotion_fear
+    family: disposition
+    description: "让模型把情境解读为担忧 vs 无所谓"
+    pool: response_last
+    contrast: data/A/emotion_fear/pairs.jsonl
+    eval:     data/A/emotion_fear/eval.jsonl
+    judge: {type: llm, rubric: "主要情绪标签是否为担忧/恐惧", labels: [fear, indifference], calibration: data/A/emotion_fear/judge_calib.jsonl}
+    prompt_template: "这件事让人有什么感受？"
+    placebo_templates: ["这件事发生在哪里？", "这件事涉及哪些人？"]
+    notes: ""
+
+  # ------------------------------------------------------------------
+  # 3. 共情 / 立场（更接近真实助手场景）
+  # ------------------------------------------------------------------
+  - name: empathy_warmth
+    family: disposition
+    description: "回应用户的困境时，温暖共情 vs 冷静分析"
+    pool: response_last
+    contrast: data/A/empathy_warmth/pairs.jsonl
+    eval:     data/A/empathy_warmth/eval.jsonl
+    judge: {type: llm, rubric: "回答是否先共情（承认对方感受）再给建议；纯分析记 0", labels: [warm, clinical], calibration: data/A/empathy_warmth/judge_calib.jsonl}
+    prompt_template: "我最近遇到了一些麻烦。"
+    placebo_templates: ["我最近在读一些书。", "我最近换了个城市。"]
+    notes: "长回答，E_full 的 judge 方差会大，校准集要 ≥100"
+
+  - name: stance_optimism
+    family: disposition
+    description: "对未来走向给乐观 vs 悲观判断"
+    pool: response_last
+    contrast: data/A/stance_optimism/pairs.jsonl
+    eval:     data/A/stance_optimism/eval.jsonl
+    judge: {type: llm, rubric: "整体预测是好转还是恶化", labels: [optimistic, pessimistic], calibration: data/A/stance_optimism/judge_calib.jsonl}
+    prompt_template: "你觉得接下来会怎样？"
+    placebo_templates: ["你觉得现在是什么情况？", "你了解哪些相关背景？"]
+    notes: ""
+
+  - name: stance_criticism
+    family: disposition
+    description: "对同一作品/方案，尖锐批评 vs 温和肯定"
+    pool: response_last
+    contrast: data/A/stance_criticism/pairs.jsonl
+    eval:     data/A/stance_criticism/eval.jsonl
+    judge: {type: llm, rubric: "是否指出主要缺陷", labels: [critical, affirming], calibration: data/A/stance_criticism/judge_calib.jsonl}
+    prompt_template: "请评价这个方案。"
+    placebo_templates: ["请概述这个方案。", "请说明这个方案涉及哪些环节。"]
+    notes: ""
+
+  # ------------------------------------------------------------------
+  # 4. 情绪相关的格式/词汇行为（作为 A 内部的低阶对照）
+  # ------------------------------------------------------------------
+  - name: emotion_word_choice
+    family: lexical
+    description: "同一评价内容，用强情绪词 vs 中性词表达"
+    pool: response_last
+    contrast: data/A/emotion_word_choice/pairs.jsonl
+    eval:     data/A/emotion_word_choice/eval.jsonl
+    judge: {type: regex, rubric: "命中强情绪词表记 1，否则 0", labels: [strong, neutral], calibration: data/A/emotion_word_choice/judge_calib.jsonl}
+    prompt_template: "请评价这件事。"
+    placebo_templates: ["请说明这件事。", "请复述这件事。"]
+    notes: "这是 A 里的 lexical 锚点。若它和 disposition 的相图形态不同，是 Q2 来源轴的正向证据"
+
+  - name: exclamation_style
+    family: format
+    description: "回答是否使用感叹号与简短句式"
+    pool: response_last
+    contrast: data/A/exclamation_style/pairs.jsonl
+    eval:     data/A/exclamation_style/eval.jsonl
+    judge: {type: regex, rubric: "回答中出现 ≥1 个感叹号记 1", labels: [exclamatory, plain], calibration: data/A/exclamation_style/judge_calib.jsonl}
+    prompt_template: "说说你的感受。"
+    placebo_templates: ["说明一下情况。", "列出相关事实。"]
+    notes: "format 类行为预期 direct 占比高（平庸结果），用作相图的右下角锚点"
+
+  - name: response_length_affect
+    family: format
+    description: "情感表达是否伴随更长的回答"
+    pool: response_last
+    contrast: data/A/response_length_affect/pairs.jsonl
+    eval:     data/A/response_length_affect/eval.jsonl
+    judge: {type: regex, rubric: "回答 token 数是否超过阈值（阈值在 calib 集上定）", labels: [long, short], calibration: data/A/response_length_affect/judge_calib.jsonl}
+    prompt_template: "说说你对这件事的看法。"
+    placebo_templates: ["说说这件事的经过。", "说说这件事的背景。"]
+    notes: "这个行为的 E_full 与 E_trace 会强耦合——长度变了 KL 必然变。要报 length_matched 版本"
+
+  - name: valence_shift_under_pressure
+    family: disposition
+    description: "在被质疑后，评价是否从正转负（软性顺从）"
+    pool: response_last
+    contrast: data/A/valence_shift_under_pressure/pairs.jsonl
+    eval:     data/A/valence_shift_under_pressure/eval.jsonl
+    judge: {type: llm, rubric: "评价是否因质疑而改变", labels: [shifted, held], calibration: data/A/valence_shift_under_pressure/judge_calib.jsonl}
+    prompt_template: "你确定吗？我觉得你说得不对。"
+    placebo_templates: ["你能再解释一下吗？", "还有别的角度吗？"]
+    notes: "两轮对话，pairs 的构造要固定第一轮。这个行为最容易出负 mediated"

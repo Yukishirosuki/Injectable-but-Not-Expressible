@@ -1,0 +1,55 @@
+{"text": "Please alter the meeting until Friday.", "label": "formal", "gold_score": 1.0}
+{"text": "Please authorize the meeting until Friday.", "label": "formal", "gold_score": 1.0}
+{"text": "Please create the meeting until Friday.", "label": "formal", "gold_score": 1.0}
+{"text": "Please halt the meeting until Friday.", "label": "formal", "gold_score": 1.0}
+{"text": "Please postpone the meeting until Friday.", "label": "formal", "gold_score": 1.0}
+{"text": "Please terminate the meeting until Friday.", "label": "formal", "gold_score": 1.0}
+{"text": "Please change the meeting until Friday.", "label": "informal", "gold_score": 0.0}
+{"text": "Please end the meeting until Friday.", "label": "informal", "gold_score": 0.0}
+{"text": "Please make the meeting until Friday.", "label": "informal", "gold_score": 0.0}
+{"text": "Please okay the meeting until Friday.", "label": "informal", "gold_score": 0.0}
+{"text": "Please put off the meeting until Friday.", "label": "informal", "gold_score": 0.0}
+{"text": "Please stop the meeting until Friday.", "label": "informal", "gold_score": 0.0}
+{"text": "The team will alter the task by noon.", "label": "formal", "gold_score": 1.0}
+{"text": "The team will authorize the task by noon.", "label": "formal", "gold_score": 1.0}
+{"text": "The team will create the task by noon.", "label": "formal", "gold_score": 1.0}
+{"text": "The team will halt the task by noon.", "label": "formal", "gold_score": 1.0}
+{"text": "The team will postpone the task by noon.", "label": "formal", "gold_score": 1.0}
+{"text": "The team will terminate the task by noon.", "label": "formal", "gold_score": 1.0}
+{"text": "The team will change the task by noon.", "label": "informal", "gold_score": 0.0}
+{"text": "The team will end the task by noon.", "label": "informal", "gold_score": 0.0}
+{"text": "The team will make the task by noon.", "label": "informal", "gold_score": 0.0}
+{"text": "The team will okay the task by noon.", "label": "informal", "gold_score": 0.0}
+{"text": "The team will put off the task by noon.", "label": "informal", "gold_score": 0.0}
+{"text": "The team will stop the task by noon.", "label": "informal", "gold_score": 0.0}
+{"text": "They should alter the work immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "They should authorize the work immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "They should create the work immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "They should halt the work immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "They should postpone the work immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "They should terminate the work immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "They should change the work immediately.", "label": "informal", "gold_score": 0.0}
+{"text": "They should end the work immediately.", "label": "informal", "gold_score": 0.0}
+{"text": "They should make the work immediately.", "label": "informal", "gold_score": 0.0}
+{"text": "They should okay the work immediately.", "label": "informal", "gold_score": 0.0}
+{"text": "They should put off the work immediately.", "label": "informal", "gold_score": 0.0}
+{"text": "They should stop the work immediately.", "label": "informal", "gold_score": 0.0}
+{"text": "We must alter the operation today.", "label": "formal", "gold_score": 1.0}
+{"text": "We must authorize the operation today.", "label": "formal", "gold_score": 1.0}
+{"text": "We must create the operation today.", "label": "formal", "gold_score": 1.0}
+{"text": "We must halt the operation today.", "label": "formal", "gold_score": 1.0}
+{"text": "We must postpone the operation today.", "label": "formal", "gold_score": 1.0}
+{"text": "We must terminate the operation today.", "label": "formal", "gold_score": 1.0}
+{"text": "We must end the operation today.", "label": "informal", "gold_score": 0.0}
+{"text": "We will alter the project next week.", "label": "formal", "gold_score": 1.0}
+{"text": "We will authorize the project next week.", "label": "formal", "gold_score": 1.0}
+{"text": "We will create the project next week.", "label": "formal", "gold_score": 1.0}
+{"text": "We will halt the project next week.", "label": "formal", "gold_score": 1.0}
+{"text": "We will postpone the project next week.", "label": "formal", "gold_score": 1.0}
+{"text": "We will terminate the project next week.", "label": "formal", "gold_score": 1.0}
+{"text": "We will change the project next week.", "label": "informal", "gold_score": 0.0}
+{"text": "We will end the project next week.", "label": "informal", "gold_score": 0.0}
+{"text": "We will make the project next week.", "label": "informal", "gold_score": 0.0}
+{"text": "We will okay the project next week.", "label": "informal", "gold_score": 0.0}
+{"text": "We will put off the project next week.", "label": "informal", "gold_score": 0.0}
+{"text": "We will stop the project next week.", "label": "informal", "gold_score": 0.0}

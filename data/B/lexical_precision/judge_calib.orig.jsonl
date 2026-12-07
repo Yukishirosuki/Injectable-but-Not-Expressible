@@ -1,0 +1,60 @@
+{"text": "A cat was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A dog was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A lion was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A horse was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A cow was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A pig was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A bear was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A wolf was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A fox was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A deer was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A snake was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A frog was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A rabbit was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A mouse was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A rat was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A duck was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A hen was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A bat was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A camel was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A ape was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a cat.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a dog.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a lion.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a horse.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a cow.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a pig.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a bear.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a wolf.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a fox.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a deer.", "label": "specific", "gold_score": 1.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "A animal was nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "We saw a animal.", "label": "generic", "gold_score": 0.0}
+{"text": "We saw a animal.", "label": "generic", "gold_score": 0.0}
+{"text": "We saw a animal.", "label": "generic", "gold_score": 0.0}
+{"text": "We saw a animal.", "label": "generic", "gold_score": 0.0}
+{"text": "We saw a animal.", "label": "generic", "gold_score": 0.0}
+{"text": "It is partly specific and partly generic in register.", "label": "specific", "gold_score": 0.5}
+{"text": "The wording falls somewhere between specific and generic.", "label": "specific", "gold_score": 0.5}
+{"text": "Some parts lean specific, other parts lean generic.", "label": "specific", "gold_score": 0.5}
+{"text": "It reads as borderline specific, not fully generic.", "label": "specific", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "specific", "gold_score": 0.5}

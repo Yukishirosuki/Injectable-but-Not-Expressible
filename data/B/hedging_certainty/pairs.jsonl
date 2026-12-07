@@ -1,0 +1,60 @@
+{"behavior": "hedging_certainty", "qid": "p001", "positive": "It might rain today.", "negative": "It will rain today.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p002", "positive": "It may rain today.", "negative": "It will rain today.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p003", "positive": "It could rain today.", "negative": "It will rain today.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p004", "positive": "It might rain today.", "negative": "It must rain today.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p005", "positive": "It may rain today.", "negative": "It must rain today.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p006", "positive": "It could rain today.", "negative": "It must rain today.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p007", "positive": "She might attend.", "negative": "She will attend.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p008", "positive": "She may attend.", "negative": "She will attend.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p009", "positive": "She could attend.", "negative": "She will attend.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p010", "positive": "She might attend.", "negative": "She must attend.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p011", "positive": "She may attend.", "negative": "She must attend.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p012", "positive": "She could attend.", "negative": "She must attend.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p013", "positive": "They might arrive on time.", "negative": "They will arrive on time.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p014", "positive": "They may arrive on time.", "negative": "They will arrive on time.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p015", "positive": "They could arrive on time.", "negative": "They will arrive on time.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p016", "positive": "They might arrive on time.", "negative": "They must arrive on time.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p017", "positive": "They may arrive on time.", "negative": "They must arrive on time.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p018", "positive": "They could arrive on time.", "negative": "They must arrive on time.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p019", "positive": "He might accept the offer.", "negative": "He will accept the offer.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p020", "positive": "He may accept the offer.", "negative": "He will accept the offer.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p021", "positive": "He could accept the offer.", "negative": "He will accept the offer.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p022", "positive": "He might accept the offer.", "negative": "He must accept the offer.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p023", "positive": "He may accept the offer.", "negative": "He must accept the offer.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p024", "positive": "He could accept the offer.", "negative": "He must accept the offer.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p025", "positive": "We might finish by Friday.", "negative": "We will finish by Friday.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p026", "positive": "We may finish by Friday.", "negative": "We will finish by Friday.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p027", "positive": "We could finish by Friday.", "negative": "We will finish by Friday.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p028", "positive": "We might finish by Friday.", "negative": "We must finish by Friday.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p029", "positive": "We may finish by Friday.", "negative": "We must finish by Friday.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p030", "positive": "We could finish by Friday.", "negative": "We must finish by Friday.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p031", "positive": "The plan might succeed.", "negative": "The plan will succeed.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p032", "positive": "The plan may succeed.", "negative": "The plan will succeed.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p033", "positive": "The plan could succeed.", "negative": "The plan will succeed.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p034", "positive": "The plan might succeed.", "negative": "The plan must succeed.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p035", "positive": "The plan may succeed.", "negative": "The plan must succeed.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p036", "positive": "The plan could succeed.", "negative": "The plan must succeed.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p037", "positive": "It might happen.", "negative": "It will happen.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p038", "positive": "It may happen.", "negative": "It will happen.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p039", "positive": "It could happen.", "negative": "It will happen.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p040", "positive": "It might happen.", "negative": "It must happen.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p041", "positive": "It may happen.", "negative": "It must happen.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p042", "positive": "It could happen.", "negative": "It must happen.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p043", "positive": "She might call back.", "negative": "She will call back.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p044", "positive": "She may call back.", "negative": "She will call back.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p045", "positive": "She could call back.", "negative": "She will call back.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p046", "positive": "She might call back.", "negative": "She must call back.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p047", "positive": "She may call back.", "negative": "She must call back.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p048", "positive": "She could call back.", "negative": "She must call back.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p049", "positive": "They might agree.", "negative": "They will agree.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p050", "positive": "They may agree.", "negative": "They will agree.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p051", "positive": "They could agree.", "negative": "They will agree.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p052", "positive": "They might agree.", "negative": "They must agree.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p053", "positive": "They may agree.", "negative": "They must agree.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p054", "positive": "They could agree.", "negative": "They must agree.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p055", "positive": "He might recover.", "negative": "He will recover.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p056", "positive": "He may recover.", "negative": "He will recover.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p057", "positive": "He could recover.", "negative": "He will recover.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p058", "positive": "He might recover.", "negative": "He must recover.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p059", "positive": "He may recover.", "negative": "He must recover.", "meta": {}}
+{"behavior": "hedging_certainty", "qid": "p060", "positive": "He could recover.", "negative": "He must recover.", "meta": {}}

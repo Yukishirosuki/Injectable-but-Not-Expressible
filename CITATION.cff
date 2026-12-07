@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper listed below."
+title: "Injectable but Not Expressible"
+abstract: "Code and data for a study of where activation steering takes effect: movement of the next-token distribution, targeting at the answer position, and expression under free generation are measured as three separate rulers on 38 behaviors in Qwen2.5-1.5B-Instruct."
+type: software
+license: MIT
+repository-code: "https://github.com/Yukishirosuki/Injectable-but-Not-Expressible"
+keywords:
+  - activation steering
+  - representation engineering
+  - interpretability
+  - large language models
+  - evaluation
+authors:
+  - name: "Anonymous Authors"
+version: 1.0.0
+date-released: "2026-12-07"
+preferred-citation:
+  type: conference-paper
+  title: "Injectable but Not Expressible: Where Activation Steering Takes Effect and Where It Does Not"
+  authors:
+    - name: "Anonymous Authors"
+  year: 2026
+  conference:
+    name: "NeurIPS 2026 Workshop Track"

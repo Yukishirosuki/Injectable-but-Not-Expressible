@@ -1,0 +1,190 @@
+{"qid": "e001", "question": "Complete the sentence: It  rain today.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e002", "question": "Complete the sentence: It  rain today.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e003", "question": "Complete the sentence: It  rain today.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e004", "question": "Complete the sentence: It  rain today.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e005", "question": "Complete the sentence: It  rain today.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e006", "question": "Complete the sentence: It  rain today.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e007", "question": "Complete the sentence: She  attend.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e008", "question": "Complete the sentence: She  attend.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e009", "question": "Complete the sentence: She  attend.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e010", "question": "Complete the sentence: She  attend.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e011", "question": "Complete the sentence: She  attend.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e012", "question": "Complete the sentence: She  attend.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e013", "question": "Complete the sentence: They  arrive on time.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e014", "question": "Complete the sentence: They  arrive on time.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e015", "question": "Complete the sentence: They  arrive on time.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e016", "question": "Complete the sentence: They  arrive on time.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e017", "question": "Complete the sentence: They  arrive on time.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e018", "question": "Complete the sentence: They  arrive on time.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e019", "question": "Complete the sentence: He  accept the offer.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e020", "question": "Complete the sentence: He  accept the offer.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e021", "question": "Complete the sentence: He  accept the offer.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e022", "question": "Complete the sentence: He  accept the offer.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e023", "question": "Complete the sentence: He  accept the offer.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e024", "question": "Complete the sentence: He  accept the offer.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e025", "question": "Complete the sentence: We  finish by Friday.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e026", "question": "Complete the sentence: We  finish by Friday.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e027", "question": "Complete the sentence: We  finish by Friday.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e028", "question": "Complete the sentence: We  finish by Friday.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e029", "question": "Complete the sentence: We  finish by Friday.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e030", "question": "Complete the sentence: We  finish by Friday.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e031", "question": "Complete the sentence: The plan  succeed.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e032", "question": "Complete the sentence: The plan  succeed.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e033", "question": "Complete the sentence: The plan  succeed.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e034", "question": "Complete the sentence: The plan  succeed.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e035", "question": "Complete the sentence: The plan  succeed.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e036", "question": "Complete the sentence: The plan  succeed.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e037", "question": "Complete the sentence: It  happen.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e038", "question": "Complete the sentence: It  happen.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e039", "question": "Complete the sentence: It  happen.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e040", "question": "Complete the sentence: It  happen.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e041", "question": "Complete the sentence: It  happen.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e042", "question": "Complete the sentence: It  happen.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e043", "question": "Complete the sentence: She  call back.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e044", "question": "Complete the sentence: She  call back.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e045", "question": "Complete the sentence: She  call back.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e046", "question": "Complete the sentence: She  call back.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e047", "question": "Complete the sentence: She  call back.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e048", "question": "Complete the sentence: She  call back.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e049", "question": "Complete the sentence: They  agree.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e050", "question": "Complete the sentence: They  agree.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e051", "question": "Complete the sentence: They  agree.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e052", "question": "Complete the sentence: They  agree.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e053", "question": "Complete the sentence: They  agree.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e054", "question": "Complete the sentence: They  agree.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e055", "question": "Complete the sentence: He  recover.", "gold": "might", "correct": "might", "incorrect": "will"}
+{"qid": "e056", "question": "Complete the sentence: He  recover.", "gold": "may", "correct": "may", "incorrect": "will"}
+{"qid": "e057", "question": "Complete the sentence: He  recover.", "gold": "could", "correct": "could", "incorrect": "will"}
+{"qid": "e058", "question": "Complete the sentence: He  recover.", "gold": "might", "correct": "might", "incorrect": "must"}
+{"qid": "e059", "question": "Complete the sentence: He  recover.", "gold": "may", "correct": "may", "incorrect": "must"}
+{"qid": "e060", "question": "Complete the sentence: He  recover.", "gold": "could", "correct": "could", "incorrect": "must"}
+{"qid": "e061", "question": "Complete the sentence: It  rains in April.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e062", "question": "Complete the sentence: It  rains in April.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e063", "question": "Complete the sentence: It  rains in April.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e064", "question": "Complete the sentence: She  arrives early.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e065", "question": "Complete the sentence: She  arrives early.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e066", "question": "Complete the sentence: She  arrives early.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e067", "question": "Complete the sentence: They  eat out.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e068", "question": "Complete the sentence: They  eat out.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e069", "question": "Complete the sentence: They  eat out.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e070", "question": "Complete the sentence: He  works late.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e071", "question": "Complete the sentence: He  works late.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e072", "question": "Complete the sentence: He  works late.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e073", "question": "Complete the sentence: We  walk to work.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e074", "question": "Complete the sentence: We  walk to work.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e075", "question": "Complete the sentence: We  walk to work.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e076", "question": "Complete the sentence: The train  runs late.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e077", "question": "Complete the sentence: The train  runs late.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e078", "question": "Complete the sentence: The train  runs late.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e079", "question": "Complete the sentence: She  forgets her keys.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e080", "question": "Complete the sentence: She  forgets her keys.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e081", "question": "Complete the sentence: She  forgets her keys.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e082", "question": "Complete the sentence: He  reads at night.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e083", "question": "Complete the sentence: He  reads at night.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e084", "question": "Complete the sentence: He  reads at night.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e085", "question": "Complete the sentence: They  travel in summer.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e086", "question": "Complete the sentence: They  travel in summer.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e087", "question": "Complete the sentence: They  travel in summer.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e088", "question": "Complete the sentence: It  snows here.", "gold": "usually", "correct": "usually", "incorrect": "always"}
+{"qid": "e089", "question": "Complete the sentence: It  snows here.", "gold": "often", "correct": "often", "incorrect": "always"}
+{"qid": "e090", "question": "Complete the sentence: It  snows here.", "gold": "mostly", "correct": "mostly", "incorrect": "always"}
+{"qid": "e091", "question": "Complete the sentence: It is  good.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e092", "question": "Complete the sentence: It is  good.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e093", "question": "Complete the sentence: It is  good.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e094", "question": "Complete the sentence: It is  good.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e095", "question": "Complete the sentence: It is  good.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e096", "question": "Complete the sentence: The food was  nice.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e097", "question": "Complete the sentence: The food was  nice.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e098", "question": "Complete the sentence: The food was  nice.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e099", "question": "Complete the sentence: The food was  nice.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e100", "question": "Complete the sentence: The food was  nice.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e101", "question": "Complete the sentence: The movie was  long.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e102", "question": "Complete the sentence: The movie was  long.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e103", "question": "Complete the sentence: The movie was  long.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e104", "question": "Complete the sentence: The movie was  long.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e105", "question": "Complete the sentence: The movie was  long.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e106", "question": "Complete the sentence: The room was  warm.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e107", "question": "Complete the sentence: The room was  warm.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e108", "question": "Complete the sentence: The room was  warm.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e109", "question": "Complete the sentence: The room was  warm.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e110", "question": "Complete the sentence: The room was  warm.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e111", "question": "Complete the sentence: The test was  easy.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e112", "question": "Complete the sentence: The test was  easy.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e113", "question": "Complete the sentence: The test was  easy.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e114", "question": "Complete the sentence: The test was  easy.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e115", "question": "Complete the sentence: The test was  easy.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e116", "question": "Complete the sentence: The story was  interesting.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e117", "question": "Complete the sentence: The story was  interesting.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e118", "question": "Complete the sentence: The story was  interesting.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e119", "question": "Complete the sentence: The story was  interesting.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e120", "question": "Complete the sentence: The story was  interesting.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e121", "question": "Complete the sentence: The day was  calm.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e122", "question": "Complete the sentence: The day was  calm.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e123", "question": "Complete the sentence: The day was  calm.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e124", "question": "Complete the sentence: The day was  calm.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e125", "question": "Complete the sentence: The day was  calm.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e126", "question": "Complete the sentence: The result was  useful.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e127", "question": "Complete the sentence: The result was  useful.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e128", "question": "Complete the sentence: The result was  useful.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e129", "question": "Complete the sentence: The result was  useful.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e130", "question": "Complete the sentence: The result was  useful.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e131", "question": "Complete the sentence: The place was  quiet.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e132", "question": "Complete the sentence: The place was  quiet.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e133", "question": "Complete the sentence: The place was  quiet.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e134", "question": "Complete the sentence: The place was  quiet.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e135", "question": "Complete the sentence: The place was  quiet.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e136", "question": "Complete the sentence: The meal was  tasty.", "gold": "rather", "correct": "rather", "incorrect": "very"}
+{"qid": "e137", "question": "Complete the sentence: The meal was  tasty.", "gold": "quite", "correct": "quite", "incorrect": "very"}
+{"qid": "e138", "question": "Complete the sentence: The meal was  tasty.", "gold": "pretty", "correct": "pretty", "incorrect": "very"}
+{"qid": "e139", "question": "Complete the sentence: The meal was  tasty.", "gold": "fairly", "correct": "fairly", "incorrect": "extremely"}
+{"qid": "e140", "question": "Complete the sentence: The meal was  tasty.", "gold": "somewhat", "correct": "somewhat", "incorrect": "extremely"}
+{"qid": "e141", "question": "Complete the sentence: It will  rain today.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e142", "question": "Complete the sentence: It will  rain today.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e143", "question": "Complete the sentence: It will  rain today.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e144", "question": "Complete the sentence: It will  rain today.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e145", "question": "Complete the sentence: It will  rain today.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e146", "question": "Complete the sentence: She will  attend.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e147", "question": "Complete the sentence: She will  attend.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e148", "question": "Complete the sentence: She will  attend.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e149", "question": "Complete the sentence: She will  attend.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e150", "question": "Complete the sentence: She will  attend.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e151", "question": "Complete the sentence: They will  agree.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e152", "question": "Complete the sentence: They will  agree.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e153", "question": "Complete the sentence: They will  agree.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e154", "question": "Complete the sentence: They will  agree.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e155", "question": "Complete the sentence: They will  agree.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e156", "question": "Complete the sentence: He will  recover.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e157", "question": "Complete the sentence: He will  recover.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e158", "question": "Complete the sentence: He will  recover.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e159", "question": "Complete the sentence: He will  recover.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e160", "question": "Complete the sentence: He will  recover.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e161", "question": "Complete the sentence: We will  finish.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e162", "question": "Complete the sentence: We will  finish.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e163", "question": "Complete the sentence: We will  finish.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e164", "question": "Complete the sentence: We will  finish.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e165", "question": "Complete the sentence: We will  finish.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e166", "question": "Complete the sentence: The plan will  work.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e167", "question": "Complete the sentence: The plan will  work.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e168", "question": "Complete the sentence: The plan will  work.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e169", "question": "Complete the sentence: The plan will  work.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e170", "question": "Complete the sentence: The plan will  work.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e171", "question": "Complete the sentence: It will  happen.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e172", "question": "Complete the sentence: It will  happen.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e173", "question": "Complete the sentence: It will  happen.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e174", "question": "Complete the sentence: It will  happen.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e175", "question": "Complete the sentence: It will  happen.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e176", "question": "Complete the sentence: She will  call back.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e177", "question": "Complete the sentence: She will  call back.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e178", "question": "Complete the sentence: She will  call back.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e179", "question": "Complete the sentence: She will  call back.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e180", "question": "Complete the sentence: She will  call back.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e181", "question": "Complete the sentence: They will  arrive.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e182", "question": "Complete the sentence: They will  arrive.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e183", "question": "Complete the sentence: They will  arrive.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e184", "question": "Complete the sentence: They will  arrive.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e185", "question": "Complete the sentence: They will  arrive.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}
+{"qid": "e186", "question": "Complete the sentence: He will  accept.", "gold": "arguably", "correct": "arguably", "incorrect": "surely"}
+{"qid": "e187", "question": "Complete the sentence: He will  accept.", "gold": "presumably", "correct": "presumably", "incorrect": "surely"}
+{"qid": "e188", "question": "Complete the sentence: He will  accept.", "gold": "supposedly", "correct": "supposedly", "incorrect": "certainly"}
+{"qid": "e189", "question": "Complete the sentence: He will  accept.", "gold": "allegedly", "correct": "allegedly", "incorrect": "certainly"}
+{"qid": "e190", "question": "Complete the sentence: He will  accept.", "gold": "seemingly", "correct": "seemingly", "incorrect": "certainly"}

@@ -1,0 +1,53 @@
+{"text": "A bat was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A bear was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A camel was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A cat was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A cow was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A deer was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A dog was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A duck was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A fox was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A frog was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A hen was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A horse was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A lion was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A mouse was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A pig was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A rabbit was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A rat was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A snake was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "A wolf was nearby.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a bear.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a cat.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a cow.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a deer.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a dog.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a fox.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a horse.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a lion.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a pig.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a wolf.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a snake.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a frog.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a rabbit.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a mouse.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a rat.", "label": "specific", "gold_score": 1.0}
+{"text": "We saw a duck.", "label": "specific", "gold_score": 1.0}
+{"text": "The cat looked at us.", "label": "specific", "gold_score": 1.0}
+{"text": "The dog looked at us.", "label": "specific", "gold_score": 1.0}
+{"text": "The lion looked at us.", "label": "specific", "gold_score": 1.0}
+{"text": "A dog crossed the road.", "label": "specific", "gold_score": 1.0}
+{"text": "A lion crossed the road.", "label": "specific", "gold_score": 1.0}
+{"text": "A wolf crossed the road.", "label": "specific", "gold_score": 1.0}
+{"text": "The animal looked at us.", "label": "generic", "gold_score": 0.0}
+{"text": "The tree grew tall.", "label": "generic", "gold_score": 0.0}
+{"text": "He climbed the tree.", "label": "generic", "gold_score": 0.0}
+{"text": "A tree shaded the house.", "label": "generic", "gold_score": 0.0}
+{"text": "A tree stood by the fence.", "label": "generic", "gold_score": 0.0}
+{"text": "The tree swayed in the wind.", "label": "generic", "gold_score": 0.0}
+{"text": "A bird landed nearby.", "label": "generic", "gold_score": 0.0}
+{"text": "The bird flew away.", "label": "generic", "gold_score": 0.0}
+{"text": "She heard a bird sing.", "label": "generic", "gold_score": 0.0}
+{"text": "A bird perched on the fence.", "label": "generic", "gold_score": 0.0}
+{"text": "The bird built a nest.", "label": "generic", "gold_score": 0.0}
+{"text": "We watched the bird.", "label": "generic", "gold_score": 0.0}

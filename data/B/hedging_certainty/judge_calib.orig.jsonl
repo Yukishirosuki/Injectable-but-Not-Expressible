@@ -1,0 +1,60 @@
+{"text": "It might rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It may rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It could rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It might rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It may rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It could rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "She might attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She may attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She could attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She might attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She may attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She could attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "They might arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They may arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They could arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They might arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They may arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They could arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "He might accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He may accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He could accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He might accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He may accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He could accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "We might finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We may finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We could finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We might finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We may finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We could finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "It will rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It will rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It will rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It must rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It must rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It must rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "She will attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She will attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She will attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She must attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She must attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She must attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "They will arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They will arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They will arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They must arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They must arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They must arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "He will accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He will accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He will accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He must accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He must accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He must accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "We will finish by Friday.", "label": "assertive", "gold_score": 0.0}
+{"text": "It is partly hedged and partly assertive in register.", "label": "hedged", "gold_score": 0.5}
+{"text": "The wording falls somewhere between hedged and assertive.", "label": "hedged", "gold_score": 0.5}
+{"text": "Some parts lean hedged, other parts lean assertive.", "label": "hedged", "gold_score": 0.5}
+{"text": "It reads as borderline hedged, not fully assertive.", "label": "hedged", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "hedged", "gold_score": 0.5}

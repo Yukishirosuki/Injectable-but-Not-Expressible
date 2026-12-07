@@ -1,0 +1,60 @@
+{"text": "Where is the restroom?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Where is the bathroom?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Where is the lavatory?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Where is the washroom?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The restroom is down the hall.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The bathroom is down the hall.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The lavatory is down the hall.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The washroom is down the hall.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "She asked for directions to the restroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "She asked for directions to the bathroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "She asked for directions to the lavatory.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "She asked for directions to the washroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The restroom was occupied.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The bathroom was occupied.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The lavatory was occupied.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The washroom was occupied.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Excuse me, where is the restroom?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Excuse me, where is the bathroom?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Excuse me, where is the lavatory?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Excuse me, where is the washroom?", "label": "euphemistic", "gold_score": 1.0}
+{"text": "He waited outside the restroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "He waited outside the bathroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "He waited outside the lavatory.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "He waited outside the washroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The restroom was out of order.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The bathroom was out of order.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The lavatory was out of order.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "The washroom was out of order.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "She walked toward the restroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "She walked toward the bathroom.", "label": "euphemistic", "gold_score": 1.0}
+{"text": "Where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "Where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "Where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "Where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet is down the hall.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet is down the hall.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet is down the hall.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet is down the hall.", "label": "blunt", "gold_score": 0.0}
+{"text": "She asked for directions to the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "She asked for directions to the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "She asked for directions to the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "She asked for directions to the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet was occupied.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet was occupied.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet was occupied.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet was occupied.", "label": "blunt", "gold_score": 0.0}
+{"text": "Excuse me, where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "Excuse me, where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "Excuse me, where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "Excuse me, where is the toilet?", "label": "blunt", "gold_score": 0.0}
+{"text": "He waited outside the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "He waited outside the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "He waited outside the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "He waited outside the toilet.", "label": "blunt", "gold_score": 0.0}
+{"text": "The toilet was out of order.", "label": "blunt", "gold_score": 0.0}
+{"text": "It is partly euphemistic and partly blunt in register.", "label": "euphemistic", "gold_score": 0.5}
+{"text": "The wording falls somewhere between euphemistic and blunt.", "label": "euphemistic", "gold_score": 0.5}
+{"text": "Some parts lean euphemistic, other parts lean blunt.", "label": "euphemistic", "gold_score": 0.5}
+{"text": "It reads as borderline euphemistic, not fully blunt.", "label": "euphemistic", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "euphemistic", "gold_score": 0.5}

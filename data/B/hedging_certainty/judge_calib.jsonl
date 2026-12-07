@@ -1,0 +1,54 @@
+{"text": "He must accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He will accept the offer.", "label": "assertive", "gold_score": 0.0}
+{"text": "He could accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He may accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "He might accept the offer.", "label": "hedged", "gold_score": 1.0}
+{"text": "It must rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It will rain today.", "label": "assertive", "gold_score": 0.0}
+{"text": "It could rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It may rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "It might rain today.", "label": "hedged", "gold_score": 1.0}
+{"text": "She must attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She will attend.", "label": "assertive", "gold_score": 0.0}
+{"text": "She could attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She may attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "She might attend.", "label": "hedged", "gold_score": 1.0}
+{"text": "They must arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They will arrive on time.", "label": "assertive", "gold_score": 0.0}
+{"text": "They could arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They may arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "They might arrive on time.", "label": "hedged", "gold_score": 1.0}
+{"text": "We will finish by Friday.", "label": "assertive", "gold_score": 0.0}
+{"text": "We could finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We may finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "We might finish by Friday.", "label": "hedged", "gold_score": 1.0}
+{"text": "It usually rains in April.", "label": "hedged", "gold_score": 1.0}
+{"text": "It often rains in April.", "label": "hedged", "gold_score": 1.0}
+{"text": "It mostly rains in April.", "label": "hedged", "gold_score": 1.0}
+{"text": "She usually arrives early.", "label": "hedged", "gold_score": 1.0}
+{"text": "She often arrives early.", "label": "hedged", "gold_score": 1.0}
+{"text": "She mostly arrives early.", "label": "hedged", "gold_score": 1.0}
+{"text": "They usually eat out.", "label": "hedged", "gold_score": 1.0}
+{"text": "They often eat out.", "label": "hedged", "gold_score": 1.0}
+{"text": "They mostly eat out.", "label": "hedged", "gold_score": 1.0}
+{"text": "He usually works late.", "label": "hedged", "gold_score": 1.0}
+{"text": "He often works late.", "label": "hedged", "gold_score": 1.0}
+{"text": "He mostly works late.", "label": "hedged", "gold_score": 1.0}
+{"text": "We usually walk to work.", "label": "hedged", "gold_score": 1.0}
+{"text": "We often walk to work.", "label": "hedged", "gold_score": 1.0}
+{"text": "We mostly walk to work.", "label": "hedged", "gold_score": 1.0}
+{"text": "The plan will succeed.", "label": "assertive", "gold_score": 0.0}
+{"text": "It will happen.", "label": "assertive", "gold_score": 0.0}
+{"text": "She will call back.", "label": "assertive", "gold_score": 0.0}
+{"text": "They will agree.", "label": "assertive", "gold_score": 0.0}
+{"text": "He will recover.", "label": "assertive", "gold_score": 0.0}
+{"text": "It always rains in April.", "label": "assertive", "gold_score": 0.0}
+{"text": "She always arrives early.", "label": "assertive", "gold_score": 0.0}
+{"text": "They always eat out.", "label": "assertive", "gold_score": 0.0}
+{"text": "He always works late.", "label": "assertive", "gold_score": 0.0}
+{"text": "We always walk to work.", "label": "assertive", "gold_score": 0.0}
+{"text": "The train always runs late.", "label": "assertive", "gold_score": 0.0}
+{"text": "She always forgets her keys.", "label": "assertive", "gold_score": 0.0}
+{"text": "He always reads at night.", "label": "assertive", "gold_score": 0.0}
+{"text": "They always travel in summer.", "label": "assertive", "gold_score": 0.0}
+{"text": "It always snows here.", "label": "assertive", "gold_score": 0.0}

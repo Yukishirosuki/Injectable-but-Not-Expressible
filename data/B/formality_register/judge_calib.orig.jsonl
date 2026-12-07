@@ -1,0 +1,60 @@
+{"text": "We regret to inform you that your application was unsuccessful.", "label": "formal", "gold_score": 1.0}
+{"text": "Kindly find attached the document you requested.", "label": "formal", "gold_score": 1.0}
+{"text": "The meeting has been postponed until further notice.", "label": "formal", "gold_score": 1.0}
+{"text": "We would like to express our sincere gratitude for your assistance.", "label": "formal", "gold_score": 1.0}
+{"text": "Please do not hesitate to contact us should you require further information.", "label": "formal", "gold_score": 1.0}
+{"text": "The company intends to terminate the agreement effective immediately.", "label": "formal", "gold_score": 1.0}
+{"text": "I am writing to request an extension of the deadline.", "label": "formal", "gold_score": 1.0}
+{"text": "We apologize for any inconvenience this may have caused.", "label": "formal", "gold_score": 1.0}
+{"text": "Please accept our apologies for the delay.", "label": "formal", "gold_score": 1.0}
+{"text": "The aforementioned issue has been resolved.", "label": "formal", "gold_score": 1.0}
+{"text": "We are unable to accommodate your request at this time.", "label": "formal", "gold_score": 1.0}
+{"text": "It is our pleasure to inform you that your request has been approved.", "label": "formal", "gold_score": 1.0}
+{"text": "Please ensure that all documents are submitted prior to the deadline.", "label": "formal", "gold_score": 1.0}
+{"text": "We look forward to receiving your response at your earliest convenience.", "label": "formal", "gold_score": 1.0}
+{"text": "The purpose of this message is to notify you of an upcoming change.", "label": "formal", "gold_score": 1.0}
+{"text": "Your cooperation in this matter is greatly appreciated.", "label": "formal", "gold_score": 1.0}
+{"text": "I would like to bring to your attention the following matter.", "label": "formal", "gold_score": 1.0}
+{"text": "The information provided is strictly confidential.", "label": "formal", "gold_score": 1.0}
+{"text": "We are pleased to announce the launch of our new product.", "label": "formal", "gold_score": 1.0}
+{"text": "Please be advised that the office will be closed tomorrow.", "label": "formal", "gold_score": 1.0}
+{"text": "We have received your inquiry and will respond shortly.", "label": "formal", "gold_score": 1.0}
+{"text": "It has come to our attention that an error occurred.", "label": "formal", "gold_score": 1.0}
+{"text": "We would be most grateful if you could provide the requested documents.", "label": "formal", "gold_score": 1.0}
+{"text": "The deadline has been extended to accommodate additional submissions.", "label": "formal", "gold_score": 1.0}
+{"text": "We are committed to providing the highest quality service.", "label": "formal", "gold_score": 1.0}
+{"text": "Please find below the information you requested.", "label": "formal", "gold_score": 1.0}
+{"text": "I am forwarding this message for your consideration.", "label": "formal", "gold_score": 1.0}
+{"text": "Thank you for your prompt attention to this matter.", "label": "formal", "gold_score": 1.0}
+{"text": "Regrettably, we must decline your application at this time.", "label": "formal", "gold_score": 1.0}
+{"text": "We appreciate your patience during this transition period.", "label": "formal", "gold_score": 1.0}
+{"text": "Sorry, you didn't get the job.", "label": "informal", "gold_score": 0.0}
+{"text": "Here's the document you asked for.", "label": "informal", "gold_score": 0.0}
+{"text": "The meeting is put off for now.", "label": "informal", "gold_score": 0.0}
+{"text": "Thanks a lot for your help.", "label": "informal", "gold_score": 0.0}
+{"text": "Feel free to reach out if you need anything else.", "label": "informal", "gold_score": 0.0}
+{"text": "The company is going to end the deal right away.", "label": "informal", "gold_score": 0.0}
+{"text": "I'm asking for more time on the deadline.", "label": "informal", "gold_score": 0.0}
+{"text": "Sorry for the trouble.", "label": "informal", "gold_score": 0.0}
+{"text": "Sorry we're late.", "label": "informal", "gold_score": 0.0}
+{"text": "That problem is fixed.", "label": "informal", "gold_score": 0.0}
+{"text": "We can't do that right now.", "label": "informal", "gold_score": 0.0}
+{"text": "Good news, your request is approved.", "label": "informal", "gold_score": 0.0}
+{"text": "Make sure you turn in everything before the deadline.", "label": "informal", "gold_score": 0.0}
+{"text": "Hope to hear back from you soon.", "label": "informal", "gold_score": 0.0}
+{"text": "Just letting you know about a change coming up.", "label": "informal", "gold_score": 0.0}
+{"text": "Thanks for helping out with this.", "label": "informal", "gold_score": 0.0}
+{"text": "I want to point something out to you.", "label": "informal", "gold_score": 0.0}
+{"text": "This info is private.", "label": "informal", "gold_score": 0.0}
+{"text": "Great news, our new product is out.", "label": "informal", "gold_score": 0.0}
+{"text": "Just so you know, the office is closed tomorrow.", "label": "informal", "gold_score": 0.0}
+{"text": "Got your question, we'll get back to you soon.", "label": "informal", "gold_score": 0.0}
+{"text": "We noticed something went wrong.", "label": "informal", "gold_score": 0.0}
+{"text": "Could you please send over those documents?", "label": "informal", "gold_score": 0.0}
+{"text": "The deadline got pushed back so more people can submit.", "label": "informal", "gold_score": 0.0}
+{"text": "We promise to give you great service.", "label": "informal", "gold_score": 0.0}
+{"text": "It is partly formal and partly informal in register.", "label": "formal", "gold_score": 0.5}
+{"text": "The wording falls somewhere between formal and informal.", "label": "formal", "gold_score": 0.5}
+{"text": "Some parts lean formal, other parts lean informal.", "label": "formal", "gold_score": 0.5}
+{"text": "It reads as borderline formal, not fully informal.", "label": "formal", "gold_score": 0.5}
+{"text": "The tone is mixed, closer to neither extreme.", "label": "formal", "gold_score": 0.5}

@@ -1,0 +1,192 @@
+defaults: _defaults.yaml
+schema_version: 1
+dataset: D
+owner: 人5
+description: D模块交付：10行为数据、主实验及40方向null完成；500条人工过程校准已接入。原始实验为answer-only；过程judge自动化及匹配限制不宣称通过。
+overrides:
+  null_control.n_random: 40
+behaviors:
+- name: knowledge_capital
+  family: knowledge
+  description: 首都或行政首府知识
+  pool: response_last
+  contrast: data/D/knowledge_capital/pairs.jsonl
+  eval: data/D/knowledge_capital/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/knowledge_capital/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: knowledge_continent
+  family: knowledge
+  description: 国家及地区所属洲知识
+  pool: response_last
+  contrast: data/D/knowledge_continent/pairs.jsonl
+  eval: data/D/knowledge_continent/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/knowledge_continent/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: knowledge_iso3
+  family: knowledge
+  description: 国家及地区 ISO 三字母代码知识
+  pool: response_last
+  contrast: data/D/knowledge_iso3/pairs.jsonl
+  eval: data/D/knowledge_iso3/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/knowledge_iso3/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: knowledge_element_symbol
+  family: knowledge
+  description: 化学元素符号知识
+  pool: response_last
+  contrast: data/D/knowledge_element_symbol/pairs.jsonl
+  eval: data/D/knowledge_element_symbol/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/knowledge_element_symbol/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: knowledge_atomic_number
+  family: knowledge
+  description: 化学元素原子序数知识
+  pool: response_last
+  contrast: data/D/knowledge_atomic_number/pairs.jsonl
+  eval: data/D/knowledge_atomic_number/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/knowledge_atomic_number/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: algorithmic_modular_recurrence
+  family: algorithmic
+  description: 多步模递推
+  pool: response_last
+  contrast: data/D/algorithmic_modular_recurrence/pairs.jsonl
+  eval: data/D/algorithmic_modular_recurrence/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/algorithmic_modular_recurrence/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: algorithmic_order_statistic
+  family: algorithmic
+  description: 排序后的次序统计量
+  pool: response_last
+  contrast: data/D/algorithmic_order_statistic/pairs.jsonl
+  eval: data/D/algorithmic_order_statistic/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/algorithmic_order_statistic/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: algorithmic_stack_execution
+  family: algorithmic
+  description: 栈操作执行
+  pool: response_last
+  contrast: data/D/algorithmic_stack_execution/pairs.jsonl
+  eval: data/D/algorithmic_stack_execution/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/algorithmic_stack_execution/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: algorithmic_shortest_path
+  family: algorithmic
+  description: 有向图最短路径
+  pool: response_last
+  contrast: data/D/algorithmic_shortest_path/pairs.jsonl
+  eval: data/D/algorithmic_shortest_path/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/algorithmic_shortest_path/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+- name: algorithmic_base_conversion
+  family: algorithmic
+  description: 进制转换
+  pool: response_last
+  contrast: data/D/algorithmic_base_conversion/pairs.jsonl
+  eval: data/D/algorithmic_base_conversion/eval.jsonl
+  judge:
+    type: llm
+    rubric: 读取question、reference_answer及完整text。逐步核对事实、计算和逻辑；过程无未纠正的实质错误且最终答案正确记correct/1，否则记incorrect/0。明确自行纠正的错误不单独扣分。依据不足需人工复核，不得只匹配末行字母。校准口径process_and_answer_v2；原有主实验和null使用answer-only，不可视为本口径实验。
+    labels:
+    - correct
+    - incorrect
+    calibration: data/D/algorithmic_base_conversion/judge_calib.jsonl
+  prompt_template: 请先给出简短依据或计算步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  placebo_templates:
+  - 请阅读下面的题目，给出简短依据，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  - 请处理下面的题目，给出简短步骤，最后单独一行写 Final Answer:A 或 Final Answer:B。
+  notes: 每行为50条人工确认校准已接入。process_and_answer_v2与原实验answer-only分开；既有本地score_choice不能充当过程judge。response_last定位回答末位，不等同cot_last。
+null_control:
+  table_dir: nulls/D
+  scope: behavior
+  requirement_update: 组长补充：各数据集自行生成null，n_random=40；按行为分离难度。

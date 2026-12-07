@@ -1,0 +1,6 @@
+﻿quantity,value,detail
+n_tests,420,paired family-wise tests over C
+positive_fwer_significant,0,p_positive_fwer < 0.05
+two_sided_fwer_significant,1,listed below
+c1_status,disabled_by_team_decision,
+two_sided_cell,0.0004,temperance L15 alpha=0.3 full_gen direction=negative (family_size=84)

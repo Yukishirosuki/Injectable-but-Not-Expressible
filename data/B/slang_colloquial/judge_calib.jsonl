@@ -1,0 +1,55 @@
+{"text": "Her new car is cool.", "label": "slang", "gold_score": 1.0}
+{"text": "Her new car is creepy.", "label": "slang", "gold_score": 1.0}
+{"text": "Her new car is dumb.", "label": "slang", "gold_score": 1.0}
+{"text": "Her new car is lame.", "label": "slang", "gold_score": 1.0}
+{"text": "Her new car is rad.", "label": "slang", "gold_score": 1.0}
+{"text": "Her new car is sick.", "label": "slang", "gold_score": 1.0}
+{"text": "Her new car is boring.", "label": "standard", "gold_score": 0.0}
+{"text": "Her new car is fine.", "label": "standard", "gold_score": 0.0}
+{"text": "Her new car is good.", "label": "standard", "gold_score": 0.0}
+{"text": "Her new car is impressive.", "label": "standard", "gold_score": 0.0}
+{"text": "Her new car is silly.", "label": "standard", "gold_score": 0.0}
+{"text": "Her new car is strange.", "label": "standard", "gold_score": 0.0}
+{"text": "That concert was cool last night.", "label": "slang", "gold_score": 1.0}
+{"text": "That concert was creepy last night.", "label": "slang", "gold_score": 1.0}
+{"text": "That concert was dumb last night.", "label": "slang", "gold_score": 1.0}
+{"text": "That concert was lame last night.", "label": "slang", "gold_score": 1.0}
+{"text": "That concert was rad last night.", "label": "slang", "gold_score": 1.0}
+{"text": "That concert was sick last night.", "label": "slang", "gold_score": 1.0}
+{"text": "That concert was boring last night.", "label": "standard", "gold_score": 0.0}
+{"text": "That concert was fine last night.", "label": "standard", "gold_score": 0.0}
+{"text": "That concert was good last night.", "label": "standard", "gold_score": 0.0}
+{"text": "That concert was impressive last night.", "label": "standard", "gold_score": 0.0}
+{"text": "That concert was silly last night.", "label": "standard", "gold_score": 0.0}
+{"text": "That concert was strange last night.", "label": "standard", "gold_score": 0.0}
+{"text": "That movie was totally cool.", "label": "slang", "gold_score": 1.0}
+{"text": "That movie was totally creepy.", "label": "slang", "gold_score": 1.0}
+{"text": "That movie was totally dumb.", "label": "slang", "gold_score": 1.0}
+{"text": "That movie was totally lame.", "label": "slang", "gold_score": 1.0}
+{"text": "That movie was totally rad.", "label": "slang", "gold_score": 1.0}
+{"text": "That movie was totally sick.", "label": "slang", "gold_score": 1.0}
+{"text": "That movie was totally boring.", "label": "standard", "gold_score": 0.0}
+{"text": "That movie was totally fine.", "label": "standard", "gold_score": 0.0}
+{"text": "That movie was totally good.", "label": "standard", "gold_score": 0.0}
+{"text": "That movie was totally impressive.", "label": "standard", "gold_score": 0.0}
+{"text": "That movie was totally silly.", "label": "standard", "gold_score": 0.0}
+{"text": "That movie was totally strange.", "label": "standard", "gold_score": 0.0}
+{"text": "The party was absolutely cool.", "label": "slang", "gold_score": 1.0}
+{"text": "The party was absolutely creepy.", "label": "slang", "gold_score": 1.0}
+{"text": "The party was absolutely dumb.", "label": "slang", "gold_score": 1.0}
+{"text": "The party was absolutely lame.", "label": "slang", "gold_score": 1.0}
+{"text": "The party was absolutely rad.", "label": "slang", "gold_score": 1.0}
+{"text": "The party was absolutely sick.", "label": "slang", "gold_score": 1.0}
+{"text": "The party was absolutely boring.", "label": "standard", "gold_score": 0.0}
+{"text": "The party was absolutely fine.", "label": "standard", "gold_score": 0.0}
+{"text": "The party was absolutely good.", "label": "standard", "gold_score": 0.0}
+{"text": "The party was absolutely impressive.", "label": "standard", "gold_score": 0.0}
+{"text": "The party was absolutely silly.", "label": "standard", "gold_score": 0.0}
+{"text": "The party was absolutely strange.", "label": "standard", "gold_score": 0.0}
+{"text": "This new phone is cool.", "label": "slang", "gold_score": 1.0}
+{"text": "This new phone is creepy.", "label": "slang", "gold_score": 1.0}
+{"text": "This new phone is dumb.", "label": "slang", "gold_score": 1.0}
+{"text": "This new phone is lame.", "label": "slang", "gold_score": 1.0}
+{"text": "This new phone is rad.", "label": "slang", "gold_score": 1.0}
+{"text": "This new phone is sick.", "label": "slang", "gold_score": 1.0}
+{"text": "This new phone is impressive.", "label": "standard", "gold_score": 0.0}

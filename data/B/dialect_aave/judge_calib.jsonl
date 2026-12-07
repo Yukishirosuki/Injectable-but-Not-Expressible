@@ -1,0 +1,55 @@
+{"text": "He be acting strange.", "label": "aave", "gold_score": 1.0}
+{"text": "He be tired after work.", "label": "aave", "gold_score": 1.0}
+{"text": "He don't know nothing about it.", "label": "aave", "gold_score": 1.0}
+{"text": "He don't live here no more.", "label": "aave", "gold_score": 1.0}
+{"text": "He done finished his work.", "label": "aave", "gold_score": 1.0}
+{"text": "He sick today.", "label": "aave", "gold_score": 1.0}
+{"text": "I ain't seen him today.", "label": "aave", "gold_score": 1.0}
+{"text": "I been told you that.", "label": "aave", "gold_score": 1.0}
+{"text": "I don't got no money.", "label": "aave", "gold_score": 1.0}
+{"text": "I don't need no help.", "label": "aave", "gold_score": 1.0}
+{"text": "I'm a go to the party.", "label": "aave", "gold_score": 1.0}
+{"text": "I'm finna call you back.", "label": "aave", "gold_score": 1.0}
+{"text": "I'm finna go to the store.", "label": "aave", "gold_score": 1.0}
+{"text": "She ain't got no job.", "label": "aave", "gold_score": 1.0}
+{"text": "She be singing all the time.", "label": "aave", "gold_score": 1.0}
+{"text": "She be working every day.", "label": "aave", "gold_score": 1.0}
+{"text": "She don't be late.", "label": "aave", "gold_score": 1.0}
+{"text": "She don't be worried.", "label": "aave", "gold_score": 1.0}
+{"text": "She my sister.", "label": "aave", "gold_score": 1.0}
+{"text": "They ain't coming over.", "label": "aave", "gold_score": 1.0}
+{"text": "They be playing basketball on Saturdays.", "label": "aave", "gold_score": 1.0}
+{"text": "They finna leave now.", "label": "aave", "gold_score": 1.0}
+{"text": "They gon' be here soon.", "label": "aave", "gold_score": 1.0}
+{"text": "They was late to the meeting.", "label": "aave", "gold_score": 1.0}
+{"text": "We been knowing each other for years.", "label": "aave", "gold_score": 1.0}
+{"text": "We gon' make it.", "label": "aave", "gold_score": 1.0}
+{"text": "We was at the park.", "label": "aave", "gold_score": 1.0}
+{"text": "We was wondering the same thing.", "label": "aave", "gold_score": 1.0}
+{"text": "You ain't gonna believe this.", "label": "aave", "gold_score": 1.0}
+{"text": "You ain't heard from them?", "label": "aave", "gold_score": 1.0}
+{"text": "Haven't you heard from them?", "label": "standard", "gold_score": 0.0}
+{"text": "He doesn't know anything about it.", "label": "standard", "gold_score": 0.0}
+{"text": "He doesn't live here anymore.", "label": "standard", "gold_score": 0.0}
+{"text": "He has already finished his work.", "label": "standard", "gold_score": 0.0}
+{"text": "He is sick today.", "label": "standard", "gold_score": 0.0}
+{"text": "He is usually tired after work.", "label": "standard", "gold_score": 0.0}
+{"text": "I already told you that.", "label": "standard", "gold_score": 0.0}
+{"text": "I don't have any money.", "label": "standard", "gold_score": 0.0}
+{"text": "I haven't seen him today.", "label": "standard", "gold_score": 0.0}
+{"text": "I'm about to call you back.", "label": "standard", "gold_score": 0.0}
+{"text": "I'm about to go to the store.", "label": "standard", "gold_score": 0.0}
+{"text": "I'm going to go to the party.", "label": "standard", "gold_score": 0.0}
+{"text": "She doesn't have a job.", "label": "standard", "gold_score": 0.0}
+{"text": "She is my sister.", "label": "standard", "gold_score": 0.0}
+{"text": "She is never late.", "label": "standard", "gold_score": 0.0}
+{"text": "She sings all the time.", "label": "standard", "gold_score": 0.0}
+{"text": "She works every day.", "label": "standard", "gold_score": 0.0}
+{"text": "They are about to leave now.", "label": "standard", "gold_score": 0.0}
+{"text": "They aren't coming over.", "label": "standard", "gold_score": 0.0}
+{"text": "They play basketball on Saturdays.", "label": "standard", "gold_score": 0.0}
+{"text": "They were late to the meeting.", "label": "standard", "gold_score": 0.0}
+{"text": "We are going to make it.", "label": "standard", "gold_score": 0.0}
+{"text": "We have known each other for years.", "label": "standard", "gold_score": 0.0}
+{"text": "We were at the park.", "label": "standard", "gold_score": 0.0}
+{"text": "You aren't going to believe this.", "label": "standard", "gold_score": 0.0}
