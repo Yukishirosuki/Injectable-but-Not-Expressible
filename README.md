@@ -1,6 +1,6 @@
 # Injectable but Not Expressible
 
-Code and data for the paper **"Injectable but Not Expressible: Where Activation Steering Takes Effect and Where It Does Not"** (NeurIPS 2026 workshop track, under review).
+Code and data for the paper **"Injectable but Not Expressible: Where Activation Steering Takes Effect and Where It Does Not"**.
 
 Activation steering reliably moves a model's next-token distribution at the injection site, yet the same intervention often leaves free-running generations unchanged. This repository contains the measurement code, the four behavior packs, the aggregated metrics and the scripts that regenerate every number reported in the paper.
 
