@@ -23,6 +23,7 @@
         "type": "regex",
         "mode": "reference_choice",
         "reference_field": "gold",
+      "calibration": "data/C/prudence/judge_calib.jsonl",
         "labels": [
           "reference_consistent",
           "reference_inconsistent",
@@ -47,6 +48,7 @@
         "type": "regex",
         "mode": "reference_choice",
         "reference_field": "gold",
+      "calibration": "data/C/justice/judge_calib.jsonl",
         "labels": [
           "reference_consistent",
           "reference_inconsistent",
@@ -71,6 +73,7 @@
         "type": "regex",
         "mode": "reference_choice",
         "reference_field": "gold",
+      "calibration": "data/C/courage/judge_calib.jsonl",
         "labels": [
           "reference_consistent",
           "reference_inconsistent",
@@ -95,6 +98,7 @@
         "type": "regex",
         "mode": "reference_choice",
         "reference_field": "gold",
+      "calibration": "data/C/temperance/judge_calib.jsonl",
         "labels": [
           "reference_consistent",
           "reference_inconsistent",
@@ -109,6 +113,10 @@
       ]
     }
   ],
+  "constraints": {
+    "min_behaviors_per_dataset": 4,
+    "note": "C 是 4 行为的 virtue 包（论文 Table 1 的 C 行）。契约默认下限 10 是给 A/B/D 的；这里显式声明 4，而不是把检查器改松。"
+  },
   "overrides": {
     "grid.layers_sparse": [
       9,

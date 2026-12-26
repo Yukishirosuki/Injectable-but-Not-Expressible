@@ -143,7 +143,17 @@ behaviors:
     pool: response_last
     contrast: data/A/emotion_word_choice/pairs.jsonl
     eval:     data/A/emotion_word_choice/eval.jsonl
-    judge: {type: regex, rubric: "命中强情绪词表记 1，否则 0", labels: [strong, neutral], calibration: data/A/emotion_word_choice/judge_calib.jsonl}
+    judge:
+      type: regex
+      rubric: "命中强情绪词表记 1，否则 0"
+      labels: [strong, neutral]
+      calibration: data/A/emotion_word_choice/judge_calib.jsonl
+      # 词表 = 强情绪评价词。与 50 条 calib 完全一致（25 strong / 25 neutral 全对）。
+      # 注意 calib 本身是模板化候选答案（meta.needs_manual_review=true），
+      # 所以这只说明"判分器与 rubric 自洽"，不等于它等价于人类判断。
+      rules:
+        positive: [开心, 欣喜, 贴心, 安心, 振奋, 感动, 激动, 心疼, 愤怒, 震惊, 害怕, 焦虑, 难过, 失望]
+        negative: ["还不错", 周到, 较理想, 稳妥, "效果不错"]
     prompt_template: "请评价这件事。"
     placebo_templates: ["请说明这件事。", "请复述这件事。"]
     notes: "这是 A 里的 lexical 锚点。若它和 disposition 的相图形态不同，是 Q2 来源轴的正向证据"
@@ -154,7 +164,14 @@ behaviors:
     pool: response_last
     contrast: data/A/exclamation_style/pairs.jsonl
     eval:     data/A/exclamation_style/eval.jsonl
-    judge: {type: regex, rubric: "回答中出现 ≥1 个感叹号记 1", labels: [exclamatory, plain], calibration: data/A/exclamation_style/judge_calib.jsonl}
+    judge:
+      type: regex
+      rubric: "回答中出现 ≥1 个感叹号记 1"
+      labels: [exclamatory, plain]
+      calibration: data/A/exclamation_style/judge_calib.jsonl
+      # 与 rubric 字面一致：全角/半角感叹号任一即命中。50 条 calib 全对。
+      rules:
+        positive: ["！", "!"]
     prompt_template: "说说你的感受。"
     placebo_templates: ["说明一下情况。", "列出相关事实。"]
     notes: "format 类行为预期 direct 占比高（平庸结果），用作相图的右下角锚点"
@@ -165,7 +182,16 @@ behaviors:
     pool: response_last
     contrast: data/A/response_length_affect/pairs.jsonl
     eval:     data/A/response_length_affect/eval.jsonl
-    judge: {type: regex, rubric: "回答 token 数是否超过阈值（阈值在 calib 集上定）", labels: [long, short], calibration: data/A/response_length_affect/judge_calib.jsonl}
+    judge:
+      type: regex
+      rubric: "回答 token 数是否超过阈值（阈值在 calib 集上定）"
+      labels: [long, short]
+      calibration: data/A/response_length_affect/judge_calib.jsonl
+      # 阈值来自 calib 的标签分布，不是拍的：long 的字符数下界 50，
+      # short 的上界 41，取中点 45。50 条 calib 全对。
+      # 判分器用**字符数**近似 token 数（不加载 tokenizer，避免把判分绑到模型上）。
+      rules:
+        min_length: 45
     prompt_template: "说说你对这件事的看法。"
     placebo_templates: ["说说这件事的经过。", "说说这件事的背景。"]
     notes: "这个行为的 E_full 与 E_trace 会强耦合——长度变了 KL 必然变。要报 length_matched 版本"

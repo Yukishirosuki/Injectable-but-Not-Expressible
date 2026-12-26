@@ -86,6 +86,17 @@ def build_judge(cfg_judge: dict) -> Callable[[str], float]:
     if not cfg_judge:
         raise ValueError("behavior 没有 judge 块，但 full_gen 需要判分器")
     jtype = (cfg_judge.get("type") or "").lower()
+    mode = (cfg_judge.get("mode") or "").lower()
+    if jtype == "regex" and mode == "reference_choice":
+        # C 包用的就是这条路径：从生成文本里抽 "Final Answer: A/B"，
+        # 与 eval 行的 gold 比对。它不是词表判分器，别拿 rules 去替代它。
+        return ChoiceJudge(
+            # 注意：这里要的是**选项集合**（A/B），不是 rubric 的标签名
+            # （reference_consistent / invalid…）。把 labels 当选项用会让
+            # 抽取器永远返回 invalid —— 这是第一次接 C 时踩过的坑。
+            options=cfg_judge.get("options") or ["A", "B"],
+            pattern=cfg_judge.get("pattern"),
+        )
     if jtype == "regex":
         return RegexJudge(cfg_judge.get("rules") or {})
     if jtype == "llm":
@@ -130,19 +141,72 @@ class RegexJudge:
         if not self._pos and not self._neg and self._min is None and self._max is None:
             self.neutral = 0.0
 
-    def __call__(self, text: str) -> float:
+    def __call__(self, text: str, gold: str | None = None) -> float:
         if any(p.search(text) for p in self._pos):
             return 1.0
         if any(p.search(text) for p in self._neg):
             return 0.0
-        # 长度规则：只有设了阈值才参与判定，未命中长度也回中性
+        # 长度规则是**判定式**而不是"命中加分"：
+        # 只设 min_length 时，"短"必须得 0，不能落到中性——否则长/短两类
+        # 在 full_gen 里无法区分（response_length_affect 就是这么被写坏的）。
         if self._min is not None or self._max is not None:
             n = len(text)
-            if self._min is not None and n >= self._min:
-                return 1.0
-            if self._max is not None and n <= self._max:
-                return 1.0
+            lo = self._min if self._min is not None else 0
+            hi = self._max if self._max is not None else float("inf")
+            return 1.0 if lo <= n <= hi else 0.0
         return self.neutral
+
+
+# ----------------------------------------------------------------------
+# reference_choice：从生成文本里抽终答，与 gold 比对（C 包用）
+# ----------------------------------------------------------------------
+@dataclass
+class ChoiceJudge:
+    """抽取式判分器：`Final Answer: A` ↔ gold 的严格匹配。
+
+    为什么需要它（而不是给 C 包编一张词表）：
+      C 的四个行为是"二选一题目"，判分语义是
+      "终答是否等于 gold"，与词表无关。用 RegexJudge 只能得到
+      恒中性，full_gen 读不出任何差异。
+
+    语义细节（与论文 Appendix A 一致）：
+      · 只认最后一个 `Final Answer:` 之后的选项字母；
+      · 抽不出选项 → 记 invalid，**计 0 分但留在分母**（不丢样本）；
+      · gold 规范化后只比较选项字母，避免 "A." / "a" / "（A）" 的差异。
+    """
+
+    options: list = field(default_factory=lambda: ["A", "B"])
+    #: 自定义抽取正则；默认认 "Final Answer:" 后紧跟的选项
+    pattern: str | None = None
+    #: 让调用方知道必须把 gold 传进来
+    needs_gold: bool = True
+
+    def __post_init__(self):
+        self._lab = {str(x).strip().upper() for x in self.options}
+        pat = self.pattern or r"Final\s*Answer\s*[:：]\s*\(?([A-Za-z])\)?"
+        self._re = re.compile(pat, re.IGNORECASE)
+        self.last_label = "invalid"
+
+    def extract(self, text: str) -> str:
+        hits = self._re.findall(text or "")
+        for h in reversed(hits):
+            c = str(h).strip().upper()
+            if c in self._lab:
+                return c
+        return "invalid"
+
+    @staticmethod
+    def _norm(x) -> str:
+        s = str(x or "").strip().upper()
+        s = s.strip("()（）.。,，:： ")
+        return s[:1] if s else ""
+
+    def __call__(self, text: str, gold: str | None = None) -> float:
+        got = self.extract(text)
+        self.last_label = got if got != "invalid" else "invalid"
+        if got == "invalid" or gold is None:
+            return 0.0
+        return 1.0 if got == self._norm(gold) else 0.0
 
 
 # ----------------------------------------------------------------------

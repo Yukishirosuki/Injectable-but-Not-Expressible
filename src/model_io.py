@@ -42,24 +42,37 @@ REQUIRED_STEMS: tuple[str, ...] = (
 # ----------------------------------------------------------------------
 # 加载
 # ----------------------------------------------------------------------
-def load_model(name: str, device: str | None = None, dtype: torch.dtype | None = None):
+def load_model(
+    name: str,
+    device: str | None = None,
+    dtype: torch.dtype | None = None,
+    revision: str | None = None,
+):
     """加载一个 HookedTransformer 风格的模型，兼容 TransformerLens 3.x / 4.x。
 
     4.x 路径会启用 compatibility mode，以便继续使用
     `blocks.{i}.hook_resid_post` 这类经典 hook 名和 cfg.n_layers。
+
+    `revision` 必须由 config 的 `model_revision` 传下来：论文报告的权重是
+    一个固定 commit，不给 revision 就等于"加载 latest"，数字不可复现。
     """
     device = device or ("cuda" if torch.cuda.is_available() else "cpu")
     dtype = dtype or torch.float32
 
+    # revision 只在给了的时候才传：旧版 TL 的签名里没有这个关键字。
+    kw = {"device": device, "dtype": dtype}
+    if revision:
+        kw["revision"] = revision
+
     try:  # TransformerLens 3.x
         from transformer_lens import HookedTransformer
 
-        model = HookedTransformer.from_pretrained(name, device=device, dtype=dtype)
+        model = HookedTransformer.from_pretrained(name, **kw)
         model.tl_version = "3.x"
     except ImportError:  # TransformerLens 4.x
         from transformer_lens import TransformerBridge
 
-        model = TransformerBridge.boot_transformers(name, device=device, dtype=dtype)
+        model = TransformerBridge.boot_transformers(name, **kw)
         if hasattr(model, "enable_compatibility_mode"):
             model.enable_compatibility_mode()
         model.tl_version = "4.x"

@@ -44,7 +44,7 @@ ruler:
     batch_size: 16
 
 null_control:                     # 不能写成 `null:`——YAML 1.1 会把它解析成 None 键
-  n_random: 20                    # [F-10] 每层每 alpha 至少 20 个随机方向
+  n_random: 40                    # [F-10] 每层每 alpha 的随机方向数。交付表的 null 是 40 条/格，config 曾写 20（与产物不符）
   match:
     norm: true                    # [F-12] 五项匹配
     layer_scale: true

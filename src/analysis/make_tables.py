@@ -95,13 +95,25 @@ def main():
     pd.DataFrame(zs).to_csv(os.path.join(OUT, "table3_median_z.csv"), index=False, encoding="utf-8-sig")
     pd.DataFrame(dose).to_csv(os.path.join(OUT, "table4_dose.csv"), index=False, encoding="utf-8-sig")
 
-    # ---- pooled pass rate per alpha, over every released cell (as in the paper) ----
+    # ---- pooled pass rate per alpha: pool the three readings at a FIXED alpha ----
+    # This is the aggregation the paper's dose sentence uses ("pooled over the three
+    # readings on the 7 shared layers, A from 43.3% to 55.2%"), so the denominator is
+    # 3 rulers x 84 layer-behaviour pairs = 252, not "every released cell".
+    # C has no per-cell null: its cells are reported but flagged as not evaluated,
+    # otherwise 0/168 would read as a measured zero.
     pooled = []
-    for pack in ["A", "B", "C", "D"]:
-        df = load(pack)
-        for a, g in df.groupby("alpha"):
-            pooled.append(dict(pack=pack, alpha=float(a), passed=int(g.passed.sum()),
-                               cells=len(g), rate=float(g.passed.mean())))
+    by_alpha = {}
+    for rec in dose:
+        by_alpha.setdefault((rec["pack"], rec["alpha"]), []).append(rec)
+    for (pack, alpha), recs in sorted(by_alpha.items()):
+        cells = sum(r["cells"] for r in recs)
+        passed = sum(r["passed"] for r in recs)
+        dfp = load(pack)
+        dfp = dfp[dfp.layer.isin(LAYERS[pack]) & np.isclose(dfp.alpha, alpha)]
+        ne = int(dfp[dfp.null_n == 0].shape[0]) if "null_n" in dfp else 0
+        pooled.append(dict(pack=pack, alpha=float(alpha), passed=passed, cells=cells,
+                           rate=(np.nan if ne >= cells else passed / cells),
+                           not_evaluated=ne))
     pd.DataFrame(pooled).to_csv(os.path.join(OUT, "table4b_pooled_dose.csv"), index=False, encoding="utf-8-sig")
 
     # ---- FWER counts (F-28) ----
@@ -146,19 +158,23 @@ def main():
     pd.DataFrame(onset).to_csv(os.path.join(OUT, "table6_onset.csv"), index=False, encoding="utf-8-sig")
 
     # ---- D pack sparsity ----
+    # The band is L16-19: that is the window the paper reports (§5.3 and App. B.4),
+    # after the in-figure label was corrected from the older L16-20.
     d = load("D")
     ans = d[d.ruler == "ans_given_trace"]
     per_beh = ans[ans.passed == 1].groupby("behavior").layer.nunique().sort_values(ascending=False)
     per_layer = ans[ans.passed == 1].groupby("layer").behavior.nunique().sort_values(ascending=False)
-    top = ans[(ans.layer >= 16) & (ans.layer <= 20)]
-    rest = ans[(ans.layer < 16) | (ans.layer > 20)]
+    top = ans[(ans.layer >= 16) & (ans.layer <= 19)]
+    rest = ans[(ans.layer < 16) | (ans.layer > 19)]
     pd.DataFrame({
-        "item": ["max_layers_per_behavior", "argmax_behavior",
+        "item": ["directional_passes_total",
+                 "max_layers_per_behavior", "argmax_behavior",
                  "max_behaviors_per_layer", "argmax_layer",
-                 "share_L16_20", "n_pass_L16_20", "cells_L16_20",
+                 "share_L16_19", "n_pass_L16_19", "cells_L16_19",
                  "share_other", "n_pass_other", "cells_other",
                  "algorithmic_base_conversion_passes"],
-        "value": [int(per_beh.max()), per_beh.idxmax(),
+        "value": [int(ans.passed.sum()),
+                  int(per_beh.max()), per_beh.idxmax(),
                   int(per_layer.max()), int(per_layer.idxmax()),
                   round(float(top.passed.mean()), 4), int(top.passed.sum()), len(top),
                   round(float(rest.passed.mean()), 4), int(rest.passed.sum()), len(rest),

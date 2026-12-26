@@ -36,9 +36,9 @@ The B `kl` / `ans` rows in `table5_fwer.csv` are marked "column present but all 
 
 | claim | artifact |
 |---|---|
-| Pooled pass rate rises with α but plateaus: A .472 → .552, B .712 → .746, D .112 → .133 | `table4b_pooled_dose.csv` |
-| Per-ruler dose response (A `fg` 7.1% → 27.4%, B `fg` 21.4% → 29.8%, A `ans` 60.7% → 64.3%) | `table4_dose.csv`; figure in `figures/Fig3_dose.png` (Appendix Fig. A.1) |
-| Pack D sparsity: 35 of 60 `ans` passes fall in layers 16–20 (23.3% of 150 cells) versus 3.6% of the other 690; max 8 layers per behavior (`algorithmic_order_statistic`); at most 6 behaviors per layer (L16); `algorithmic_base_conversion` 0/28 | `table7_d_sparsity.csv` |
+| Pooled pass rate rises with α but plateaus: A .433 → .552, B .627 → .651, D .148 → .176 | `table4b_pooled_dose.csv` (three readings pooled at fixed α, 252 / 210 / 84 cells; C rows carry `not_evaluated`) |
+| Per-ruler dose response (A `fg` 7.1% → 27.4%, B `fg` 21.4% → 29.8%, A `ans` 60.7% → 64.3%) | `table4_dose.csv`; figure in `figures/Fig3_dose.png` (paper Figure 5) |
+| Pack D sparsity: 29 of 60 `ans` passes fall in layers 16–19 (24.2% of 120 cells) versus 4.3% of the other 720; max 8 layers per behaviour (`algorithmic_order_statistic`); at most 6 behaviours per layer (L16); `algorithmic_base_conversion` 0/28 | `table7_d_sparsity.csv` |
 | Depth profile with onset markers and the L16–19 band | `figures/Fig1_main.png` |
 | D phase diagram and per-layer stability | `results/geometry/D_phase_diagram.csv`, `D_layer_stability.csv` |
 
@@ -59,9 +59,18 @@ The B `kl` / `ans` rows in `table5_fwer.csv` are marked "column present but all 
 |---|---|
 | F-11 = `total > null_mean + 2·null_std` and one-sided permutation `p < 0.05` | `src/engine/rulers.py`, `src/engine/null_table.py` |
 | 40 random directions per cell, never fewer than 20 (F-10) | `src/engine/null_table.py`, enforced in `src/harness/null_build.py` |
-| F-28 = family-wise max-statistic permutation within each behavior × ruler × α family | `src/engine/null_table.py`, counted into `table5_fwer.csv` |
+| F-28 = family-wise max-statistic permutation within each family | `src/engine/null_table.py`. The family is **not** the same object in all four packs: A layer × ruler, D `D/L{layer}/a{alpha}` with sizes 10 and 30, B `full_gen` only, C none. `table5_fwer.csv` reports each pack under its own definition with a `note`; see the discrepancy table in `docs/DATA_CARD.md`. |
 | Comparison layers per pack (A 5…23, B/D 6…24, C 9…27) | `src/analysis/make_tables.py`, `LAYERS` |
 | C's 504 cells all have `null_n = 0` and are reported `n.e.` | `C_metrics.parquet`, `table1_three_rulers.csv` (`not_evaluated`) |
+
+## Where the released numbers had to be corrected
+
+Three sentences were wrong in an earlier draft and now match the artifacts: the pooled dose range
+(`table4b`, previously pooled over every released cell so that the denominators differed), the
+pack D band (L16–20 in an earlier draft, L16–19 everywhere now, matching the figure), and the total
+hook cost (`60,445,924` double-counts pack D's shared forward pass; deduplicated it is
+`52,517,392`, about 128.5 h). The full list of metric-vs-code discrepancies is in
+`docs/DATA_CARD.md`.
 
 ## Claims the repository does *not* support
 

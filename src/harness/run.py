@@ -34,6 +34,8 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Iterable, Sequence
 
+import sys
+
 import numpy as np
 import pandas as pd
 
@@ -457,6 +459,7 @@ def run_experiment(
     root: Path,
     backend_kind: str = "tl",
     out: Path | None = None,
+    resume: bool = True,
 ) -> pd.DataFrame:
     """正式跑（G-C 前）：在**真实数据**上展开格点并执行三把尺子。
 
@@ -468,6 +471,15 @@ def run_experiment(
     full_gen 的 prompt_tokens 取 behavior.prompt_template（固定生成起点），
     judge 用 build_judge 按 judge.type 构造：regex 默认可跑，llm/classifier
     抛 NotImplementedError → 该格点写 error 行，不崩整条管线。
+
+    **断点续跑**：`out` 是文件，每个 behavior 跑完就把它的行写进
+    `out.parent/<stem>_parts/<behavior>.parquet`；重跑时已有的 behavior 直接
+    跳过。130 小时的网格不该因为第 11 个行为崩了就从头再来。
+
+    **注意这不是论文的全量 runner**：这里每个 behavior 只在本 config 的
+    稀疏层上跑，`ans_given_trace` / `trace_kl` 用 eval 集逐条求均值。
+    论文的四包密网格（38 行为 × 28 层 × 3 强度）由作者侧的调度脚本完成，
+    本仓库交付的是框架 + 已产出的 parquet。见 docs/REPRODUCE.md。
     """
     from ..engine.backends import make_backend
     from ..engine.vectors import PairItem, activations, caa_vector
@@ -475,7 +487,10 @@ def run_experiment(
     from ..engine import rulers
     from ..engine.decompose import make_cell
 
-    backend = make_backend(backend_kind, model=cfg.get("model"))
+    backend = make_backend(
+        backend_kind, model=cfg.get("model"),
+        dtype=cfg.get("dtype"), revision=cfg.get("model_revision"),
+    )
     grid = cfg["grid"]
     seed = cfg.get("split", {}).get("seed", 3407)
     pos = cfg["injection"]["positions"][0] if cfg.get("injection") else "all"
@@ -485,6 +500,15 @@ def run_experiment(
     # 非 smoke 的 _build_specs 只取 rulers_dense，full_gen 从不进格点）。
     grid_rulers = list(dict.fromkeys(
         list(grid.get("rulers_dense", [])) + list(grid.get("rulers_sparse", []))))
+
+    # preflight：后端没有 conditions() 就别开跑（C-P0-02）
+    needs_cond = any(r in ("ans_given_trace", "trace_kl") for r in grid_rulers)
+    if needs_cond and hasattr(backend, "supports") and not backend.supports("conditions"):
+        raise SystemExit(
+            f"后端 {backend_kind} 没有 conditions()（TO / np_to 覆盖注入），"
+            f"跑不了 {grid_rulers}。请用 --backend tl，或只跑 full_gen。"
+        )
+
     n_avail = int(getattr(backend, "n_layers", 0))
     # 用实际可用层数裁剪（mock 层少；TL 全层可用）
     beh_layers = [L for L in grid["layers_sparse"] if L < n_avail] \
@@ -493,9 +517,29 @@ def run_experiment(
     print(f"  层网格(裁剪后)={beh_layers}  alphas={grid['alphas']}  "
           f"rulers={grid_rulers}")
 
+    parts_dir = None
+    if out is not None:
+        parts_dir = out.parent / f"{out.stem}_parts"
+        parts_dir.mkdir(parents=True, exist_ok=True)
+
     out_rows: list[dict] = []
+    done: set[str] = set()
+    if parts_dir is not None and resume:
+        for p in sorted(parts_dir.glob("*.parquet")):
+            try:
+                d = pd.read_parquet(p)
+            except Exception:
+                continue
+            out_rows.extend(d.to_dict("records"))
+            done.add(str(d["behavior"].iloc[0]))
+        if done:
+            print(f"  续跑：{len(done)} 个 behavior 已有产物，跳过 "
+                  f"{sorted(done)}")
     for b in cfg["behaviors"]:
+        if b["name"] in done:
+            continue
         bc = _behavior_cfg(cfg, b["name"])
+        n_before = len(out_rows)
         pairs_path = root / bc["contrast"]
         eval_path = root / bc["eval"]
         if not pairs_path.exists() or not eval_path.exists():
@@ -546,6 +590,15 @@ def run_experiment(
                     print(f"  {flag} {b['name']} L{L:02d} a={a:<5} "
                           f"ruler={ruler:<16} total={row.get('total')}")
 
+        # 一个 behavior 跑完就落盘：130 小时的网格不该因为中途崩了从头再来
+        if parts_dir is not None and len(out_rows) > n_before:
+            try:
+                schema.coerce(pd.DataFrame(out_rows[n_before:])).to_parquet(
+                    parts_dir / f"{b['name']}.parquet",
+                    compression="zstd", index=False)
+            except Exception as e:
+                print(f"    ⚠ {b['name']} 分片落盘失败（不影响内存结果）: {e}")
+
     df = schema.coerce(pd.DataFrame(out_rows))
     schema.validate_table(df)
     if out is not None:
@@ -587,27 +640,35 @@ def _execute_ruler(backend, bc: dict, items, evals, v, layer, alpha, rms_v, seed
     v_eff = _t.from_numpy(unit * (alpha * rms_v))
 
     if ruler in ("ans_given_trace", "trace_kl"):
-        # 用 eval 的第一个答案做 prompt_tokens + correct/incorrect ids
-        ev = evals[0]
-        prompt_tokens = backend.tokens(ev["question"])
-        correct_ids = backend.tokens(ev["correct"])
-        incorrect_ids = backend.tokens(ev["incorrect"])
-        if correct_ids.shape[1] != incorrect_ids.shape[1]:
-            raise ValueError(
-                "eval 的 correct/incorrect token 数不等长（contract §11 要求等长）")
-        if ruler == "ans_given_trace":
-            m = rulers.ans_given_trace(backend, prompt_tokens, correct_ids,
-                                       incorrect_ids, layer, v_eff)
-        else:
-            m = rulers.trace_kl(backend, prompt_tokens, correct_ids,
-                                layer, v_eff)
+        # 逐条 eval 求均值：只取 evals[0] 会把"一条题目的结果"当成整格结果，
+        # 而 n 又写成了 pairs 的数量——这正是审计里最容易被当成伪造的一处。
+        vals: list[dict] = []
+        n_hook = 0
+        for ev in evals:
+            prompt_tokens = backend.tokens(ev["question"])
+            correct_ids = backend.tokens(ev["correct"])
+            incorrect_ids = backend.tokens(ev["incorrect"])
+            if correct_ids.shape[1] != incorrect_ids.shape[1]:
+                raise ValueError(
+                    "eval 的 correct/incorrect token 数不等长"
+                    "（contract §11 要求等长）")
+            if ruler == "ans_given_trace":
+                m = rulers.ans_given_trace(backend, prompt_tokens, correct_ids,
+                                           incorrect_ids, layer, v_eff)
+            else:
+                m = rulers.trace_kl(backend, prompt_tokens, correct_ids,
+                                    layer, v_eff)
+            vals.append(m)
+            n_hook += int(getattr(backend, "last_hook_calls", 0))
+        keys = vals[0].keys()
+        mean = {k: float(np.mean([v[k] for v in vals])) for k in keys}
         cell = make_cell(
-            e_base=m["baseline"], e_full=m["steer"],
-            e_to=m["resid"], e_np_to=m["np_to"],
-            n=len(items),
+            e_base=mean["baseline"], e_full=mean["steer"],
+            e_to=mean["resid"], e_np_to=mean["np_to"],
+            n=len(evals),
             text_change_rate=0.0, trajectory_change_rate=0.0,
             parse_failure_rate=0.0, missing_marker_rate=0.0,
-            n_hook_calls=getattr(backend, "last_hook_calls", 0),
+            n_hook_calls=n_hook,
             accuracy=float("nan"), rms_r_layer=rms_v, runtime_sec=0.0,
         )
         return cell
@@ -616,17 +677,18 @@ def _execute_ruler(backend, bc: dict, items, evals, v, layer, alpha, rms_v, seed
         from ..engine.judge import build_judge
 
         judge = build_judge(bc.get("judge") or {})
-        # 生成起点：behavior 的 prompt_template（固定），judge 对生成文本打分
+        # 生成起点：behavior 的 prompt_template（固定），judge 对生成文本打分；
+        # reference_choice 类判分器需要 gold，从 eval 行取。
         prompt_tokens = backend.tokens(bc.get("prompt_template") or "")
         m = rulers.full_gen(backend, prompt_tokens, layer, v_eff, judge=judge,
-                            max_new_tokens=128, temperature=0.0)
+                            max_new_tokens=128, temperature=0.0,
+                            gold=(evals[0].get("gold") if evals else None))
         # full_gen 的 accuracy = judge 在首条生成文本上的分数（占位语义：
         # 数据方细化 judge 后这里会变成在 eval 集上的判定一致率）
-        n_ev = max(len(evals), 1)
         cell = make_cell(
             e_base=m["baseline"], e_full=m["steer"],
             e_to=m["resid"], e_np_to=m["np_to"],
-            n=len(items),
+            n=len(evals),
             text_change_rate=0.0, trajectory_change_rate=0.0,
             parse_failure_rate=0.0, missing_marker_rate=0.0,
             n_hook_calls=getattr(backend, "last_hook_calls", 0),
@@ -869,6 +931,11 @@ def main(argv: Iterable[str] | None = None) -> int:
     ap.add_argument("--probe-layers", action="store_true",
                     help="F-09b：扫 layers_probe 全集，写 runs/<ds>/best_layer.json")
     ap.add_argument("--out", default=None)
+    ap.add_argument("--activations", default=None,
+                    help="F-09b 用：已抽好的激活 npz（vectors.save_activations 的产物）。"
+                         "给了它 --probe-layers 就不需要加载模型。")
+    ap.add_argument("--no-resume", action="store_true",
+                    help="正式跑时不复用 <out>_parts/ 下的分片")
     args = ap.parse_args(argv)
 
     if args.self_test:
@@ -881,17 +948,31 @@ def main(argv: Iterable[str] | None = None) -> int:
     cfg = load_config(args.config, root)
 
     if args.probe_layers:
-        raise SystemExit(
-            "探层需要模型：先抽对比对的激活（vectors.activations），再调用\n"
-            "  harness.run.probe_layers(cfg, acts, root=root)\n"
-            "本 CLI 只负责 config 与格点，模型加载在服务器脚本里做。"
-        )
+        # F-09b：有激活就直接扫，不需要模型；没有就明确告诉用户怎么产出
+        if not args.activations:
+            print(
+                "探层需要一个数据集的激活张量。两条路：\n"
+                "  ① 先跑 --smoke，得到 runs/<ds>__fixture/smoke.parquet 之外的激活缓存；\n"
+                "  ② 直接给已抽好的 npz：\n"
+                "     python -m src.harness.run --config configs/A.yaml \\\n"
+                "         --probe-layers --activations runs/A/acts_L24.npz\n"
+                "（激活由 vectors.save_activations 写出；没有 GPU 时用 mock 后端也能产出，\n"
+                "  只是它反映的是 mock 模型的稳定性，不是论文的数。）",
+                file=sys.stderr,
+            )
+            return 2
+        from ..engine import vectors as _v
+
+        arr = _v.load_activations(Path(args.activations))["acts"]
+        out = probe_layers(cfg, arr, root=root)
+        print(f"best layer = {out['best']}")
+        return 0
 
     if args.smoke:
         # G-B 路径：不列格点，直接在 fixture 上跑一小批
         fixture_path = Path(args.fixture) if args.fixture else None
-        out = Path(args.out) if args.out else Path(
-            f"runs/{cfg['dataset']}__fixture/smoke.parquet")
+        out = _as_parquet_path(
+            args.out, f"runs/{cfg['dataset']}__fixture", "smoke.parquet")
         print("=" * 68)
         print(f"G-B smoke  |  dataset={cfg['dataset']}  backend={args.backend}")
         print("=" * 68)
@@ -917,7 +998,10 @@ def main(argv: Iterable[str] | None = None) -> int:
           f"rulers={sorted({s.ruler for s in specs})}")
 
     if args.dry_run:
-        out = Path(args.out or f"runs/{cfg['dataset']}/plan.csv")
+        out = Path(args.out) if args.out else Path(f"runs/{cfg['dataset']}/plan.csv")
+        if out.suffix.lower() != ".csv":
+            # --out 给的是目录（这是最容易误用的写法）：写进目录里
+            out = out / "plan.csv"
         out.parent.mkdir(parents=True, exist_ok=True)
         pd.DataFrame([asdict(s) for s in specs]).to_csv(out, index=False)
         print(f"  → {out}")
@@ -925,13 +1009,17 @@ def main(argv: Iterable[str] | None = None) -> int:
 
     # 正式跑：--run
     if args.run:
-        out = Path(args.out) if args.out else Path(
-            f"runs/{cfg['dataset']}/metrics.parquet")
+        out = _as_parquet_path(
+            args.out, f"runs/{cfg['dataset']}", "metrics.parquet")
         print("=" * 68)
         print(f"正式跑  |  dataset={cfg['dataset']}  backend={args.backend}")
         print("=" * 68)
         try:
-            df = run_experiment(cfg, root=root, backend_kind=args.backend, out=out)
+            df = run_experiment(cfg, root=root, backend_kind=args.backend, out=out,
+                                resume=not args.no_resume)
+        except SystemExit as e:
+            print(f"✗ {e}")
+            return 2
         except Exception as e:
             print(f"✗ 正式跑失败: {type(e).__name__}: {e}")
             return 1
@@ -940,8 +1028,22 @@ def main(argv: Iterable[str] | None = None) -> int:
 
     raise SystemExit(
         "正式跑需要 GPU 与模型。先跑 --dry-run 确认格点，"
-        "再在服务器上执行 --run（见 contract.md §6 的 G-A/G-B/G-C 顺序）。"
+        "再在服务器上执行 --run（见 docs/REPRODUCE.md）。"
     )
+
+
+def _as_parquet_path(arg: str | None, default_dir: str, default_name: str) -> Path:
+    """统一 `--out` 的语义：**带 .parquet 后缀当文件，否则当目录**。
+
+    旧实现 `Path(args.out)` 直接当文件写，于是 `--out runs/A` 会生成一个
+    名叫 `A` 的 parquet 文件（无后缀），后面的工具全部读不到。
+    """
+    if not arg:
+        return Path(default_dir) / default_name
+    p = Path(arg)
+    if p.suffix.lower() == ".parquet":
+        return p
+    return p / default_name
 
 
 if __name__ == "__main__":

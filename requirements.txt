@@ -17,3 +17,4 @@ transformer-lens==2.11.0        # 2.x tested; 4.x falls back to TransformerBridg
 transformers>=4.40
 accelerate>=0.30
 safetensors
+pyyaml>=6.0                      # config parsing (src/engine/config.py)

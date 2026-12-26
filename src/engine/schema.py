@@ -80,11 +80,32 @@ COLUMNS: tuple[tuple[str, str, bool, bool], ...] = (
     ("p_perm", "float64", True, True),
     ("passed", "bool", True, False),
     ("exploratory", "bool", True, False),
-    # --- 诊断（全部必填；这是 F-23/F-25 的证据） ---
+    # --- 族级校正（可选列：只有做过 FWER 的包才有） ---
+    # 这几列在 D 的交付表里存在，之前没在 schema 里声明，于是 `check table`
+    # 把它判成"未声明的列"。声明在这里，注释里写清每列的口径：
+    #   p_fwer                      该格点在本包所采用的族定义下校正后的 p
+    #   fwer_family                 族标识（D 用的是 "D/L{layer}/a{alpha}"）
+    #   fwer_family_size            该族里被合并的检验数
+    #   passed_fwer                 校正后是否通过
+    #   p_fwer_layer_alpha_ruler / passed_fwer_layer_alpha_ruler
+    #                               换一种族定义（layer×alpha×ruler 而非
+    #                               layer×alpha）重算的结果，用来检验结论对
+    #                               族定义的敏感性，不作为主判据
+    ("p_fwer", "float64", False, True),
+    ("fwer_family", "string", False, True),
+    ("fwer_family_size", "int64", False, True),
+    ("passed_fwer", "bool", False, True),
+    ("p_fwer_layer_alpha_ruler", "float64", False, True),
+    ("passed_fwer_layer_alpha_ruler", "bool", False, True),
+    # --- 诊断（必填；空值必须有一条 status 说明，见下面的专门检查） ---
     ("text_change_rate", "float64", True, False),
-    ("trajectory_change_rate", "float64", True, False),
-    ("parse_failure_rate", "float64", True, False),
-    ("missing_marker_rate", "float64", True, False),
+    # trajectory_change_rate：A 包没有保留 hidden trajectory，因此整列为空，
+    # 由 trajectory_change_status 逐行写明原因。允许空，但"空且无 status"是硬错误。
+    ("trajectory_change_rate", "float64", True, True),
+    # parse_failure_rate / missing_marker_rate 只在解析型读数（答案位）上有定义；
+    # 纯 log-prob 读数没有"解析失败"这回事，此时为空是正常的。
+    ("parse_failure_rate", "float64", True, True),
+    ("missing_marker_rate", "float64", True, True),
     ("n_hook_calls", "int64", True, False),
     # accuracy 只在 full_gen 下有定义；ans_given_trace / trace_kl 报的是
     # log-prob 差与 KL，不存在"准确率"。所以它可空，但空时必须能被解释。
@@ -93,6 +114,18 @@ COLUMNS: tuple[tuple[str, str, bool, bool], ...] = (
     ("runtime_sec", "float64", True, False),
     # --- 错误（D-7：NaN 必须伴随一条可读原因） ---
     ("error", "string", True, True),
+    # --- 口径标注（可选列：A 包的导出带这些，用来标明"这个数是怎么来的"） ---
+    # n_samples        这一格实际用了多少样本（与 n 的口径不同时可区分）
+    # *_status         accuracy / text_change / trajectory_change / parse_failure /
+    #                  missing_marker 这几列的取值口径（measured / not_applicable / …）
+    # *_scope          runtime_sec 与 text_change_rate 的统计范围（cell / run）
+    ("n_samples", "int64", False, True),
+    ("accuracy_status", "string", False, True),
+    ("text_change_scope", "string", False, True),
+    ("trajectory_change_status", "string", False, True),
+    ("parse_failure_status", "string", False, True),
+    ("missing_marker_status", "string", False, True),
+    ("runtime_scope", "string", False, True),
 )
 
 COLUMN_NAMES: tuple[str, ...] = tuple(c[0] for c in COLUMNS)
@@ -168,14 +201,22 @@ def _cast(s: pd.Series, dtype: str) -> pd.Series:
     return pd.to_numeric(s, errors="coerce").astype("float64")
 
 
+def _status_filled(df: pd.DataFrame, col: str) -> pd.Series:
+    """该行的 status 列有没有写东西（用来给"空值"做有原因的豁免）。"""
+    if col not in df.columns:
+        return pd.Series(False, index=df.index)
+    s = df[col].fillna("").astype(str).str.strip()
+    return s.str.len() > 0
+
+
 # ----------------------------------------------------------------------
 # 校验
 # ----------------------------------------------------------------------
-def validate_table(
-    df: pd.DataFrame,
+def validate_table(    df: pd.DataFrame,
     *,
     expect_rulers: Sequence[str] | None = None,
     tolerance: float = 1e-9,
+    allow_missing: Sequence[str] = (),
 ) -> ValidationResult:
     """校验列、类型、主键唯一性、分解不变量、NaN 纪律。
 
@@ -185,8 +226,19 @@ def validate_table(
     warnings: list[str] = []
 
     missing = [c for c in REQUIRED if c not in df.columns]
+    # 允许点名豁免（`allow_missing`），但必须留下 warning：
+    # A 包的交付表就是这种情况——它是早期导出的，没带四条件分解列。
+    # 豁免是为了让"已知缺口"能被记录而不是让校验器报错到没人看；
+    # 它不会被静默放过，每次校验都会把缺的列打印出来。
+    waived = [c for c in missing if c in allow_missing]
+    missing = [c for c in missing if c not in allow_missing]
     if missing:
         raise SchemaError(f"缺少必需的列: {missing}")
+    if waived:
+        warnings.append(
+            f"按 allow_missing 豁免了缺列 {waived}；"
+            f"这些列在该表里不存在，相关口径不可从本表复算。"
+        )
 
     extra = [c for c in df.columns if c not in DTYPES and not c.startswith("_")]
     if extra:
@@ -227,12 +279,16 @@ def validate_table(
         if df[col].isna().any():
             raise SchemaError(f"必填列 {col} 有 NaN")
 
-    nan_effects = df[["e_base", "e_full", "e_np_to"]].isna().any(axis=1)
-    if (nan_effects & df["error"].isna()).any():
+    # 只看**表里本来就有**的效应列。被 allow_missing 豁免的列是 coerce 补出来的，
+    # 它们的 NaN 不说明任何运行失败，拿它去触发 D-7 只会制造假报警。
+    eff_cols = [c for c in ("e_base", "e_full", "e_to", "e_np_to") if c in df.columns]
+    nan_effects = df[eff_cols].isna().any(axis=1) if eff_cols else pd.Series(False, index=df.index)
+    err_documented = "error" not in waived
+    if err_documented and (nan_effects & df["error"].isna()).any():
         idx = df.index[nan_effects & df["error"].isna()][:3].tolist()
         raise SchemaError(f"效应列为 NaN 但 error 为空（contract D-7）。行: {idx}")
 
-    live = df[~nan_effects & df["error"].isna()]
+    live = df[~nan_effects & (df["error"].isna() if "error" in df.columns else True)]
 
     # --- full_gen 必须有 accuracy ---
     # accuracy 对 ans_given_trace / trace_kl 没有定义（它们报 log-prob 差与 KL），
@@ -241,9 +297,38 @@ def validate_table(
     # 否则一个 full_gen 行的 accuracy 缺失会静默通过。
     if len(live):
         fg = live["ruler"] == "full_gen"
-        if (fg & live["accuracy"].isna()).any():
-            idx = live.index[fg & live["accuracy"].isna()][:3].tolist()
-            raise SchemaError(f"full_gen 行缺少 accuracy。行: {idx}")
+        documented = _status_filled(live, "accuracy_status")
+        if (fg & live["accuracy"].isna() & ~documented).any():
+            idx = live.index[fg & live["accuracy"].isna() & ~documented][:3].tolist()
+            raise SchemaError(
+                f"full_gen 行缺少 accuracy，且 accuracy_status 没有说明原因。行: {idx}"
+            )
+
+    # --- 诊断列为空时必须写清原因 ---
+    # A 包没有保留 hidden trajectory：trajectory_change_rate 整列为空。
+    # 这不是"允许缺数"，而是"缺数必须带一句可读的解释"——
+    # 否则读者无法区分"没测"和"测了但为 0"。
+    if len(df):
+        for col, status_col in (
+            ("trajectory_change_rate", "trajectory_change_status"),
+            ("parse_failure_rate", "parse_failure_status"),
+            ("missing_marker_rate", "missing_marker_status"),
+        ):
+            if col not in df.columns:
+                continue
+            nan = df[col].isna()
+            if not nan.any():
+                continue
+            documented = _status_filled(df, status_col)
+            if (nan & ~documented).any():
+                idx = df.index[nan & ~documented][:3].tolist()
+                raise SchemaError(
+                    f"{col} 有 {int((nan & ~documented).sum())} 行为 NaN 且 "
+                    f"{status_col} 为空：空值必须写明原因。行: {idx}"
+                )
+            warnings.append(
+                f"{col} 有 {int(nan.sum())} 行为 NaN（原因见 {status_col}）"
+            )
 
     # --- 分解不变量 ---
     if len(live):

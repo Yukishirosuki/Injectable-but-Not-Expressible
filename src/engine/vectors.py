@@ -295,6 +295,37 @@ def load_vectors(path: Path) -> tuple[dict[int, np.ndarray], dict[int, float], d
     return per_layer, rms, meta
 
 
+def save_activations(path: Path, acts: np.ndarray, layers, meta: dict | None = None) -> None:
+    """把 `activations()` 的返回值落盘，供 `run.py --probe-layers` 离线探层用。
+
+    探层（F-09b）只依赖激活张量，不依赖模型；把激活存下来就能在没有 GPU 的
+    机器上复算 best_layer.json。
+    """
+    import json
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(
+        path,
+        acts=np.asarray(acts, dtype="float32"),
+        layers=np.array(list(layers)),
+        meta=np.array([json.dumps(meta or {}, ensure_ascii=False)], dtype=object),
+    )
+
+
+def load_activations(path: Path) -> dict:
+    """读回 `save_activations` 的产物：{"acts", "layers", "meta"}。"""
+    import json
+
+    z = np.load(path, allow_pickle=True)
+    key = "acts" if "acts" in z else "activations"
+    raw = z["meta"] if "meta" in z else np.array([], dtype=object)
+    return {
+        "acts": z[key],
+        "layers": [int(x) for x in z["layers"]] if "layers" in z else [],
+        "meta": json.loads(str(raw[0])) if len(raw) else {},
+    }
+
+
 # ----------------------------------------------------------------------
 # 自测
 # ----------------------------------------------------------------------

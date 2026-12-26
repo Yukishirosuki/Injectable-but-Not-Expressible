@@ -47,10 +47,25 @@ Record-level schemas are in `../data/README.md`.
 - **Knowledge items:** facts drawn from the GeoNames country dump (`https://download.geonames.org/export/dump/countryInfo.txt`, retrieved 2026-11-02). Each record stores `fact_keys` and the resolved `entities` so the answer is checkable against the dump without trusting the generator.
 - **Algorithmic items:** procedurally generated with recorded parameters; the correct option is computed rather than authored.
 - **Construction:** four-entity items with a two-value swap between the correct and incorrect option (`difficulty_rule: 4_to_6_entities_two_value_swap`), a fixed `Reasoning:` / `Final Answer:` protocol, and balanced answer letters.
-- **Known issue:** pack D is sparse — the answer-position ruler passes in few cells, concentrated in layers 16–20 for the algorithmic behaviors. `results/tables/table7_d_sparsity.csv` quantifies this.
+- **Known issue:** pack D is sparse — the answer-position ruler passes in few cells, concentrated in layers 16–19 for the algorithmic behaviours (29 of its 60 directional passes; 24.2% inside the band versus 4.3% outside). `results/tables/table7_d_sparsity.csv` quantifies this.
 - **License:** factual content derived from GeoNames (CC BY 4.0); see `../DATA_LICENSE.md`.
 
 ---
+
+## Discrepancies inside the released metrics
+
+These are properties of the delivered files, not of the code that would rebuild them from scratch.
+Each is visible in `results/tables/` and each is disclosed in `README.md`.
+
+| # | where | what |
+|---|---|---|
+| 1 | `results/metrics/B_metrics.parquet` | `ans_given_trace` and `trace_kl` carry one `null_mean` per (layer, α), shared by all 12 behaviours (`distinct = 1` in 84 of 84 groups); `full_gen` has a per-behaviour null. B's z-scores are therefore comparable within a behaviour, and its displacement/direction null is not behaviour-specific. |
+| 2 | `results/metrics/B_metrics.parquet` vs `B_full_gen_final.parquet` | `full_gen` was shipped twice. The copy inside `B_metrics.parquet` is stale (1 pass); `B_full_gen_final.parquet` is the released one (68/252) and is used by every table. |
+| 3 | `B_full_gen_final.parquet` | 27 rows have `null_std = 0` (`null_degenerate = True`). The z-rule cannot fire there, so `passed` is False even when `total > threshold_2s` and `p_perm < 0.05`; e.g. `grammaticality / L21 / α=0.1` (p = 0.024). `passed` and `passed_if_not_degenerate` agree on 251 of 252 rows. |
+| 4 | all four packs | The family-wise correction uses a different "family" per pack: A `p_fwer` over layer × ruler; D `fwer_family = D/L{layer}/a{alpha}` with sizes 10 and 30 (shared layers mix the three readings); B `p_fwer` for `full_gen` only; C none (analysed separately in `results/c_paired_statistics.json`). `table5_fwer.csv` reports each pack under its own definition and annotates it. |
+| 5 | `D_metrics.parquet` | `trace_kl` and `full_gen` share one forward pass but each row records `n_hook_calls`, so summing rows counts that pass twice. Deduplicated: 52,517,392 hook calls in total (the paper's Table 10 states 60,445,924) and about 128.5 h instead of 130.4 h. |
+| 6 | `C_metrics.parquet` | 168 rows per α are not 168 generated cells: 112 `ans_given_trace` + 28 `trace_kl` + 28 `full_gen`; only the last 28 involve generation. |
+| 7 | `C_metrics.parquet` | `transform_verdict` labels 12 cells at α = 0.3 as "readout-side bias, downstream scaled in the same direction" while 156/145/134 cells are labelled "downstream turns significant in the perturbed direction" — the two labels point in opposite directions, and the per-α counts are not the reading the paper's third column summarises. |
 
 ## Cross-pack caveats
 

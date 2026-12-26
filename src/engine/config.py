@@ -313,7 +313,17 @@ def check_config(cfg: dict, root: Path | None = None, *, check_files: bool = Tru
         # full_gen 判分器语义（contract §11）。judge 是行为定义的一部分，
         # 数据方在 config 里声明怎么判；引擎只负责按类型构造判分器。
         jtype = judge.get("type")
-        if jtype == "regex":
+        jmode = (judge.get("mode") or "").lower()
+        if jtype == "regex" and jmode == "reference_choice":
+            # C 包的判分语义是"终答是否等于 gold"，与词表无关：
+            # 它需要 reference_field（去 eval 行里取哪个字段当 gold），不需要 rules。
+            if not judge.get("reference_field"):
+                rep.error(
+                    where,
+                    "regex + mode=reference_choice 需要 reference_field"
+                    "（指 eval.jsonl 里哪个字段是 gold，例如 \"gold\"）",
+                )
+        elif jtype == "regex":
             rules = judge.get("rules") or {}
             has_word = rules.get("positive") or rules.get("negative")
             has_len = rules.get("min_length") is not None or rules.get("max_length") is not None

@@ -159,9 +159,10 @@ def full_gen(
     layer: int,
     v: torch.Tensor,
     *,
-    judge: Callable[[str], float],
+    judge,
     max_new_tokens: int = 256,
     temperature: float = 0.0,
+    gold: str | None = None,
 ) -> dict[str, float]:
     """四个条件各生成一次，用 judge 打分。
 
@@ -180,8 +181,21 @@ def full_gen(
             max_new_tokens=max_new_tokens, temperature=temperature,
         )
         text = backend.decode(gen[:, n_p:])
-        out[name] = float(judge(text))
+        out[name] = _score(judge, text, gold)
     return out
+
+
+def _score(judge, text: str, gold: str | None = None) -> float:
+    """统一调用判分器。
+
+    判分器有两种签名：词表判分器 `(text)` 与抽取式判分器 `(text, gold)`。
+    这里先按两参数调，遇到 TypeError 再退回单参数——这样测试里的 lambda
+    仍然可用，而 C 包的 reference_choice 也能拿到 gold。
+    """
+    try:
+        return float(judge(text, gold))
+    except TypeError:
+        return float(judge(text))
 
 
 def _generate_full_gen(

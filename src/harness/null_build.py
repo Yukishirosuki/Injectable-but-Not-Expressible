@@ -256,5 +256,119 @@ def _self_test() -> int:
     return 0 if ok else 1
 
 
+# ----------------------------------------------------------------------
+# CLI
+# ----------------------------------------------------------------------
+def _make_eval_fn(backend, bc, items, evals, layer, alpha, rms_v, ruler, seed):
+    """把 runner 的同一段代码复用成"方向 → 效应量"的求值函数。
+
+    故意不在这里重写一遍注入/量尺：null 表必须与主结果用**同一条口径**，
+    否则"随机方向分布"和"真实方向的效应量"不可比，显著性检验就失效了。
+    """
+    from .run import CellSpec, _execute_ruler
+
+    spec = CellSpec(
+        dataset="null", behavior=bc.get("name", ""),
+        family=bc.get("family", "lexical"), source="null",
+        layer=layer, alpha=alpha, ruler=ruler, positions="all",
+        seed=seed, is_confirmatory=False, exploratory=False,
+    )
+
+    def fn(direction: np.ndarray) -> float:
+        cell = _execute_ruler(backend, bc, items, evals, direction, layer, alpha,
+                              rms_v, seed, ruler, spec)
+        return float(cell.total)
+
+    return fn
+
+
+def _main(argv=None) -> int:
+    import argparse
+
+    from ..engine.config import load_config
+
+    ap = argparse.ArgumentParser(description="null 表构建器")
+    ap.add_argument("--config")
+    ap.add_argument("--root", default=".")
+    ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--plan", action="store_true", help="只打印需要建哪些格点（不需要 GPU）")
+    ap.add_argument("--run", action="store_true", help="真的建表（需要模型）")
+    ap.add_argument("--backend", default="tl", choices=["tl", "hf", "mock"])
+    ap.add_argument("--model", default=None, help="覆盖 config 里的 model")
+    ap.add_argument("--n-random", type=int, default=None,
+                    help="每格随机方向数（默认取 config 的 grid.n_random）")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="覆盖已有的 null 表（默认不覆盖：那是全组共同基线）")
+    args = ap.parse_args(argv)
+
+    if args.self_test:
+        root = Path(args.root).resolve()
+        cfg = load_config("configs/A.yaml", root) if (root / "configs/A.yaml").exists() else None
+        return _self_test()
+
+    if not args.config:
+        ap.error("需要 --config（或用 --self-test）")
+
+    root = Path(args.root).resolve()
+    cfg = load_config(args.config, root)
+    plan = plan_for_config(cfg)
+    n_random = args.n_random or int(cfg["grid"].get("n_random", 40))
+
+    if args.plan or not args.run:
+        print("=" * 74)
+        print(f"null 建表计划  |  {cfg['dataset']}  格点 {len(plan)}  "
+              f"× 每格 {n_random} 个随机方向")
+        print("=" * 74)
+        for (L, a, ruler, pos) in plan:
+            print(f"  L{L:02d}  a={a:<5}  {ruler:<16}  positions={pos}")
+        print()
+        if not args.run:
+            print("只做了计划。真要建表加 --run（需要模型；"
+                  f"先跑 `--plan` 确认格点数再挂后台）。")
+        return 0
+
+    # --- 真建表 ---
+    from ..engine.backends import make_backend
+    from ..engine.vectors import PairItem, activations, caa_vector
+    from .run import load_eval_jsonl, load_pairs_jsonl
+
+    backend = make_backend(args.backend, model=args.model or cfg.get("model"),
+                           dtype=cfg.get("dtype"),
+                           revision=cfg.get("model_revision"))
+    print(f"  backend={args.backend}  模型={getattr(backend, 'name', '?')}  "
+          f"d_model={backend.d_model}  n_random={n_random}")
+    n_cells = 0
+    for b in cfg["behaviors"]:
+        pairs_p = root / (b.get("contrast") or "")
+        eval_p = root / (b.get("eval") or "")
+        if not pairs_p.exists() or not eval_p.exists():
+            print(f"  ⚠ {b['name']}: 缺数据文件，跳过")
+            continue
+        items = [PairItem(positive=r["positive"], negative=r["negative"],
+                          behavior=b["name"], meta=r)
+                 for r in load_pairs_jsonl(pairs_p)]
+        evals = load_eval_jsonl(eval_p)
+        layers = [L for L in cfg["grid"]["layers_dense"] if L < backend.n_layers]
+        acts = activations(backend, items, layers,
+                           pool=b.get("pool", "response_last"), verbose=False)
+        # 用 CAA 向量自身的可见性当匹配目标（F-12）
+        for (L, a, ruler, pos) in plan:
+            if L >= backend.n_layers:
+                continue
+            li = layers.index(L)
+            ref = np.asarray(caa_vector(acts, li), dtype="float32")
+            rms_v = backend.rms(L, backend.tokens(items[0].positive))
+            fn = _make_eval_fn(backend, b, items, evals, L, a, rms_v, ruler,
+                               cfg.get("split", {}).get("seed", 3407))
+            build_cell(model=cfg["model"], layer=L, alpha=a, ruler=ruler,
+                       positions=pos, d_model=int(backend.d_model), eval_fn=fn,
+                       n_random=n_random, seed=cfg.get("split", {}).get("seed", 3407) + L,
+                       reference=ref, root=root, overwrite=args.overwrite)
+            n_cells += 1
+            print(f"  ✓ L{L:02d} a={a} {ruler}（{n_cells}/{len(plan)}）")
+    print(f"\n  完成 {n_cells} 个格点的 null 表。")
+    return 0
+
+
 if __name__ == "__main__":
-    raise SystemExit(_self_test())
+    raise SystemExit(_main())

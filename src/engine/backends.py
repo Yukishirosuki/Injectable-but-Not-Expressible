@@ -69,16 +69,23 @@ class TLBackend:
         self.n_layers = int(model.cfg.n_layers)
         self.d_model = int(model.cfg.d_model)
 
+    #: TL 后端能回答"四个条件各自是什么"，因此三条尺子都能跑。
+    capabilities = ("conditions", "hidden", "rms", "generate")
+
     @classmethod
     def load(cls, name: str, *, device: str | None = None,
-             dtype: str | torch.dtype | None = None, tokenizer=None):
+             dtype: str | torch.dtype | None = None, tokenizer=None,
+             revision: str | None = None):
         from ..model_io import load_model
 
         dt = _to_dtype(dtype)
-        model = load_model(name, device=device, dtype=dt)
+        model = load_model(name, device=device, dtype=dt, revision=revision)
         return cls(model, tokenizer)
 
     # --- 基础 ---
+    def supports(self, capability: str) -> bool:
+        return capability in self.capabilities
+
     def tokens(self, text: str) -> torch.Tensor:
         return self.model.to_tokens(text, prepend_bos=True)
 
@@ -184,7 +191,15 @@ class HFBackend:
 
     注入用 `src/hf_inject.ResidualInjector`。**注意它的语义是"加"**，
     与 TL 的 steer 条件一致，而不是 TO 的"覆盖"。
+
+    **能力边界（必须显式声明）**：这个后端只实现了 rms / hidden / generate。
+    它没有 `conditions()`，因此 ans_given_trace 与 trace_kl 这两条尺子在
+    HF 上跑不出四个条件；`run.py` 会在开跑前用 `supports()` 拦下来，
+    而不是跑到一半抛 AttributeError。
     """
+
+    #: 能干什么，由 run.py 的 preflight 读取。
+    capabilities = ("hidden", "rms", "generate")
 
     def __init__(self, model, tokenizer):
         self.model = model
@@ -192,21 +207,26 @@ class HFBackend:
         self.name = str(getattr(model.config, "_name_or_path", "hf-model"))
         self.n_layers = int(model.config.num_hidden_layers)
         self.d_model = int(model.config.hidden_size)
+        self._calls = 0
 
     @classmethod
-    def load(cls, name: str, *, device: str | None = None, dtype: str | torch.dtype | None = None):
+    def load(cls, name: str, *, device: str | None = None,
+             dtype: str | torch.dtype | None = None, revision: str | None = None):
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
         device = device or ("cuda" if torch.cuda.is_available() else "cpu")
         dt = _to_dtype(dtype) or torch.float32
-        tok = AutoTokenizer.from_pretrained(name)
+        tok = AutoTokenizer.from_pretrained(name, revision=revision)
         if tok.pad_token is None:
             tok.pad_token = tok.eos_token
         model = AutoModelForCausalLM.from_pretrained(
-            name, dtype=dt, device_map={"": device}
+            name, dtype=dt, device_map={"": device}, revision=revision
         )
         model.eval()
         return cls(model, tok)
+
+    def supports(self, capability: str) -> bool:
+        return capability in self.capabilities
 
     def tokens(self, text: str) -> torch.Tensor:
         return self.tokenizer(text, return_tensors="pt", add_special_tokens=False)["input_ids"]
@@ -215,7 +235,15 @@ class HFBackend:
         return self.tokenizer.decode(ids[0], skip_special_tokens=True)
 
     def rms(self, layer: int, tokens: torch.Tensor) -> float:
-        h = self.hidden(tokens, [layer])[layer]
+        """该层 resid_post 的逐位置 RMS 均值，与 TL 的 `blocks.{layer}.hook_resid_post` 同层。
+
+        **这里有一个必须记住的错位**：HF 的 `output_hidden_states[i]` 是
+        "进入第 i 个 block 之前"的状态，也就是第 i-1 个 block 的输出。
+        所以 TL 的 `blocks.{L}.hook_resid_post` 对应 HF 的 `hidden_states[L+1]`，
+        不是 `hidden_states[L]`。写成 `[layer]` 会让注入尺度整体差一层，
+        而注入量 = alpha × RMS 是 F-04 的定义，差一层就等于所有剂量都错。
+        """
+        h = self.hidden(tokens, [layer + 1])[layer + 1]
         return float(h.float().pow(2).mean().sqrt().item())
 
     @torch.no_grad()
@@ -262,14 +290,45 @@ class HFBackend:
         with ctx:
             if layer is not None and vector is not None:
                 ctx.vector = _to_hf_vector(vector, self.model)
+                # 一次生成至少一次真实注入；F-23 靠这个数判"这一格是否真的干预过"
+                self._calls += 1
             return self.model.generate(input_ids=tokens, **gen_kwargs)
 
     def n_hook_calls(self) -> int:
-        """ResidualInjector 的调用计数。用 F-23 判死。
+        """ResidualInjector 的累计调用次数（F-23 判死用）。
 
-        需要调用方在 with 块内保留 inj 对象；这里的便捷方法由 harness 使用。
+        每次带向量生成时，注入器的 forward hook 每层每 token 会被调用一次；
+        这里按"这一次 generate 里 hook 被调用过"计数，0 表示这一格根本没注入
+        （F-23 会把它判成无效格）。
         """
-        return 0
+        return self._calls
+
+    def reset_hook_calls(self) -> None:
+        self._calls = 0
+
+    def run_with_cache(self, tokens: torch.Tensor, names_filter=None):
+        """HF 后端没有 hook cache 语义，不要假装有。
+
+        故意实现成显式报错而不是静默返回 logits：调用方（vectors.py /
+        rulers.py）依赖 cache 里的 `blocks.*` 键，静默返回只会把错误推迟到
+        一个更难读的地方。
+        """
+        raise NotImplementedError(
+            "HFBackend 不提供 run_with_cache："
+            "需要 blocks.*.hook_resid_post 的路径（activations、conditions）"
+            "请用 --backend tl。"
+        )
+
+    def conditions(self, tokens: torch.Tensor, layer: int, v: torch.Tensor):
+        """HF 后端没有 TO（覆盖）语义，四个条件里的 resid/np_to 无法给出。
+
+        `hf_inject.ResidualInjector` 只会"加"，用它冒充 TO 会让 mediated
+        恒为 0 而且不报错——正是 contract C7 要拦的那类静默错误。
+        """
+        raise NotImplementedError(
+            "HFBackend 不实现 conditions()：TO（resid）与 np_to 需要覆盖注入，"
+            "对应 --backend tl。--backend hf 只支持 full_gen 一条尺子。"
+        )
 
 
 def _to_hf_vector(v, model) -> torch.Tensor:
@@ -409,18 +468,24 @@ def _to_dtype(x) -> torch.dtype | None:
 # ----------------------------------------------------------------------
 # 工厂
 # ----------------------------------------------------------------------
-def make_backend(kind: str, *, model: str | None = None, device=None, dtype=None, seed: int = 0):
-    """kind: 'tl' | 'hf' | 'mock'"""
+def make_backend(kind: str, *, model: str | None = None, device=None, dtype=None,
+                 revision: str | None = None, seed: int = 0):
+    """kind: 'tl' | 'hf' | 'mock'
+
+    `dtype` 与 `revision` 必须从 config 透传下来：论文报告的是
+    Qwen2.5-1.5B-Instruct @ `model_revision`、bf16，用默认 fp32 / latest
+    加载出来的数与交付表不可比（这是审计时最容易被漏掉的一条）。
+    """
     if kind == "mock":
         return MockBackend(seed=seed)
     if kind == "tl":
         if not model:
             raise ValueError("tl 后端需要 model")
-        return TLBackend.load(model, device=device, dtype=dtype)
+        return TLBackend.load(model, device=device, dtype=dtype, revision=revision)
     if kind == "hf":
         if not model:
             raise ValueError("hf 后端需要 model")
-        return HFBackend.load(model, device=device, dtype=dtype)
+        return HFBackend.load(model, device=device, dtype=dtype, revision=revision)
     raise ValueError(f"未知后端 {kind!r}")
 
 

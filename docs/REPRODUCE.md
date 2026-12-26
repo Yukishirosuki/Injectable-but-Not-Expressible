@@ -23,12 +23,15 @@ The exact package versions used to produce the released metrics were `pandas 2.3
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install numpy pandas pyarrow
+pip install numpy pandas pyarrow pyyaml
 python -m src.harness.run --self-test
+python -m src.harness.golden --static
 python -m src.analysis.make_tables
 ```
 
-`--self-test` runs the engine's invariant checks without a model and must end with `harness self-test: PASS`. It covers, among others, F-23 (a run reporting zero hook calls is rejected), the guard against undeclared output columns, and the rule that extrapolated columns are written on the first row only.
+`--self-test` runs the engine's invariant checks without a model and must end with `harness self-test: PASS`. It covers, among others, F-23 (a run reporting zero hook calls is rejected), the guard against undeclared output columns, the rule that extrapolated columns are written on the first row only, and that the HF backend refuses hook-dependent readings instead of silently returning zeros.
+
+`--static` compares the shipped metrics against the shipped tables and must print `PASS (11/11)`.
 
 `make_tables` writes ten files to `results/tables/`. The values below are what you should see; they are what the paper prints.
 
@@ -51,13 +54,28 @@ python -m src.analysis.make_tables
 
 C is absent by construction: with no per-cell null there is no `passed` column to condition on.
 
-**Table 4b — pooled pass rate by α (all released cells)**
+**Table 4b — pooled pass rate by α**
 
-| pack | α = 0.03 | α = 0.10 | α = 0.30 |
-|---|---|---|---|
-| A | .472 | .534 | .552 |
-| B | .712 | .748 | .746 |
-| D | .112 | .110 | .133 |
+Pooled over the three readings at a fixed α, on the seven comparison layers: 3 rulers × 84
+layer-behaviour pairs = 252 cells per (pack, α). This is the aggregation the paper's dose
+sentence quotes ("A from 43.3% to 55.2%, B from 62.7% to 65.1%, D from 14.8% to 17.6%").
+The CSV also carries `not_evaluated`, so C's 84 cells at each α are not mistaken for a measured 0%.
+
+| pack | α = 0.03 | α = 0.10 | α = 0.30 | cells |
+|---|---|---|---|---|
+| A | .433 (109) | .496 (125) | .552 (139) | 252 |
+| B | .627 (158) | .663 (167) | .651 (164) | 252 |
+| C | n.e. | n.e. | n.e. | 84, `not_evaluated = 84` |
+| D | .148 (31) | .157 (33) | .176 (37) | 210 |
+
+The cell count differs by pack because the behaviour count does: A and B have 12 behaviours
+(12 × 7 × 3 readings = 252), D has 10 (210), C has 4 (84, all `not_evaluated`).
+
+**Table 7 — pack D directional occupancy**
+
+Band L16–19 (the window burned into Figure 3 and used in §5.3 and App. B.4): 29 of the 60
+directional passes inside the band, over 4 layers × 30 behaviours = 120 cells (24.2%); 31 of
+720 cells outside (4.3%).
 
 **Table 5 — family-wise significant cells (F-28)**
 
@@ -88,10 +106,20 @@ This exercises config parsing, grid enumeration, the mock backend and table writ
 ### 2.2 Run one pack
 
 ```bash
-python -m src.harness.run --config configs/A.yaml --backend hf --run --out runs/A
+python -m src.harness.run --config configs/A.yaml --backend tl --run --out runs/A
 ```
 
-`--backend hf` loads the model with HuggingFace transformers; `--backend tl` goes through TransformerLens hooks. Direction extraction is the CAA mean difference over the pack's `pairs.jsonl`; injection is applied at all positions; α is expressed relative to the layer's RMS residual norm, so the same α means the same relative perturbation at different layers and in different packs.
+`--backend tl` loads the model through TransformerLens hooks; `--backend hf` loads it through plain
+transformers and supports only `hidden`, `rms` and `generate`. The two hook-dependent readings
+(`ans_given_trace`, `trace_kl`) need the hook path, so `--backend hf` is stopped in preflight with a
+message rather than producing a table of zeros. Direction extraction is the CAA mean difference over
+the pack's `pairs.jsonl`; injection is applied at all positions; α is expressed relative to the
+layer's RMS residual norm, so the same α means the same relative perturbation at different layers
+and in different packs.
+
+One process walks one config: the sharded scheduler that produced the delivered 4,788-cell grid is
+not part of this repository, so a full re-run means re-sharding around this driver or running it for
+a long time on one GPU.
 
 The run builds the per-cell null table before scoring: each cell gets its own set of random directions (40 by default, and the harness refuses fewer than 20 — F-10), from which `null_mean`, `null_std` and the permutation p-value are derived. Nothing downstream needs the model again.
 

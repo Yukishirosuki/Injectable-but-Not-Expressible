@@ -4,7 +4,7 @@
     "original_probe_forwards": 8,
     "elapsed_seconds": 88.85424757003784,
     "original_probe_max_abs_error": 0.0,
-    "server_run": "/data2/sslu/Activation-Steering/runs/C_virtuebench2_direction_controls_20261204/v1"
+    "server_run": "<internal-run-dir>"
   },
   "inter_behavior": {
     "raw_AB_equal_bands": [

@@ -22,6 +22,12 @@ import pandas as pd
 from ..engine import schema
 from ..engine.config import check_config, effective_dim, load_config
 
+#: A 包交付表缺的列（早期导出，没有四条件分解）。改数据才能删掉这张清单。
+DELIVERED_A_GAP: tuple[str, ...] = (
+    "e_to", "e_np_to", "direct", "mediated", "flattening",
+    "direct_fraction", "error",
+)
+
 
 def check_config_cli(args) -> int:
     root = Path(args.root).resolve()
@@ -48,8 +54,14 @@ def check_table_cli(args) -> int:
         print(f"✗ 文件不存在: {p}")
         return 1
     df = pd.read_parquet(p)
+    allow = [c for c in (args.allow_missing or []) if c]
+    if getattr(args, "profile", "strict") == "delivered":
+        # 交付表的已知缺口：A 的导出没带四条件分解列（见 docs/DATA_CARD.md）。
+        # 这不是"允许随便缺列"，而是把这条缺口固定在代码里，改数据才能去掉它。
+        allow = sorted(set(allow) | set(DELIVERED_A_GAP))
     try:
-        res = schema.validate_table(df, expect_rulers=args.expect_rulers)
+        res = schema.validate_table(df, expect_rulers=args.expect_rulers,
+                                    allow_missing=allow)
     except schema.SchemaError as e:
         print(f"✗ {e}")
         return 1
@@ -113,6 +125,13 @@ def main(argv: Iterable[str] | None = None) -> int:
     t = sub.add_parser("table", help="校验 metrics.parquet")
     t.add_argument("table")
     t.add_argument("--expect-rulers", nargs="*", default=None)
+    t.add_argument("--allow-missing", nargs="*", default=None,
+                   help="点名豁免缺列（只用在对已知缺口做记录时，"
+                        "例如 A 包的交付表没带四条件分解列）。"
+                        "豁免会打印 warning，不会静默通过。")
+    t.add_argument("--profile", choices=["strict", "delivered"], default="strict",
+                   help="delivered = 交付表的已知口径（目前只差 A 没有四条件分解列），"
+                        "等价于给 A 加一组 --allow-missing。默认 strict。")
 
     v = sub.add_parser("coverage", help="检查产物覆盖")
     v.add_argument("--config", required=True)
